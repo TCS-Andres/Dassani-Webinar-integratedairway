@@ -26,8 +26,8 @@
 <meta name="twitter:image" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
 <meta name="twitter:image:alt" content="Dr. Meghna Dassani — founder of the Integrated Airway Practice Institute." />
 
-<!-- favicon: brand diamond (Both/And motif) in plum -->
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l8 10-8 10-8-10z' fill='%2352164E'/%3E%3C/svg%3E" />
+<!-- favicon: Integrated Airway Practice logomark -->
+<link rel="icon" type="image/png" href="images/favicon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -427,7 +427,7 @@
 <nav id="sticky-nav">
   <div class="max-w-7xl mx-auto px-6 py-3 flex items-center justify-between">
     <a href="#top" class="flex items-center gap-3">
-      <img src="images/logo.png" alt="Dr. Meghna Dassani" class="h-9 w-auto" />
+      <img src="images/iapi-logo.webp" alt="Integrated Airway Practice" class="h-9 w-auto" />
       <span class="font-serif text-lg text-plum hidden sm:inline">Integrated Airway Practice&reg;</span>
     </a>
     <div class="flex items-center gap-3">
@@ -443,8 +443,8 @@
   <!-- Top utility bar -->
   <div class="max-w-7xl mx-auto px-6 pt-6 flex items-center justify-between text-sm relative z-10">
     <div class="flex items-center gap-3">
-      <img src="images/logo.png" alt="" class="h-9 w-auto" style="filter: brightness(0) invert(1);" />
-      <span class="font-serif text-xl tracking-wide hidden sm:inline">Dr. Meghna Dassani</span>
+      <img src="images/iapi-logo.webp" alt="" class="h-9 w-auto" style="filter: brightness(0) invert(1);" />
+      <span class="font-serif text-xl tracking-wide hidden sm:inline">Integrated Airway Practice&reg;</span>
     </div>
     <div class="hidden md:flex items-center gap-6 text-white/85">
       <a href="#included" class="hover:text-pink transition">What's Included</a>
@@ -876,36 +876,62 @@
       <p class="text-lg text-muted leading-relaxed">
         I'm a practicing dentist, author of <em>Airway is Life</em>, and host of <em>The Making of Her</em>. <strong class="text-plum">This is the system I wish I'd had.</strong>
       </p>
+
+      <!-- Press / as featured in -->
+      <div class="mt-8 flex items-center gap-4 justify-center md:justify-start">
+        <span class="text-xs uppercase tracking-[0.18em] text-muted font-semibold">As featured in</span>
+        <span class="inline-flex overflow-hidden rounded-lg shadow-sm">
+          <img src="images/brainz-featured.png" alt="Brainz Magazine" class="h-11 w-auto block" />
+        </span>
+      </div>
     </div>
   </div>
 </section>
 
 
-<!-- ============ PROOF / TESTIMONIALS (placeholder) ============ -->
+<!-- ============ COMMUNITY (real member photos) ============ -->
 <!--
-  TESTIMONIAL SLOT — add REAL member/dentist testimonials here when available.
-  NOTE: the source site (integratedairwaypracticeinstitute.com) currently shows
-  placeholder testimonials that reference an unrelated "Financial Freedom Bootcamp"
-  (Martin Marino, Bill Bayaud, Susan Smith). Those are template filler and were
-  intentionally NOT copied. Replace the placeholder card below with genuine quotes.
+  TESTIMONIAL SLOT — add REAL member/dentist quotes in the pull-quote block below when available.
+  NOTE: the source site (integratedairwaypracticeinstitute.com) shows placeholder testimonials
+  that reference an unrelated "Financial Freedom Bootcamp" (Martin Marino, Bill Bayaud,
+  Susan Smith). Those are template filler and were intentionally NOT copied.
   Template for each testimonial:
     <div class="offer-card text-left">
       <p class="text-lg text-ink leading-relaxed mb-4">"<REAL QUOTE>"</p>
       <p class="text-sm text-plum font-semibold tracking-wide">— <NAME>, <CREDENTIALS / PRACTICE></p>
     </div>
 -->
-<section class="bg-blush-soft py-20 md:py-28 relative overflow-hidden">
-  <div class="max-w-4xl mx-auto px-6 text-center relative">
-    <div class="relative z-10" data-aos="fade-up">
-      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-8">From the Institute</div>
+<section class="bg-blush-soft py-20 md:py-28" id="community">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="text-center mb-12" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">The Community</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">
+        You won't build this <span class="italic text-green">alone.</span>
+      </h2>
+      <p class="text-lg text-muted max-w-2xl mx-auto">
+        Every member joins a private community of airway-focused dentists — monthly live case reviews, office hours, and a room full of colleagues who chose the same path.
+      </p>
+    </div>
 
-      <blockquote class="font-serif italic text-3xl md:text-5xl text-plum leading-tight mb-8">
-        "Once you learn to see the airway,<br />
-        <span class="text-green">you can't unsee it."</span>
-      </blockquote>
+    <!-- Full-width cohort photo -->
+    <div class="photo-frame frame-lift max-w-5xl mx-auto mb-12" data-aos="fade-up">
+      <div class="offset"></div>
+      <img src="images/iapi-community-cohort.jpeg" alt="Integrated Airway Practice members together at a live gathering"
+           class="w-full rounded-3xl object-cover aspect-[16/9]" style="box-shadow: 0 25px 55px rgba(46,11,41,0.18);" />
+    </div>
 
-      <div class="mt-10 max-w-2xl mx-auto p-6 md:p-8 bg-white rounded-2xl shadow-md border border-plum/10">
-        <p class="text-base text-muted leading-relaxed">
+    <!-- Group photo + pull quote -->
+    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center max-w-5xl mx-auto" data-aos="fade-up">
+      <div class="photo-frame">
+        <div class="offset"></div>
+        <img src="images/iapi-dentists-group.jpeg" alt="Dentists in the Integrated Airway Practice community"
+             class="w-full rounded-3xl object-cover aspect-[3/2]" style="box-shadow: 0 20px 45px rgba(46,11,41,0.16);" />
+      </div>
+      <div class="text-center md:text-left">
+        <blockquote class="font-serif italic text-2xl md:text-3xl text-plum leading-snug mb-5">
+          "Once you learn to see the airway, <span class="text-green">you can't unsee it."</span>
+        </blockquote>
+        <p class="text-muted leading-relaxed">
           Member stories are being collected as our first cohorts build their airway practices. Want to be one of the first? <a href="#enroll" class="text-plum font-semibold underline decoration-pink decoration-2 underline-offset-2 hover:text-green">Enroll today</a> and share yours a year from now.
         </p>
       </div>
@@ -1094,10 +1120,10 @@
   <div class="max-w-6xl mx-auto px-6 grid md:grid-cols-3 gap-8 items-start">
     <div>
       <div class="flex items-center gap-3 mb-4">
-        <img src="images/logo.png" alt="" class="h-9 w-auto" style="filter: brightness(0) invert(1); opacity: 0.85;" />
-        <span class="font-serif text-xl text-white">Dr. Meghna Dassani</span>
+        <img src="images/iapi-logo.webp" alt="" class="h-9 w-auto" style="filter: brightness(0) invert(1); opacity: 0.9;" />
+        <span class="font-serif text-xl text-white">Integrated Airway Practice&reg;</span>
       </div>
-      <p class="text-sm leading-relaxed">Dentist. Educator. Founder of the Integrated Airway Practice&reg; Institute. Author of <em>Airway is Life</em>.</p>
+      <p class="text-sm leading-relaxed">The Integrated Airway Practice&reg; Institute — led by Dr. Meghna Dassani, dentist, educator, and author of <em>Airway is Life</em>.</p>
     </div>
 
     <div class="text-sm space-y-2">
@@ -1105,6 +1131,7 @@
       <a href="#included" class="block hover:text-pink transition">What's included</a>
       <a href="#framework" class="block hover:text-pink transition">The framework</a>
       <a href="#host" class="block hover:text-pink transition">Your instructor</a>
+      <a href="#community" class="block hover:text-pink transition">The community</a>
       <a href="#faq" class="block hover:text-pink transition">FAQ</a>
       <a href="#enroll" class="block hover:text-pink transition">Enroll</a>
     </div>

@@ -16,8 +16,15 @@ GitHub Pages.
 ```
 .
 ├── index.html   # the landing page
-└── images/      # Dr. Dassani photos + logo
+└── images/      # IAPI logomark (iapi-logo.webp) + favicon, Dr. Dassani photos,
+                 # community/event photos, and the BRAINZ press logo
 ```
+
+## Brand assets
+Uses the official **Integrated Airway Practice® logomark** (green "ai" monogram — shown in
+full color on light sections, as a white silhouette on dark). The favicon is generated from
+it. The "Community" section uses two real IAPI event photos; the instructor section shows a
+BRAINZ "as featured in" press badge.
 
 ## Content source
 Content adapted from https://www.integratedairwaypracticeinstitute.com/ — headline, the
