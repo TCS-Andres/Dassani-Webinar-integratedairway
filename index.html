@@ -415,6 +415,46 @@
   h1, h2, h3 { text-wrap: balance; }
   p { text-wrap: pretty; }
 
+  /* --- "As featured in" press logos: uniform monochrome, muted, hover to full --- */
+  .featured-logo {
+    max-height: 26px;
+    width: auto;
+    max-width: 112px;
+    object-fit: contain;
+    opacity: 0.66;
+    transition: opacity 0.2s ease;
+  }
+  .featured-logo:hover { opacity: 1; }
+  @media (min-width: 640px) {
+    .featured-logo { max-height: 34px; max-width: 150px; }
+  }
+
+  /* --- Press logo marquee (seamless looping carousel) --- */
+  .logo-marquee {
+    position: relative;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+            mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+  }
+  .logo-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: logo-scroll 40s linear infinite;
+  }
+  .logo-track .featured-logo { flex: 0 0 auto; margin: 0 1.35rem; }
+  @media (min-width: 640px) { .logo-track .featured-logo { margin: 0 2.1rem; } }
+  .logo-marquee:hover .logo-track { animation-play-state: paused; }
+  @keyframes logo-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .logo-track { animation: none; flex-wrap: wrap; justify-content: center; width: auto; }
+    .logo-marquee { -webkit-mask-image: none; mask-image: none; }
+    .logo-track .featured-logo:nth-child(n+10) { display: none; } /* hide duplicate set */
+  }
+
   /* --- Mobile polish: tighter cards, comfortable tap targets, no cramped padding --- */
   @media (max-width: 640px) {
     .offer-card { padding: 1.6rem; border-radius: 20px; }
@@ -494,15 +534,6 @@
         <a href="#webinar" class="cta-outline sm:flex-1">
           Join Free Webinar
         </a>
-      </div>
-
-      <!-- Credibility line -->
-      <div data-aos="fade-up" data-aos-delay="460" class="mt-9 pt-7 border-t border-white/15 flex flex-wrap items-center gap-x-6 gap-y-2 text-sm text-white/70">
-        <span class="font-serif text-base">Author, <em>Airway Is Life</em></span>
-        <span class="text-white/30">·</span>
-        <span class="font-serif text-base">Host, <em>The Making Of Her</em></span>
-        <span class="text-white/30 hidden sm:inline">·</span>
-        <span class="font-serif text-base">Forbes Business Council</span>
       </div>
     </div>
 
@@ -868,33 +899,56 @@
 
 <!-- ============ YOUR INSTRUCTOR ============ -->
 <section class="bg-cream py-14 sm:py-20 md:py-28" id="host">
-  <div class="max-w-6xl mx-auto px-5 sm:px-6 grid md:grid-cols-12 gap-10 md:gap-12 items-center">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6">
+    <div class="grid md:grid-cols-12 gap-10 md:gap-12 items-center">
 
-    <div class="md:col-span-5 flex justify-center" data-aos="fade-right">
-      <div class="photo-frame frame-lift w-full max-w-sm">
-        <div class="offset"></div>
-        <img src="images/meghna-author.jpg" alt="Dr. Meghna Dassani" class="w-full rounded-3xl object-cover aspect-[4/5]" style="box-shadow: 0 25px 55px rgba(46,11,41,0.18);" />
+      <div class="md:col-span-5 flex justify-center" data-aos="fade-right">
+        <div class="photo-frame frame-lift w-full max-w-sm">
+          <div class="offset"></div>
+          <img src="images/meghna-author.jpg" alt="Dr. Meghna Dassani" class="w-full rounded-3xl object-cover aspect-[4/5]" style="box-shadow: 0 25px 55px rgba(46,11,41,0.18);" />
+        </div>
+      </div>
+
+      <div class="md:col-span-7 text-center md:text-left" data-aos="fade-left">
+        <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Your Instructor</div>
+        <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">
+          I'm <span class="italic text-green">Meghna Dassani.</span>
+        </h2>
+        <p class="text-base sm:text-lg text-muted leading-relaxed mb-4">
+          For more than two decades, I've helped patients breathe better, sleep better, and live healthier lives — and helped dentists move beyond isolated procedures to build integrated airway practices.
+        </p>
+        <p class="text-base sm:text-lg text-muted leading-relaxed">
+          <strong class="text-plum">Integrated Airway Practice&reg;</strong> brings together everything I've learned in clinical practice, education, collaboration, and leadership into one system. I'm a practicing dentist, author of <em>Airway Is Life</em>, and host of <em>The Making Of Her</em>. <strong class="text-plum">This is the system I wish I'd had.</strong>
+        </p>
       </div>
     </div>
 
-    <div class="md:col-span-7 text-center md:text-left" data-aos="fade-left">
-      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Your Instructor</div>
-      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">
-        I'm <span class="italic text-green">Meghna Dassani.</span>
-      </h2>
-      <p class="text-base sm:text-lg text-muted leading-relaxed mb-4">
-        For more than two decades, I've helped patients breathe better, sleep better, and live healthier lives — and helped dentists move beyond isolated procedures to build integrated airway practices.
-      </p>
-      <p class="text-base sm:text-lg text-muted leading-relaxed">
-        <strong class="text-plum">Integrated Airway Practice&reg;</strong> brings together everything I've learned in clinical practice, education, collaboration, and leadership into one system. I'm a practicing dentist, author of <em>Airway Is Life</em>, and host of <em>The Making Of Her</em>. <strong class="text-plum">This is the system I wish I'd had.</strong>
-      </p>
-
-      <!-- Press / as featured in -->
-      <div class="mt-7 flex items-center gap-4 justify-center md:justify-start">
-        <span class="text-xs uppercase tracking-[0.18em] text-muted font-semibold">As Featured In</span>
-        <span class="inline-flex overflow-hidden rounded-lg shadow-sm">
-          <img src="images/brainz-featured.png" alt="Brainz Magazine" class="h-10 w-auto block" />
-        </span>
+    <!-- As Featured In — looping logo carousel -->
+    <div class="mt-14 md:mt-16 pt-10 border-t border-plum/10" data-aos="fade-up">
+      <p class="text-center text-xs uppercase tracking-[0.24em] text-muted font-semibold mb-8">As Featured In</p>
+      <div class="logo-marquee max-w-5xl mx-auto">
+        <div class="logo-track">
+          <!-- Set A -->
+          <img src="images/featured-forbes.png" alt="Forbes Business Council" class="featured-logo" />
+          <img src="images/featured-tedx.png" alt="TEDx" class="featured-logo" />
+          <img src="images/featured-medium.png" alt="Medium" class="featured-logo" />
+          <img src="images/featured-fox34.png" alt="Fox 34" class="featured-logo" />
+          <img src="images/featured-wboc.png" alt="WBOC" class="featured-logo" />
+          <img src="images/featured-wrde.png" alt="WRDE Coast TV" class="featured-logo" />
+          <img src="images/featured-swaay.png" alt="SWAAY" class="featured-logo" />
+          <img src="images/featured-oxford.png" alt="Oxford Talks" class="featured-logo" />
+          <img src="images/featured-brainz.png" alt="Brainz Magazine" class="featured-logo" />
+          <!-- Set B — duplicate for seamless loop (decorative) -->
+          <img src="images/featured-forbes.png" alt="" aria-hidden="true" class="featured-logo" />
+          <img src="images/featured-tedx.png" alt="" aria-hidden="true" class="featured-logo" />
+          <img src="images/featured-medium.png" alt="" aria-hidden="true" class="featured-logo" />
+          <img src="images/featured-fox34.png" alt="" aria-hidden="true" class="featured-logo" />
+          <img src="images/featured-wboc.png" alt="" aria-hidden="true" class="featured-logo" />
+          <img src="images/featured-wrde.png" alt="" aria-hidden="true" class="featured-logo" />
+          <img src="images/featured-swaay.png" alt="" aria-hidden="true" class="featured-logo" />
+          <img src="images/featured-oxford.png" alt="" aria-hidden="true" class="featured-logo" />
+          <img src="images/featured-brainz.png" alt="" aria-hidden="true" class="featured-logo" />
+        </div>
       </div>
     </div>
   </div>

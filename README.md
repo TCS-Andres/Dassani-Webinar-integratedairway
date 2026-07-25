@@ -23,8 +23,12 @@ GitHub Pages.
 ## Brand assets
 Uses the official **Integrated Airway Practice® logomark** (green "ai" monogram — shown in
 full color on light sections, as a white silhouette on dark). The favicon is generated from
-it. The "Community" section uses two real IAPI event photos; the instructor section shows a
-BRAINZ "as featured in" press badge.
+it. The "Community" section uses two real IAPI event photos. The instructor section has an
+**"As Featured In" looping logo carousel** (Forbes, TEDx, Medium, Fox 34, WBOC, WRDE, SWAAY,
+Oxford Talks, BRAINZ): each press logo was background-removed and rendered in one uniform dark
+tone (`#1A1A1A`) via `images/featured-*.png`, so they read cleanly on the light background.
+The marquee pauses on hover and falls back to a static wrap under `prefers-reduced-motion`.
+Original logo source files are preserved in `press-logos-src/` (not used by the page).
 
 ## Content source
 Content adapted from https://www.integratedairwaypracticeinstitute.com/ — headline, the
