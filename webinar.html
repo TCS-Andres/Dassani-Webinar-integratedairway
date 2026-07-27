@@ -1,0 +1,834 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Free Airway Webinar For Dentists — With Dr. Meghna Dassani</title>
+<meta name="description" content="A free 60-minute live webinar for dentists with Dr. Meghna Dassani. Learn to spot, diagnose, and treat the airway issues hiding behind the snoring, grinding, crowding, and fatigue you already see every day — and build a practice around it. Register free." />
+
+<!-- Open Graph -->
+<!-- TODO: swap og:image for a webinar-specific 1200x630 graphic once designed. -->
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Integrated Airway Practice Institute" />
+<meta property="og:title" content="Free Airway Webinar For Dentists — With Dr. Meghna Dassani" />
+<meta property="og:description" content="Learn to see the airway patients already in your chair. A free live 60-minute training for dentists. Register free." />
+<meta property="og:image" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
+<meta property="og:image:secure_url" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
+<meta property="og:image:type" content="image/jpeg" />
+<meta property="og:image:width" content="1280" />
+<meta property="og:image:height" content="720" />
+<meta property="og:image:alt" content="Dr. Meghna Dassani — free airway webinar for dentists." />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Free Airway Webinar For Dentists — With Dr. Meghna Dassani" />
+<meta name="twitter:description" content="Learn to see the airway patients already in your chair. A free live 60-minute training for dentists." />
+<meta name="twitter:image" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
+<meta name="twitter:image:alt" content="Dr. Meghna Dassani — free airway webinar for dentists." />
+
+<!-- favicon: Integrated Airway Practice logomark -->
+<link rel="icon" type="image/png" href="images/favicon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Allison&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  /* Dr. Meghna Dassani — personal brand palette (aligned with Both/And, May 2026)
+     blush bg #F5ECE8 · pink #FEB2D7 (primary accent) · soft pink #FFDCEC
+     plum #52164E (deep) · emerald #105742 · navy #2F3061 · ink #1A1A1A */
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream:       '#F5ECE8',
+          'cream-deep':'#EFE2DB',
+          ink:         '#1A1A1A',
+          pink:        '#FEB2D7',
+          'pink-soft': '#FFDCEC',
+          plum:        '#52164E',
+          'plum-deep': '#2E0B29',
+          green:       '#105742',
+          navy:        '#2F3061',
+          muted:       '#6B7280',
+        },
+        fontFamily: {
+          serif:  ['"DM Serif Display"', 'Georgia', 'serif'],
+          sans:   ['"DM Sans"', 'system-ui', 'sans-serif'],
+          script: ['"Allison"', 'cursive'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html, body {
+    overflow-x: clip;
+    overscroll-behavior-y: none;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: #1A1A1A;
+    background: #F5ECE8;
+  }
+
+  /* DM Serif Display ships a single weight — let its display contrast carry the
+     headings instead of faux-bolding. */
+  .font-serif { font-weight: 400; }
+
+  /* --- Brand backgrounds --- */
+  .bg-hero {
+    background:
+      radial-gradient(circle at 16% 14%, rgba(254,178,215,0.22) 0%, transparent 44%),
+      radial-gradient(circle at 88% 86%, rgba(16,87,66,0.30) 0%, transparent 46%),
+      linear-gradient(135deg, #52164E 0%, #2F3061 100%);
+  }
+  .bg-blush-soft { background: linear-gradient(180deg, #F5ECE8 0%, #FFDCEC 100%); }
+  .bg-green { background: #105742; }
+  .bg-plum  { background: #52164E; }
+  .bg-plum-deep { background: #2E0B29; }
+
+  /* --- Allison signature script — used sparingly for call-out flourishes --- */
+  .accent-script {
+    font-family: 'Allison', cursive;
+    color: #FEB2D7;
+    line-height: 0.7;
+    display: inline-block;
+  }
+
+  /* --- Highlighter-style underline accent (sparingly, on dark) --- */
+  .underline-accent {
+    background-image: linear-gradient(transparent 58%, rgba(254,178,215,0.42) 58%);
+    background-repeat: no-repeat;
+    padding: 0 0.08em;
+  }
+
+  /* --- Primary CTA: brand pink with plum text (for dark sections) --- */
+  .cta-primary {
+    background: #FEB2D7;
+    color: #52164E;
+    font-weight: 700;
+    padding: 1rem 1.75rem;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    box-shadow: 0 10px 28px rgba(254,178,215,0.35), 0 2px 6px rgba(46,11,41,0.25);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .cta-primary:hover {
+    transform: translateY(-2px) scale(1.02);
+    background: #FFC7E3;
+    box-shadow: 0 14px 36px rgba(254,178,215,0.5), 0 2px 8px rgba(46,11,41,0.28);
+  }
+
+  /* --- Secondary outline CTA (on dark) --- */
+  .cta-outline {
+    background: rgba(255,255,255,0.06);
+    color: #FFF;
+    border: 2px solid rgba(255,255,255,0.6);
+    font-weight: 600;
+    padding: calc(1rem - 2px) calc(1.75rem - 2px);
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    transition: all 0.18s ease;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .cta-outline:hover {
+    background: rgba(255,255,255,0.14);
+    border-color: #FFF;
+    transform: translateY(-1px);
+  }
+
+  /* --- Plum CTA for light sections --- */
+  .cta-plum {
+    background: #52164E;
+    color: #FFF;
+    font-weight: 700;
+    padding: 1rem 1.75rem;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    box-shadow: 0 10px 28px rgba(82,22,78,0.25);
+    transition: all 0.18s ease;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .cta-plum:hover {
+    background: #2F3061;
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 14px 36px rgba(47,48,97,0.35);
+  }
+
+  /* --- Green outline CTA for light sections --- */
+  .cta-plum-outline {
+    background: transparent;
+    color: #52164E;
+    border: 2px solid rgba(82,22,78,0.35);
+    font-weight: 700;
+    padding: calc(1rem - 2px) calc(1.75rem - 2px);
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    transition: all 0.18s ease;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .cta-plum-outline:hover {
+    background: #52164E;
+    color: #FFF;
+    border-color: #52164E;
+    transform: translateY(-1px);
+  }
+
+  /* --- Event / fact pills (hero) --- */
+  .event-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.20);
+    border-radius: 9999px;
+    padding: 0.45rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.92);
+  }
+
+  /* --- Countdown chips --- */
+  .count-chip {
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.20);
+    border-radius: 16px;
+    padding: 0.6rem 0.4rem 0.5rem;
+    min-width: 62px;
+    text-align: center;
+    backdrop-filter: blur(4px);
+  }
+  .count-chip .num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.7rem;
+    line-height: 1;
+    color: #FEB2D7;
+  }
+  .count-chip .lbl {
+    font-size: 0.58rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.72);
+    margin-top: 0.3rem;
+  }
+
+  /* --- Brand divider --- */
+  .brand-divider { display: flex; align-items: center; justify-content: center; gap: 0.9rem; }
+  .brand-divider::before, .brand-divider::after {
+    content: ''; height: 1px; width: clamp(40px, 12vw, 90px); background: rgba(82,22,78,0.22);
+  }
+  .brand-divider .dia {
+    width: 11px; height: 11px; background: #FEB2D7; border: 1.5px solid #52164E;
+    transform: rotate(45deg); border-radius: 2px;
+  }
+
+  /* --- Small diamond accent --- */
+  .dia-sm { display: inline-block; width: 10px; height: 10px; background: #52164E; transform: rotate(45deg); border-radius: 2px; }
+
+  /* --- Photo with soft offset block behind --- */
+  .photo-frame { position: relative; }
+  .photo-frame .offset {
+    position: absolute; inset: -0.85rem; background: rgba(255,220,236,0.55);
+    border-radius: 2rem; transform: rotate(-3deg); z-index: 0;
+  }
+  .photo-frame img { position: relative; z-index: 1; }
+
+  /* --- Cards --- */
+  .offer-card {
+    background: #FFFFFF; border-radius: 24px; padding: 2.5rem;
+    box-shadow: 0 20px 50px rgba(46,11,41,0.10), 0 2px 8px rgba(46,11,41,0.05);
+    border: 1px solid rgba(82,22,78,0.10);
+  }
+  .feature-card {
+    background: #FFFFFF; border-radius: 20px; border: 1px solid rgba(82,22,78,0.10);
+    box-shadow: 0 8px 24px rgba(46,11,41,0.06); transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .feature-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(46,11,41,0.12); }
+
+  /* --- Numbered badge for takeaways --- */
+  .step-num {
+    flex-shrink: 0; width: 3rem; height: 3rem; border-radius: 9999px;
+    display: inline-flex; align-items: center; justify-content: center;
+    font-family: 'DM Serif Display', serif; font-size: 1.35rem; color: #52164E;
+    background: #FFDCEC; border: 1.5px solid rgba(82,22,78,0.25);
+  }
+
+  /* --- Checkmark bullet --- */
+  .check-bullet { display: flex; align-items: flex-start; gap: 0.85rem; padding: 0.45rem 0; }
+  .check-bullet::before {
+    content: ''; flex-shrink: 0; width: 24px; height: 24px; margin-top: 0.15rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23FEB2D7'/%3E%3Cpath d='M7 12.5l3.3 3.3L17 8.4' fill='none' stroke='%2352164E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: center; background-size: contain;
+  }
+  .check-bullet.on-dark { color: rgba(255,255,255,0.92); }
+
+  /* --- Sticky nav --- */
+  #sticky-nav {
+    position: fixed; top: -90px; left: 0; right: 0; z-index: 50;
+    background: rgba(245, 236, 232, 0.94); backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(82,22,78,0.10); transition: top 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  #sticky-nav.visible { top: 0; }
+
+  /* --- Mobile sticky bottom CTA --- */
+  #mobile-cta {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 49;
+    background: rgba(46,11,41,0.97); backdrop-filter: blur(8px); padding: 0.7rem 0.9rem;
+    opacity: 0; visibility: hidden; pointer-events: none; transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s linear 0.3s;
+    box-shadow: 0 -10px 30px rgba(46,11,41,0.25);
+  }
+  #mobile-cta.visible {
+    opacity: 1; visibility: visible; pointer-events: auto; transform: translateY(0);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s;
+  }
+  @media (min-width: 768px) { #mobile-cta { display: none !important; } }
+
+  /* --- FAQ accordion --- */
+  .faq-item summary { list-style: none; cursor: pointer; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary .faq-icon { transition: transform 0.25s ease; }
+  .faq-item[open] summary .faq-icon { transform: rotate(45deg); }
+
+  /* --- Headline kerning --- */
+  .hero-headline { letter-spacing: -0.01em; line-height: 1.0; }
+  .section-headline { letter-spacing: -0.01em; line-height: 1.06; }
+
+  /* --- Scroll progress bar --- */
+  #scroll-progress {
+    position: fixed; top: 0; left: 0; height: 3px; background: #FEB2D7;
+    z-index: 100; width: 0%; transition: width 0.06s linear;
+  }
+
+  /* --- Hover lift --- */
+  .frame-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  .frame-lift:hover { transform: translateY(-6px); box-shadow: 0 25px 60px rgba(46,11,41,0.18); }
+
+  /* --- Form input --- */
+  .form-input {
+    width: 100%; padding: 0.95rem 1.1rem; border-radius: 14px;
+    border: 1.5px solid rgba(82,22,78,0.22); background: #FFFFFF; color: #1A1A1A;
+    font-family: 'DM Sans', sans-serif; font-size: 1rem; transition: border 0.18s ease, box-shadow 0.18s ease;
+  }
+  .form-input:focus { outline: none; border-color: #52164E; box-shadow: 0 0 0 4px rgba(82,22,78,0.10); }
+  select.form-input:invalid { color: #9A8FA0; }
+
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+
+  /* --- "As featured in" press logos --- */
+  .featured-logo {
+    max-height: 26px; width: auto; max-width: 112px; object-fit: contain;
+    opacity: 0.66; transition: opacity 0.2s ease;
+  }
+  .featured-logo:hover { opacity: 1; }
+  @media (min-width: 640px) { .featured-logo { max-height: 34px; max-width: 150px; } }
+
+  /* --- Press logo marquee (seamless looping carousel) --- */
+  .logo-marquee {
+    position: relative; overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+            mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+  }
+  .logo-track { display: flex; align-items: center; width: max-content; animation: logo-scroll 40s linear infinite; }
+  .logo-track .featured-logo { flex: 0 0 auto; margin: 0 1.35rem; }
+  @media (min-width: 640px) { .logo-track .featured-logo { margin: 0 2.1rem; } }
+  .logo-marquee:hover .logo-track { animation-play-state: paused; }
+  @keyframes logo-scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+  @media (prefers-reduced-motion: reduce) {
+    .logo-track { animation: none; flex-wrap: wrap; justify-content: center; width: auto; }
+    .logo-marquee { -webkit-mask-image: none; mask-image: none; }
+    .logo-track .featured-logo:nth-child(n+10) { display: none; }
+  }
+
+  /* --- Mobile polish --- */
+  @media (max-width: 640px) {
+    .offer-card { padding: 1.6rem; border-radius: 20px; }
+    .feature-card { border-radius: 18px; }
+    .hero-headline { line-height: 1.04; }
+    .cta-primary, .cta-plum, .cta-outline, .cta-plum-outline { padding: 0.95rem 1.4rem; }
+    .photo-frame .offset { inset: -0.6rem; border-radius: 1.5rem; }
+    .step-num { width: 2.6rem; height: 2.6rem; font-size: 1.2rem; }
+    .count-chip { min-width: 54px; }
+  }
+</style>
+</head>
+
+<body class="antialiased">
+
+<div id="scroll-progress"></div>
+
+<!-- ============ STICKY NAV (minimal — squeeze page) ============ -->
+<nav id="sticky-nav">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 py-3 flex items-center justify-between gap-3">
+    <a href="#top" class="flex items-center gap-2.5 min-w-0">
+      <img src="images/iapi-logo.webp" alt="Integrated Airway Practice" class="h-8 sm:h-9 w-auto" />
+      <span class="font-serif text-base sm:text-lg text-plum truncate">Integrated Airway Practice&reg;</span>
+    </a>
+    <a href="#register" class="cta-plum text-sm whitespace-nowrap" style="padding: 0.55rem 1.1rem;">Save My Spot</a>
+  </div>
+</nav>
+
+<!-- ============ HERO + REGISTRATION ============ -->
+<header id="top" class="bg-hero text-white relative overflow-hidden">
+
+  <!-- Top utility bar (no distracting nav links on an ad landing page) -->
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 pt-6 flex items-center justify-between text-sm relative z-10">
+    <div class="flex items-center gap-3">
+      <img src="images/iapi-logo.webp" alt="" class="h-8 sm:h-9 w-auto" style="filter: brightness(0) invert(1);" />
+      <span class="font-serif text-lg sm:text-xl tracking-wide hidden sm:inline">Integrated Airway Practice&reg;</span>
+    </div>
+    <span class="text-white/70 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em]">Free Live Webinar</span>
+  </div>
+
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 py-12 sm:py-16 md:py-20 grid lg:grid-cols-2 gap-10 lg:gap-14 items-center relative z-10">
+
+    <!-- LEFT: Copy -->
+    <div>
+      <div data-aos="fade-up" class="inline-flex items-center gap-2 bg-white/12 border border-white/25 px-4 py-1.5 rounded-full text-[0.7rem] sm:text-xs tracking-[0.18em] sm:tracking-[0.2em] uppercase font-semibold mb-6">
+        <span class="dia-sm" style="background:#FEB2D7;"></span>
+        Free Live Webinar · For Dentists
+      </div>
+
+      <h1 data-aos="fade-up" data-aos-delay="100" class="hero-headline font-serif text-[2.7rem] sm:text-5xl lg:text-6xl mb-4">
+        The Airway Patients Are Already In Your Chair.<br />
+        <span class="accent-script text-pink text-[3.2rem] sm:text-[4.5rem] lg:text-[5.5rem]">Learn To See Them.</span>
+      </h1>
+
+      <p data-aos="fade-up" data-aos-delay="200" class="text-base sm:text-lg text-white/90 leading-relaxed max-w-xl mb-7 mt-5">
+        A free 60-minute training with <strong>Dr.&nbsp;Meghna&nbsp;Dassani</strong> — how to spot, diagnose, and treat the airway issues hiding behind the snoring, grinding, crowding, and fatigue you already see every day, and how to build a thriving practice around it.
+      </p>
+
+      <!-- Event details -->
+      <div data-aos="fade-up" data-aos-delay="280" class="flex flex-wrap gap-2.5 mb-6">
+        <!-- TODO: set the real webinar date/time (also update the WEBINAR_DATE constant in the script below). -->
+        <span class="event-pill">📅 Wednesday, August 19</span>
+        <span class="event-pill">🕚 7:00 PM CT / 8:00 PM ET</span>
+        <span class="event-pill">💻 Live On Zoom</span>
+      </div>
+
+      <!-- Countdown -->
+      <div data-aos="fade-up" data-aos-delay="340" class="flex items-center gap-2.5 mb-2" id="countdown" aria-label="Countdown to the webinar">
+        <div class="count-chip"><div class="num" id="cd-days">--</div><div class="lbl">Days</div></div>
+        <div class="count-chip"><div class="num" id="cd-hours">--</div><div class="lbl">Hrs</div></div>
+        <div class="count-chip"><div class="num" id="cd-mins">--</div><div class="lbl">Min</div></div>
+        <div class="count-chip"><div class="num" id="cd-secs">--</div><div class="lbl">Sec</div></div>
+      </div>
+    </div>
+
+    <!-- RIGHT: Registration form -->
+    <div id="register" class="scroll-mt-24" data-aos="fade-left" data-aos-delay="200">
+      <div class="offer-card text-ink">
+        <div class="text-center mb-5">
+          <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-2">Save Your Spot — Free</div>
+          <h2 class="font-serif text-2xl sm:text-3xl text-plum">Register For The Webinar</h2>
+        </div>
+        <!--
+          WEBINAR REGISTRATION FORM
+          - Posts to FormSubmit (meghna@meghnadassani.com) so no registrant is lost.
+          - TODO: add the live date/time to the confirmation flow, or swap the action to the
+            webinar platform (Zoom/WebinarJam) or Kit (ConvertKit) form when ready.
+        -->
+        <form action="https://formsubmit.co/ajax/meghna@meghnadassani.com" method="POST" class="space-y-3" data-form-type="webinar">
+          <input type="hidden" name="_subject" value="[IAPI] Free webinar registration" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="form_type" value="FREE WEBINAR REGISTRATION (ad funnel)" />
+          <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off" />
+
+          <input type="text" name="first_name" placeholder="First name" required class="form-input" />
+          <input type="email" name="email" placeholder="Email address" required class="form-input" />
+          <select name="role" required class="form-input">
+            <option value="" disabled selected>Your role</option>
+            <option>General Dentist</option>
+            <option>Pediatric Dentist</option>
+            <option>Orthodontist</option>
+            <option>Practice Owner</option>
+            <option>Dental Hygienist / Team</option>
+            <option>Other</option>
+          </select>
+          <button type="submit" class="cta-plum w-full mt-1">Register Free <span aria-hidden="true">→</span></button>
+          <p class="form-feedback text-sm text-center min-h-[1.25rem]"></p>
+        </form>
+        <div class="flex flex-wrap justify-center gap-x-4 gap-y-1 text-xs text-muted mt-3 font-semibold">
+          <span>✓ Free</span><span>✓ Live Q&amp;A</span><span>✓ Replay Included</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- ============ AS FEATURED IN (credibility for cold traffic) ============ -->
+<section class="bg-cream py-10 sm:py-12">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6">
+    <p class="text-center text-xs uppercase tracking-[0.24em] text-muted font-semibold mb-7">Dr. Dassani Has Been Featured In</p>
+    <div class="logo-marquee max-w-5xl mx-auto">
+      <div class="logo-track">
+        <!-- Set A -->
+        <img src="images/featured-forbes.png" alt="Forbes Business Council" class="featured-logo" />
+        <img src="images/featured-tedx.png" alt="TEDx" class="featured-logo" />
+        <img src="images/featured-medium.png" alt="Medium" class="featured-logo" />
+        <img src="images/featured-fox34.png" alt="Fox 34" class="featured-logo" />
+        <img src="images/featured-wboc.png" alt="WBOC" class="featured-logo" />
+        <img src="images/featured-wrde.png" alt="WRDE Coast TV" class="featured-logo" />
+        <img src="images/featured-swaay.png" alt="SWAAY" class="featured-logo" />
+        <img src="images/featured-oxford.png" alt="Oxford Talks" class="featured-logo" />
+        <img src="images/featured-brainz.png" alt="Brainz Magazine" class="featured-logo" />
+        <!-- Set B — duplicate for seamless loop (decorative) -->
+        <img src="images/featured-forbes.png" alt="" aria-hidden="true" class="featured-logo" />
+        <img src="images/featured-tedx.png" alt="" aria-hidden="true" class="featured-logo" />
+        <img src="images/featured-medium.png" alt="" aria-hidden="true" class="featured-logo" />
+        <img src="images/featured-fox34.png" alt="" aria-hidden="true" class="featured-logo" />
+        <img src="images/featured-wboc.png" alt="" aria-hidden="true" class="featured-logo" />
+        <img src="images/featured-wrde.png" alt="" aria-hidden="true" class="featured-logo" />
+        <img src="images/featured-swaay.png" alt="" aria-hidden="true" class="featured-logo" />
+        <img src="images/featured-oxford.png" alt="" aria-hidden="true" class="featured-logo" />
+        <img src="images/featured-brainz.png" alt="" aria-hidden="true" class="featured-logo" />
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ WHAT YOU'LL LEARN ============ -->
+<section class="bg-blush-soft py-14 sm:py-20 md:py-24" id="learn">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6">
+    <div class="text-center mb-10 md:mb-14" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">In One Hour</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-4">
+        What You'll <span class="italic text-green">Walk Away With</span>
+      </h2>
+      <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto">
+        No fluff, no long pitch — a generous, practical hour you can act on the very next day.
+      </p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-5 max-w-4xl mx-auto">
+      <div class="feature-card p-6 sm:p-7 flex items-start gap-4" data-aos="fade-up">
+        <span class="step-num">1</span>
+        <div>
+          <h3 class="font-serif text-xl sm:text-2xl text-plum mb-1.5">The Signs You're Already Missing</h3>
+          <p class="text-muted leading-relaxed text-sm sm:text-base">How to recognize the airway red flags hiding in patients you see every day — bruxism, crowding, mouth breathing, worn teeth, and unrefreshing sleep.</p>
+        </div>
+      </div>
+      <div class="feature-card p-6 sm:p-7 flex items-start gap-4" data-aos="fade-up" data-aos-delay="70">
+        <span class="step-num">2</span>
+        <div>
+          <h3 class="font-serif text-xl sm:text-2xl text-plum mb-1.5">Why It's All Connected</h3>
+          <p class="text-muted leading-relaxed text-sm sm:text-base">The reason these aren't separate problems — and the simple framework for treating the airway underneath them instead of the symptoms on top.</p>
+        </div>
+      </div>
+      <div class="feature-card p-6 sm:p-7 flex items-start gap-4" data-aos="fade-up">
+        <span class="step-num">3</span>
+        <div>
+          <h3 class="font-serif text-xl sm:text-2xl text-plum mb-1.5">The Practice Case</h3>
+          <p class="text-muted leading-relaxed text-sm sm:text-base">How airway care becomes a sustainable, referral-driving part of your practice — not just another CE topic that never gets implemented.</p>
+        </div>
+      </div>
+      <div class="feature-card p-6 sm:p-7 flex items-start gap-4" data-aos="fade-up" data-aos-delay="70">
+        <span class="step-num">4</span>
+        <div>
+          <h3 class="font-serif text-xl sm:text-2xl text-plum mb-1.5">Your Monday-Morning First Steps</h3>
+          <p class="text-muted leading-relaxed text-sm sm:text-base">Exactly what to do next to start screening every patient for airway — the practical starting point most courses never give you.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="text-center mt-10" data-aos="fade-up">
+      <p class="font-serif italic text-lg sm:text-xl text-plum mb-6">Plus live Q&amp;A — bring the case you can't figure out.</p>
+      <a href="#register" class="cta-plum">Register Free <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ THE SHIFT (punchy value band) ============ -->
+<section class="bg-green text-white py-14 sm:py-20 md:py-24 relative overflow-hidden">
+  <div class="max-w-4xl mx-auto px-5 sm:px-6 text-center relative z-10">
+    <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mb-5" data-aos="fade-up">Why It Matters</div>
+    <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl mb-6" data-aos="fade-up">
+      The Future Of Dentistry Isn't Doing More.
+      <span class="underline-accent italic text-pink">It's Seeing More.</span>
+    </h2>
+    <p class="text-lg sm:text-xl text-white/85 leading-relaxed max-w-2xl mx-auto" data-aos="fade-up">
+      Airway dentistry is no longer a niche — it's becoming the standard of care. This hour is the fastest way to see what that means for your patients, and for your practice.
+    </p>
+  </div>
+</section>
+
+
+<!-- ============ YOUR HOST ============ -->
+<section class="bg-cream py-14 sm:py-20 md:py-24" id="host">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 grid md:grid-cols-12 gap-10 md:gap-12 items-center">
+    <div class="md:col-span-5 flex justify-center" data-aos="fade-right">
+      <div class="photo-frame frame-lift w-full max-w-sm">
+        <div class="offset"></div>
+        <img src="images/meghna-author.jpg" alt="Dr. Meghna Dassani" class="w-full rounded-3xl object-cover aspect-[4/5]" style="box-shadow: 0 25px 55px rgba(46,11,41,0.18);" />
+      </div>
+    </div>
+    <div class="md:col-span-7 text-center md:text-left" data-aos="fade-left">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Your Host</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">
+        Taught By <span class="italic text-green">Dr. Meghna Dassani</span>
+      </h2>
+      <p class="text-base sm:text-lg text-muted leading-relaxed mb-4">
+        For more than two decades, Dr. Dassani has helped patients breathe better, sleep better, and live healthier lives — and helped dentists move beyond isolated procedures to build integrated airway practices.
+      </p>
+      <p class="text-base sm:text-lg text-muted leading-relaxed">
+        She's a practicing dentist, author of <em>Airway Is Life</em>, host of <em>The Making Of Her</em>, and founder of the <strong class="text-plum">Integrated Airway Practice&reg; Institute</strong>. This webinar is the front door to her approach.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ SOCIAL PROOF ============ -->
+<section class="bg-blush-soft py-14 sm:py-20">
+  <div class="max-w-5xl mx-auto px-5 sm:px-6 text-center">
+    <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4" data-aos="fade-up">You're In Good Company</div>
+    <h2 class="section-headline font-serif text-plum text-2xl sm:text-3xl md:text-4xl mb-8" data-aos="fade-up">
+      Join The Dentists Already Building Airway-Centered Practices
+    </h2>
+    <div class="photo-frame frame-lift max-w-4xl mx-auto" data-aos="fade-up">
+      <div class="offset"></div>
+      <img src="images/iapi-community-cohort.jpeg" alt="Dentists at an Integrated Airway Practice gathering"
+           class="w-full rounded-3xl object-cover aspect-[16/10] sm:aspect-[16/9]" style="box-shadow: 0 25px 55px rgba(46,11,41,0.18);" />
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FAQ ============ -->
+<section class="bg-cream py-14 sm:py-20 md:py-24" id="faq">
+  <div class="max-w-3xl mx-auto px-5 sm:px-6">
+    <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Frequently Asked</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl">Before You Register.</h2>
+    </div>
+    <div class="space-y-4">
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="font-serif text-lg md:text-xl text-plum">Is It Really Free?</span>
+          <span class="faq-icon text-pink text-2xl font-light">+</span>
+        </summary>
+        <p class="mt-4 text-muted leading-relaxed">Yes — completely. No credit card, no trial, no catch. It's a genuine training hour built for dentists.</p>
+      </details>
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="font-serif text-lg md:text-xl text-plum">I Can't Make It Live. Is There A Replay?</span>
+          <span class="faq-icon text-pink text-2xl font-light">+</span>
+        </summary>
+        <p class="mt-4 text-muted leading-relaxed">Register anyway — everyone who signs up gets the replay. That said, the live Q&amp;A only happens once, so join live if you can.</p>
+      </details>
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="font-serif text-lg md:text-xl text-plum">Who Is This For?</span>
+          <span class="faq-icon text-pink text-2xl font-light">+</span>
+        </summary>
+        <p class="mt-4 text-muted leading-relaxed">Dentists of every stripe — general, pediatric, and ortho-minded — plus practice owners, associates, and teams who want to bring airway into their care. No prior airway training required.</p>
+      </details>
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="font-serif text-lg md:text-xl text-plum">Will I Be Pitched?</span>
+          <span class="faq-icon text-pink text-2xl font-light">+</span>
+        </summary>
+        <p class="mt-4 text-muted leading-relaxed">This is a value-first hour — you'll leave with the full idea either way. At the end, Dr. Dassani will share how to go deeper through the <strong>Integrated Airway Practice&reg; Institute</strong>, but the training stands completely on its own.</p>
+      </details>
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="font-serif text-lg md:text-xl text-plum">Do I Get CE Credit?</span>
+          <span class="faq-icon text-pink text-2xl font-light">+</span>
+        </summary>
+        <p class="mt-4 text-muted leading-relaxed">No CE credit for this session — it's a practical introduction to airway-centered dentistry, not a formal CE course.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FINAL CTA ============ -->
+<section class="bg-hero text-white py-16 sm:py-24 md:py-28 relative overflow-hidden">
+  <div class="max-w-3xl mx-auto px-5 sm:px-6 text-center relative z-10">
+    <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl mb-6" data-aos="fade-up">
+      Learn To See The Patients<br />
+      <span class="underline-accent italic text-pink">You've Been Missing.</span>
+    </h2>
+    <p class="text-base sm:text-lg text-white/85 leading-relaxed max-w-xl mx-auto mb-9" data-aos="fade-up">
+      One free hour could change how you practice — and what your patients get from every visit. Save your spot before it fills.
+    </p>
+    <div class="flex flex-col items-center gap-4" data-aos="fade-up">
+      <a href="#register" class="cta-primary">Register Free <span aria-hidden="true">→</span></a>
+      <!-- TODO: keep this date in sync with the pills + WEBINAR_DATE constant -->
+      <p class="text-sm text-white/65">Wednesday, August 19, 2026 · 7:00 PM CT / 8:00 PM ET · Live On Zoom</p>
+      <p class="text-sm text-white/60 mt-3">
+        Already know you're ready to go deeper?
+        <a href="index.html" class="text-pink font-semibold underline underline-offset-2 hover:text-white">Explore the Institute →</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-plum-deep text-white/70 py-12 pb-24 md:pb-12">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 flex flex-col sm:flex-row gap-6 sm:gap-8 sm:items-center sm:justify-between">
+    <div>
+      <div class="flex items-center gap-3 mb-3">
+        <img src="images/iapi-logo.webp" alt="" class="h-9 w-auto" style="filter: brightness(0) invert(1); opacity: 0.9;" />
+        <span class="font-serif text-xl text-white">Integrated Airway Practice&reg;</span>
+      </div>
+      <p class="text-sm leading-relaxed max-w-md">A free webinar with Dr. Meghna Dassani — dentist, educator, and author of <em>Airway Is Life</em>.</p>
+    </div>
+    <div class="text-sm space-y-2 sm:text-right">
+      <a href="#register" class="block hover:text-pink transition">Register for the webinar</a>
+      <a href="index.html" class="block hover:text-pink transition">Explore the Institute →</a>
+      <a href="mailto:meghna@meghnadassani.com" class="block hover:text-pink transition">meghna@meghnadassani.com</a>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 mt-8 pt-6 border-t border-white/10 text-xs flex flex-col sm:flex-row justify-between gap-2 text-white/50">
+    <div>© <span id="year"></span> Sleep. Breathe. Dream LLC. All rights reserved.</div>
+    <div>Free Airway Webinar — Integrated Airway Practice&reg; Institute.</div>
+  </div>
+</footer>
+
+
+<!-- ============ MOBILE STICKY CTA ============ -->
+<div id="mobile-cta">
+  <a href="#register" class="block text-center bg-pink text-plum rounded-full py-3 text-sm font-bold">Register Free — Save My Spot →</a>
+</div>
+
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  // -----------------------------------------
+  // Registration form handler — posts to FormSubmit so no registrant is lost.
+  // On success, invites them into the next step of the funnel (the Institute page).
+  // -----------------------------------------
+  document.querySelectorAll('form[data-form-type]').forEach((form) => {
+    const feedback = form.querySelector('.form-feedback');
+    const submitBtn = form.querySelector('button[type="submit"]');
+    const originalBtnHtml = submitBtn.innerHTML;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      feedback.textContent = '';
+      feedback.style.color = '';
+      if (form.querySelector('input[name="_honey"]').value) return; // honeypot
+
+      submitBtn.disabled = true;
+      submitBtn.innerHTML = 'Saving your spot…';
+
+      try {
+        const res = await fetch(form.action, {
+          method: 'POST',
+          body: new FormData(form),
+          headers: { 'Accept': 'application/json' },
+        });
+        if (!res.ok) throw new Error('Request failed');
+
+        feedback.style.color = '#105742';
+        feedback.innerHTML = "You're registered! Check your inbox to confirm. While you wait, <a href='index.html' style='color:#52164E;font-weight:700;text-decoration:underline;'>explore the Institute&nbsp;&rarr;</a>";
+        form.reset();
+      } catch (err) {
+        feedback.style.color = '#B5208E';
+        feedback.textContent = 'Something went wrong. Please email meghna@meghnadassani.com.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = originalBtnHtml;
+      }
+    });
+  });
+
+  // -----------------------------------------
+  // Countdown to the webinar
+  // -----------------------------------------
+  // TODO: set the real webinar date/time (and keep the pills + final-CTA date line in sync).
+  // For an evergreen/on-demand webinar, remove the #countdown block and this timer.
+  const WEBINAR_DATE = new Date('2026-08-19T19:00:00-05:00'); // 7:00 PM Central
+
+  const cd = {
+    days: document.getElementById('cd-days'),
+    hours: document.getElementById('cd-hours'),
+    mins: document.getElementById('cd-mins'),
+    secs: document.getElementById('cd-secs'),
+  };
+  const cdWrap = document.getElementById('countdown');
+  const pad = (n) => String(n).padStart(2, '0');
+
+  function tick() {
+    const diff = WEBINAR_DATE - new Date();
+    if (diff <= 0) {
+      if (cdWrap) cdWrap.innerHTML = '<div class="event-pill" style="font-size:1rem;">🔴 We\'re live! Check your inbox for the Zoom link.</div>';
+      clearInterval(timer);
+      return;
+    }
+    if (cd.days)  cd.days.textContent  = pad(Math.floor(diff / 86400000));
+    if (cd.hours) cd.hours.textContent = pad(Math.floor((diff % 86400000) / 3600000));
+    if (cd.mins)  cd.mins.textContent  = pad(Math.floor((diff % 3600000) / 60000));
+    if (cd.secs)  cd.secs.textContent  = pad(Math.floor((diff % 60000) / 1000));
+  }
+  const timer = setInterval(tick, 1000);
+  tick();
+
+  // -----------------------------------------
+  // Non-critical UI (animations, nav, scroll progress)
+  // -----------------------------------------
+  try {
+    if (typeof AOS !== 'undefined') {
+      AOS.init({ once: true, duration: 800, easing: 'ease-out-cubic', offset: 60 });
+    }
+    const yearEl = document.getElementById('year');
+    if (yearEl) yearEl.textContent = new Date().getFullYear();
+
+    const stickyNav = document.getElementById('sticky-nav');
+    const mobileCta = document.getElementById('mobile-cta');
+    const progressBar = document.getElementById('scroll-progress');
+
+    function onScroll() {
+      const y = window.scrollY;
+      if (y > 520) {
+        stickyNav && stickyNav.classList.add('visible');
+        mobileCta && mobileCta.classList.add('visible');
+      } else {
+        stickyNav && stickyNav.classList.remove('visible');
+        mobileCta && mobileCta.classList.remove('visible');
+      }
+      if (progressBar) {
+        const docH = document.documentElement.scrollHeight - window.innerHeight;
+        progressBar.style.width = docH > 0 ? (y / docH * 100) + '%' : '0%';
+      }
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  } catch (err) {
+    console.error('Non-critical UI script error:', err);
+  }
+</script>
+
+</body>
+</html>
