@@ -252,6 +252,13 @@
       + '&body=' + encodeURIComponent(EV_DETAILS)
       + '&location=' + encodeURIComponent(EV_LOCATION);
 
+    // After adding the event to their calendar, continue the funnel to the main
+    // landing page (the enrollment page). Google/Outlook open in a new tab, so this
+    // tab slides to the Institute; the .ics download fires first, then we continue.
+    const NEXT_PAGE = '/';
+    const goNext = (delay) => setTimeout(() => window.location.assign(NEXT_PAGE), delay);
+    [g, o].forEach((el) => { if (el) el.addEventListener('click', () => goNext(800)); });
+
     const a = document.getElementById('cal-apple');
     if (a) a.addEventListener('click', (e) => {
       e.preventDefault();
@@ -273,6 +280,7 @@
       link.href = url; link.download = 'airway-webinar.ics';
       document.body.appendChild(link); link.click(); document.body.removeChild(link);
       setTimeout(() => URL.revokeObjectURL(url), 1000);
+      goNext(1100); // then continue to the Institute (main landing page)
     });
   } catch (err) { console.error('Calendar link error:', err); }
 
