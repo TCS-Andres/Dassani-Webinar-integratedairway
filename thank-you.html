@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Thank-you / confirmation page — keep it out of search results -->
+<meta name="robots" content="noindex, nofollow" />
+<title>You're Registered! — Free Airway Webinar with Dr. Meghna Dassani</title>
+<meta name="description" content="Your spot for the free airway webinar with Dr. Meghna Dassani is confirmed. Add it to your calendar and get ready." />
+
+<!--
+  CONVERSION TRACKING
+  TODO: this is the page to fire your "Registration Complete" conversion event.
+  Paste your Meta Pixel (fbq('track','CompleteRegistration')) and/or Google Ads /
+  GA4 conversion snippet here so ad platforms can optimize toward registrations.
+-->
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Allison&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  /* Dr. Meghna Dassani — personal brand palette */
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream: '#F5ECE8', 'cream-deep': '#EFE2DB', ink: '#1A1A1A',
+          pink: '#FEB2D7', 'pink-soft': '#FFDCEC', plum: '#52164E',
+          'plum-deep': '#2E0B29', green: '#105742', navy: '#2F3061', muted: '#6B7280',
+        },
+        fontFamily: {
+          serif: ['"DM Serif Display"', 'Georgia', 'serif'],
+          sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+          script: ['"Allison"', 'cursive'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html, body { overflow-x: clip; overscroll-behavior-y: none; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; color: #1A1A1A; background: #F5ECE8; }
+  .font-serif { font-weight: 400; }
+
+  .bg-hero {
+    background:
+      radial-gradient(circle at 16% 14%, rgba(254,178,215,0.22) 0%, transparent 44%),
+      radial-gradient(circle at 88% 86%, rgba(16,87,66,0.30) 0%, transparent 46%),
+      linear-gradient(135deg, #52164E 0%, #2F3061 100%);
+  }
+  .bg-blush-soft { background: linear-gradient(180deg, #F5ECE8 0%, #FFDCEC 100%); }
+  .bg-plum-deep { background: #2E0B29; }
+
+  .accent-script { font-family: 'Allison', cursive; color: #FEB2D7; line-height: 0.7; display: inline-block; }
+
+  /* CTAs */
+  .cta-primary {
+    background: #FEB2D7; color: #52164E; font-weight: 700; padding: 1rem 1.75rem; border-radius: 9999px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+    box-shadow: 0 10px 28px rgba(254,178,215,0.35), 0 2px 6px rgba(46,11,41,0.25);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease; text-decoration: none; line-height: 1.2;
+  }
+  .cta-primary:hover { transform: translateY(-2px) scale(1.02); background: #FFC7E3; box-shadow: 0 14px 36px rgba(254,178,215,0.5), 0 2px 8px rgba(46,11,41,0.28); }
+  .cta-plum {
+    background: #52164E; color: #FFF; font-weight: 700; padding: 1rem 1.75rem; border-radius: 9999px;
+    display: inline-flex; align-items: center; justify-content: center; gap: 0.6rem;
+    box-shadow: 0 10px 28px rgba(82,22,78,0.25); transition: all 0.18s ease; text-decoration: none; line-height: 1.2;
+  }
+  .cta-plum:hover { background: #2F3061; transform: translateY(-2px) scale(1.02); box-shadow: 0 14px 36px rgba(47,48,97,0.35); }
+
+  /* Success badge */
+  .success-badge {
+    width: 88px; height: 88px; border-radius: 9999px; background: #105742;
+    display: flex; align-items: center; justify-content: center; margin: 0 auto;
+    box-shadow: 0 14px 40px rgba(16,87,66,0.45), 0 0 0 8px rgba(254,178,215,0.14);
+  }
+
+  /* Add-to-calendar buttons */
+  .cal-btn {
+    display: inline-flex; align-items: center; gap: 0.5rem; background: #FFFFFF;
+    border: 1.5px solid rgba(82,22,78,0.28); color: #52164E; border-radius: 9999px;
+    padding: 0.6rem 1.15rem; font-weight: 600; font-size: 0.9rem; text-decoration: none;
+    transition: all 0.18s ease; cursor: pointer;
+  }
+  .cal-btn:hover { background: #52164E; color: #FFF; border-color: #52164E; transform: translateY(-1px); }
+
+  /* Cards / bits reused from the funnel pages */
+  .offer-card {
+    background: #FFFFFF; border-radius: 24px; padding: 2.5rem;
+    box-shadow: 0 20px 50px rgba(46,11,41,0.10), 0 2px 8px rgba(46,11,41,0.05); border: 1px solid rgba(82,22,78,0.10);
+  }
+  .event-pill {
+    display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(82,22,78,0.06);
+    border: 1px solid rgba(82,22,78,0.12); border-radius: 9999px; padding: 0.45rem 1rem;
+    font-size: 0.875rem; font-weight: 600; color: #52164E;
+  }
+  .check-bullet { display: flex; align-items: flex-start; gap: 0.85rem; padding: 0.45rem 0; }
+  .check-bullet::before {
+    content: ''; flex-shrink: 0; width: 24px; height: 24px; margin-top: 0.15rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23FEB2D7'/%3E%3Cpath d='M7 12.5l3.3 3.3L17 8.4' fill='none' stroke='%2352164E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat; background-position: center; background-size: contain;
+  }
+  .photo-frame { position: relative; }
+  .photo-frame .offset { position: absolute; inset: -0.85rem; background: rgba(255,220,236,0.55); border-radius: 2rem; transform: rotate(-3deg); z-index: 0; }
+  .photo-frame img { position: relative; z-index: 1; }
+
+  .section-headline { letter-spacing: -0.01em; line-height: 1.06; }
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+
+  @media (max-width: 640px) {
+    .offer-card { padding: 1.6rem; border-radius: 20px; }
+    .cta-primary, .cta-plum { padding: 0.95rem 1.4rem; }
+    .success-badge { width: 76px; height: 76px; }
+    .photo-frame .offset { inset: -0.6rem; border-radius: 1.5rem; }
+  }
+</style>
+</head>
+
+<body class="antialiased">
+
+<!-- ============ TOP BAR ============ -->
+<header class="bg-hero text-white">
+  <div class="max-w-5xl mx-auto px-5 sm:px-6 py-6 flex items-center gap-3">
+    <img src="images/iapi-logo.webp" alt="" class="h-8 sm:h-9 w-auto" style="filter: brightness(0) invert(1);" />
+    <span class="font-serif text-lg sm:text-xl tracking-wide">Integrated Airway Practice&reg;</span>
+  </div>
+
+  <!-- ============ CONFIRMATION ============ -->
+  <div class="max-w-3xl mx-auto px-5 sm:px-6 pb-16 sm:pb-20 pt-6 sm:pt-8 text-center">
+    <div class="success-badge" data-aos="zoom-in">
+      <svg viewBox="0 0 24 24" fill="none" class="w-11 h-11 sm:w-12 sm:h-12" aria-hidden="true">
+        <path d="M5 12.5l4.2 4.2L19 7" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mt-7 mb-3" data-aos="fade-up">You're On The List</div>
+    <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl mb-4" data-aos="fade-up" data-aos-delay="80">
+      You're <span class="accent-script text-pink text-[3.6rem] sm:text-[5rem]">Registered!</span>
+    </h1>
+    <p class="text-base sm:text-lg text-white/90 leading-relaxed max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="160">
+      Your spot for the free webinar is saved. Check your inbox to confirm — your Zoom link and a reminder before we go live are on the way.
+    </p>
+
+    <!-- Details + add to calendar -->
+    <div class="offer-card text-ink max-w-xl mx-auto mt-10 text-left" data-aos="fade-up" data-aos-delay="200">
+      <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-3 text-center">The Webinar</div>
+      <!-- TODO: keep this date in sync with webinar.html (pills, final CTA, WEBINAR_DATE) and the JS constants below. -->
+      <div class="text-center mb-6">
+        <div class="font-serif text-2xl sm:text-3xl text-plum mb-1">Wednesday, August 19, 2026</div>
+        <div class="text-muted font-semibold">7:00 PM CT / 8:00 PM ET · Live On Zoom</div>
+      </div>
+      <div class="text-xs tracking-[0.2em] uppercase font-semibold text-plum mb-3 text-center">Add To Your Calendar</div>
+      <div class="flex flex-wrap justify-center gap-2.5">
+        <a id="cal-google" class="cal-btn" target="_blank" rel="noopener">📅 Google</a>
+        <a id="cal-outlook" class="cal-btn" target="_blank" rel="noopener">📅 Outlook</a>
+        <a id="cal-apple" class="cal-btn" href="#">📅 Apple / .ics</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+
+<!-- ============ WHAT'S NEXT ============ -->
+<section class="bg-cream py-14 sm:py-20">
+  <div class="max-w-2xl mx-auto px-5 sm:px-6">
+    <div class="text-center mb-8" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-3">What's Next</div>
+      <h2 class="section-headline font-serif text-plum text-2xl sm:text-3xl md:text-4xl">Three Quick Things</h2>
+    </div>
+    <ul class="max-w-lg mx-auto" data-aos="fade-up">
+      <li class="check-bullet"><span><strong>Check your email.</strong> Your confirmation (and the Zoom link) is on its way — add it to your calendar above so you don't miss it.</span></li>
+      <li class="check-bullet"><span><strong>Come with a case.</strong> The most useful part is the live Q&amp;A — bring the patient or question you can't figure out.</span></li>
+      <li class="check-bullet"><span><strong>Can't make it live?</strong> No problem — every registrant gets the replay, so you're covered either way.</span></li>
+    </ul>
+  </div>
+</section>
+
+
+<!-- ============ SOFT HAND-OFF TO THE INSTITUTE ============ -->
+<section class="bg-blush-soft py-14 sm:py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 grid md:grid-cols-12 gap-10 md:gap-12 items-center">
+    <div class="md:col-span-5 flex justify-center" data-aos="fade-right">
+      <div class="photo-frame w-full max-w-sm">
+        <div class="offset"></div>
+        <img src="images/iapi-community-cohort.jpeg" alt="Dentists at an Integrated Airway Practice gathering"
+             class="w-full rounded-3xl object-cover aspect-[4/3]" style="box-shadow: 0 25px 55px rgba(46,11,41,0.18);" />
+      </div>
+    </div>
+    <div class="md:col-span-7 text-center md:text-left" data-aos="fade-left">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">While You Wait</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">
+        See Where This <span class="italic text-green">Leads.</span>
+      </h2>
+      <p class="text-base sm:text-lg text-muted leading-relaxed mb-7">
+        The webinar is the front door. Behind it is the <strong class="text-plum">Integrated Airway Practice&reg; Institute</strong> — Dr. Dassani's complete system for building a thriving, airway-centered practice, with a private community of dentists doing the same. Have a look before we go live.
+      </p>
+      <a href="/" class="cta-plum">Explore The Institute <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-plum-deep text-white/70 py-10">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 flex flex-col sm:flex-row gap-4 sm:items-center sm:justify-between">
+    <div class="flex items-center gap-3">
+      <img src="images/iapi-logo.webp" alt="" class="h-8 w-auto" style="filter: brightness(0) invert(1); opacity: 0.9;" />
+      <span class="font-serif text-lg text-white">Integrated Airway Practice&reg;</span>
+    </div>
+    <div class="text-xs text-white/50">© <span id="year"></span> Sleep. Breathe. Dream LLC. All rights reserved.</div>
+  </div>
+</footer>
+
+
+<!-- ============ SCRIPTS ============ -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  // -----------------------------------------
+  // Add-to-calendar links (built from a single date pair)
+  // -----------------------------------------
+  // TODO: set the real webinar start/end (keep in sync with webinar.html + the displayed date above).
+  const WEBINAR_START = new Date('2026-08-19T19:00:00-05:00'); // 7:00 PM Central
+  const WEBINAR_END   = new Date('2026-08-19T20:00:00-05:00'); // 8:00 PM Central
+  const EV_TITLE = 'Free Airway Webinar with Dr. Meghna Dassani';
+  const EV_DETAILS = 'Your free 60-minute airway training for dentists with Dr. Meghna Dassani. The Zoom link will be emailed to you before the event.';
+  const EV_LOCATION = 'Online (Zoom)';
+
+  const stampUTC = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); // YYYYMMDDTHHMMSSZ
+
+  try {
+    const g = document.getElementById('cal-google');
+    if (g) g.href = 'https://calendar.google.com/calendar/render?action=TEMPLATE'
+      + '&text=' + encodeURIComponent(EV_TITLE)
+      + '&dates=' + stampUTC(WEBINAR_START) + '/' + stampUTC(WEBINAR_END)
+      + '&details=' + encodeURIComponent(EV_DETAILS)
+      + '&location=' + encodeURIComponent(EV_LOCATION);
+
+    const o = document.getElementById('cal-outlook');
+    if (o) o.href = 'https://outlook.live.com/calendar/0/deeplink/compose?path=/calendar/action/compose&rru=addevent'
+      + '&subject=' + encodeURIComponent(EV_TITLE)
+      + '&startdt=' + WEBINAR_START.toISOString()
+      + '&enddt=' + WEBINAR_END.toISOString()
+      + '&body=' + encodeURIComponent(EV_DETAILS)
+      + '&location=' + encodeURIComponent(EV_LOCATION);
+
+    const a = document.getElementById('cal-apple');
+    if (a) a.addEventListener('click', (e) => {
+      e.preventDefault();
+      const ics = [
+        'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Integrated Airway Practice//Webinar//EN',
+        'CALSCALE:GREGORIAN', 'METHOD:PUBLISH', 'BEGIN:VEVENT',
+        'UID:iapi-webinar-' + stampUTC(WEBINAR_START) + '@meghnadassani.com',
+        'DTSTAMP:' + stampUTC(new Date()),
+        'DTSTART:' + stampUTC(WEBINAR_START),
+        'DTEND:' + stampUTC(WEBINAR_END),
+        'SUMMARY:' + EV_TITLE,
+        'DESCRIPTION:' + EV_DETAILS,
+        'LOCATION:' + EV_LOCATION,
+        'END:VEVENT', 'END:VCALENDAR'
+      ].join('\r\n');
+      const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url; link.download = 'airway-webinar.ics';
+      document.body.appendChild(link); link.click(); document.body.removeChild(link);
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    });
+  } catch (err) { console.error('Calendar link error:', err); }
+
+  const yearEl = document.getElementById('year');
+  if (yearEl) yearEl.textContent = new Date().getFullYear();
+  if (typeof AOS !== 'undefined') AOS.init({ once: true, duration: 700, easing: 'ease-out-cubic', offset: 40 });
+</script>
+
+</body>
+</html>

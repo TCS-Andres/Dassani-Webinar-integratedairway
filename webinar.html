@@ -751,9 +751,10 @@
         });
         if (!res.ok) throw new Error('Request failed');
 
-        feedback.style.color = '#105742';
-        feedback.innerHTML = "You're registered! Check your inbox to confirm. While you wait, <a href='/' style='color:#52164E;font-weight:700;text-decoration:underline;'>explore the Institute&nbsp;&rarr;</a>";
-        form.reset();
+        // Registration captured → send them to the thank-you page (funnel step 2:
+        // confirmation, add-to-calendar, and the soft hand-off to the Institute).
+        window.location.assign('/thank-you');
+        return;
       } catch (err) {
         feedback.style.color = '#B5208E';
         feedback.textContent = 'Something went wrong. Please email meghna@meghnadassani.com.';
