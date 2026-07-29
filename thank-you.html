@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<!-- Thank-you / confirmation page — keep it out of search results -->
+<!-- Thank-you / confirmation page, keep it out of search results -->
 <meta name="robots" content="noindex, nofollow" />
-<title>You're Registered! — Free Airway Webinar with Dr. Meghna Dassani</title>
+<title>You're Registered! Free Airway Webinar with Dr. Meghna Dassani</title>
 <meta name="description" content="Your spot for the free airway webinar with Dr. Meghna Dassani is confirmed. Add it to your calendar and get ready." />
 
 <!--
@@ -25,7 +25,7 @@
 
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-  /* Dr. Meghna Dassani — personal brand palette */
+  /* Dr. Meghna Dassani, personal brand palette */
   tailwind.config = {
     theme: {
       extend: {
@@ -147,7 +147,7 @@
       You're <span class="accent-script text-pink text-[3.6rem] sm:text-[5rem]">Registered!</span>
     </h1>
     <p class="text-base sm:text-lg text-white/90 leading-relaxed max-w-xl mx-auto" data-aos="fade-up" data-aos-delay="160">
-      Your spot for the free webinar is saved. Check your inbox to confirm — your Zoom link and a reminder before we go live are on the way.
+      Your spot for the free webinar is saved. Check your inbox to confirm, your Zoom link and a reminder before we go live are on the way.
     </p>
 
     <!-- Details + add to calendar -->
@@ -177,9 +177,9 @@
       <h2 class="section-headline font-serif text-plum text-2xl sm:text-3xl md:text-4xl">Three Quick Things</h2>
     </div>
     <ul class="max-w-lg mx-auto" data-aos="fade-up">
-      <li class="check-bullet"><span><strong>Check your email.</strong> Your confirmation (and the Zoom link) is on its way — add it to your calendar above so you don't miss it.</span></li>
-      <li class="check-bullet"><span><strong>Come with a case.</strong> The most useful part is the live Q&amp;A — bring the patient or question you can't figure out.</span></li>
-      <li class="check-bullet"><span><strong>Can't make it live?</strong> No problem — every registrant gets the replay, so you're covered either way.</span></li>
+      <li class="check-bullet"><span><strong>Check your email.</strong> Your confirmation (and the Zoom link) is on its way, add it to your calendar above so you don't miss it.</span></li>
+      <li class="check-bullet"><span><strong>Come with a case.</strong> The most useful part is the live Q&amp;A, bring the patient or question you can't figure out.</span></li>
+      <li class="check-bullet"><span><strong>Can't make it live?</strong> No problem, every registrant gets the replay, so you're covered either way.</span></li>
     </ul>
   </div>
 </section>
@@ -201,7 +201,7 @@
         See Where This <span class="italic text-green">Leads.</span>
       </h2>
       <p class="text-base sm:text-lg text-muted leading-relaxed mb-7">
-        The webinar is the front door. Behind it is the <strong class="text-plum">Integrated Airway Practice&reg; Institute</strong> — Dr. Dassani's complete system for building a thriving, airway-centered practice, with a private community of dentists doing the same. Have a look before we go live.
+        The webinar is the front door. Behind it is the <strong class="text-plum">Integrated Airway Practice&reg; Institute</strong>, Dr. Dassani's complete system for building a thriving, airway-centered practice, with a private community of dentists doing the same. Have a look before we go live.
       </p>
       <a href="/" class="cta-plum">Explore The Institute <span aria-hidden="true">→</span></a>
     </div>
@@ -230,11 +230,13 @@
   // TODO: set the real webinar start/end (keep in sync with webinar.html + the displayed date above).
   const WEBINAR_START = new Date('2026-08-26T19:00:00-05:00'); // 7:00 PM Central
   const WEBINAR_END   = new Date('2026-08-26T20:00:00-05:00'); // 8:00 PM Central
-  const EV_TITLE = 'Free Airway Webinar with Dr. Meghna Dassani';
-  const EV_DETAILS = 'Your free 60-minute airway training for dentists with Dr. Meghna Dassani. The Zoom link will be emailed to you before the event.';
-  const EV_LOCATION = 'Online (Zoom)';
+  const EV_TITLE = 'The Integrated Airway Practice Institute: Founding Cohort';
+  const EV_DETAILS = 'A guided implementation experience for dentists ready to integrate adult and pediatric airway care into their practice without creating chaos, confusing their team, or depending entirely on the doctor.\n\nJoin Zoom: https://us02web.zoom.us/j/89710206452';
+  const EV_LOCATION = 'https://us02web.zoom.us/j/89710206452';
 
   const stampUTC = (d) => d.toISOString().replace(/[-:]/g, '').replace(/\.\d{3}/, ''); // YYYYMMDDTHHMMSSZ
+  // Escape iCalendar TEXT values (backslash, newline, comma, semicolon) per RFC 5545.
+  const icsText = (s) => String(s).replace(/\\/g, '\\\\').replace(/\r?\n/g, '\\n').replace(/,/g, '\\,').replace(/;/g, '\\;');
 
   try {
     const g = document.getElementById('cal-google');
@@ -269,9 +271,9 @@
         'DTSTAMP:' + stampUTC(new Date()),
         'DTSTART:' + stampUTC(WEBINAR_START),
         'DTEND:' + stampUTC(WEBINAR_END),
-        'SUMMARY:' + EV_TITLE,
-        'DESCRIPTION:' + EV_DETAILS,
-        'LOCATION:' + EV_LOCATION,
+        'SUMMARY:' + icsText(EV_TITLE),
+        'DESCRIPTION:' + icsText(EV_DETAILS),
+        'LOCATION:' + icsText(EV_LOCATION),
         'END:VEVENT', 'END:VCALENDAR'
       ].join('\r\n');
       const blob = new Blob([ics], { type: 'text/calendar;charset=utf-8' });
