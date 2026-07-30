@@ -736,6 +736,31 @@
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
   // -----------------------------------------
+  // Kit (ConvertKit) subscribe.
+  // Public form endpoint for "IAPI Webinar Aug 26 Registration" (form id 9743777). This is
+  // the endpoint Kit's own embed code posts to, so it is safe in the browser and needs no
+  // API key. Subscribing here is what applies the "IAPI Webinar Aug 26" tag, which in turn
+  // fires the confirmation email and qualifies them for the scheduled reminder broadcasts.
+  // -----------------------------------------
+  const KIT_FORM_ENDPOINT = 'https://app.kit.com/forms/9743777/subscriptions';
+
+  function subscribeToKit(fd) {
+    const kit = new FormData();
+    kit.append('email_address', fd.get('email') || '');
+    kit.append('fields[first_name]', fd.get('first_name') || '');
+    kit.append('fields[last_name]', fd.get('last_name') || '');
+    if (fd.get('role')) kit.append('fields[role]', fd.get('role'));
+    kit.append('fields[email_consent]', fd.get('consent') ? 'yes' : 'no');
+
+    return fetch(KIT_FORM_ENDPOINT, {
+      method: 'POST',
+      body: kit,
+      headers: { 'Accept': 'application/json' },
+      mode: 'cors',
+    }).catch(() => { /* non-blocking: Web3Forms already captured the lead */ });
+  }
+
+  // -----------------------------------------
   // Registration form handler. Posts to Web3Forms, then forwards to /thank-you on success.
   // On success, invites them into the next step of the funnel (the Institute page).
   // -----------------------------------------
@@ -755,9 +780,15 @@
       submitBtn.innerHTML = 'Saving your spot…';
 
       try {
+        const fd = new FormData(form);
+
+        // Fire both at once. Kit is deliberately not awaited for success: if Kit is slow or
+        // down, the registration still completes and the person still reaches /thank-you.
+        subscribeToKit(fd);
+
         const res = await fetch(form.action, {
           method: 'POST',
-          body: new FormData(form),
+          body: fd,
           headers: { 'Accept': 'application/json' },
         });
         const data = await res.json().catch(() => ({}));
