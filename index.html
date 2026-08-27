@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Integrated Airway Practice Institute — Build The Airway-Centered Practice Your Patients Need | Dr. Meghna Dassani</title>
-<meta name="description" content="Airway dentistry is no longer a niche — it's becoming the standard of care. The Integrated Airway Practice Institute is Dr. Meghna Dassani's complete system to help dentists diagnose, treat, and build a thriving airway-centered practice. Enroll now or join the free webinar." />
+<meta name="description" content="Airway dentistry is no longer a niche. It's becoming the standard of care. The Integrated Airway Practice Institute is Dr. Meghna Dassani's complete system to help dentists diagnose, treat, and build a thriving airway-centered practice. Enroll now or schedule a call." />
 
 <!-- Open Graph (iMessage, Facebook, LinkedIn, Slack, etc.) -->
 <!-- TODO: swap og:image for a program-specific OG graphic once designed (1200x630 recommended). Using a repo-hosted photo of Dr. Dassani as placeholder. -->
@@ -174,7 +174,7 @@
     box-shadow: 0 14px 36px rgba(47,48,97,0.35);
   }
 
-  /* --- Green outline CTA for light sections (secondary: Join Free Webinar) --- */
+  /* --- Green outline CTA for light sections (secondary: Schedule A Call) --- */
   .cta-plum-outline {
     background: transparent;
     color: #52164E;
@@ -492,7 +492,6 @@
       <span class="font-serif text-lg sm:text-xl tracking-wide hidden sm:inline">Integrated Airway Practice&reg;</span>
     </div>
     <div class="hidden md:flex items-center gap-6 text-white/85">
-      <a href="/webinar" class="hover:text-pink transition">Free Webinar</a>
       <a href="#included" class="hover:text-pink transition">What's Included</a>
       <a href="#framework" class="hover:text-pink transition">The Framework</a>
       <a href="#enroll" class="hover:text-pink transition font-semibold">Enroll</a>
@@ -531,8 +530,8 @@
           Enroll Now
           <span aria-hidden="true">→</span>
         </a>
-        <a href="/webinar" class="cta-outline sm:flex-1">
-          Join Free Webinar
+        <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="cta-outline sm:flex-1">
+          Schedule A Call
         </a>
       </div>
     </div>
@@ -552,66 +551,6 @@
     </div>
   </div>
 </header>
-
-
-<!-- ============ FREE WEBINAR (top-of-funnel signup) ============ -->
-<section class="bg-blush-soft pb-14 sm:pb-20 md:pb-24 pt-12 sm:pt-16 md:pt-20" id="webinar">
-  <div class="max-w-5xl mx-auto px-5 sm:px-6">
-
-    <div class="text-center mb-8 md:mb-10" data-aos="fade-up">
-      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Free Live Webinar</div>
-      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-4">
-        Start With The <span class="italic text-green">Free Webinar.</span>
-      </h2>
-      <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto">
-        Not ready to enroll? Start here. Join Dr. Dassani's free live webinar — the fastest way to see what airway-centered dentistry can do for your patients and your practice.
-      </p>
-    </div>
-
-    <div class="grid lg:grid-cols-2 gap-8 lg:gap-10 items-center">
-
-      <!-- Video -->
-      <div class="relative z-20" data-aos="fade-up">
-        <!--
-          VSL EMBED
-          The play button lazy-loads the real player on click (no heavy iframe on page load).
-          TODO: paste the VSL embed URL into the VSL_EMBED_URL constant in the script at the
-          bottom of this file (Vimeo: https://player.vimeo.com/video/ID · YouTube: https://www.youtube.com/embed/ID).
-          Until a URL is set, the play button is replaced by a "coming soon" chip automatically.
-        -->
-        <div id="vsl-frame" class="relative aspect-video rounded-[24px] overflow-hidden bg-plum"
-             style="box-shadow: 0 30px 70px rgba(46,11,41,0.28), 0 4px 14px rgba(46,11,41,0.12); border: 1px solid rgba(82,22,78,0.12);">
-          <img src="images/meghna-hero.jpeg" alt="Dr. Meghna Dassani" class="absolute inset-0 w-full h-full object-cover" />
-          <div class="absolute inset-0 bg-gradient-to-t from-plum-deep/85 via-plum/15 to-transparent" aria-hidden="true"></div>
-
-          <div class="absolute left-5 right-5 bottom-5 sm:left-6 sm:right-6 sm:bottom-6 text-left pointer-events-none">
-            <div class="text-pink uppercase tracking-[0.2em] text-[0.6rem] sm:text-xs font-semibold mb-1.5">A Message From Dr. Dassani</div>
-            <p class="font-serif italic text-white text-base sm:text-xl md:text-2xl leading-snug max-w-sm">"Give Me One Hour. I'll Change How You See Your Patients."</p>
-          </div>
-
-          <span class="vsl-soon absolute top-4 right-4 hidden items-center gap-2 bg-pink text-plum text-[0.7rem] sm:text-xs font-bold tracking-[0.12em] uppercase px-3 py-1.5 rounded-full shadow-lg">
-            🎬 Video Coming Soon
-          </span>
-
-          <button type="button" class="vsl-play absolute inset-0 w-full h-full flex items-center justify-center group cursor-pointer" aria-label="Play the message from Dr. Dassani">
-            <span class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-pink flex items-center justify-center transition-transform duration-200 group-hover:scale-110"
-                  style="box-shadow: 0 10px 28px rgba(254,178,215,0.5), 0 2px 6px rgba(46,11,41,0.25);">
-              <svg viewBox="0 0 24 24" fill="#52164E" class="w-8 h-8 sm:w-9 sm:h-9 ml-1" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg>
-            </span>
-          </button>
-        </div>
-      </div>
-
-      <!-- Hand-off to the dedicated webinar registration page (single signup surface) -->
-      <div class="offer-card text-center flex flex-col justify-center" data-aos="fade-up" data-aos-delay="80">
-        <h3 class="font-serif text-2xl text-plum mb-2">Save Your Spot</h3>
-        <p class="text-muted leading-relaxed mb-6">Free, live, and built for dentists — spot the airway patients you're already seeing, and learn what to do about them. We'll send the date, the Zoom link, and the replay.</p>
-        <a href="/webinar" class="cta-plum w-full">Join Free Webinar <span aria-hidden="true">→</span></a>
-        <p class="text-xs text-muted mt-4">Free · Live On Zoom · Replay Included</p>
-      </div>
-    </div>
-  </div>
-</section>
 
 
 <!-- ============ THE PROBLEM ============ -->
@@ -1089,10 +1028,10 @@
 
       <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
         <summary class="flex items-center justify-between gap-4">
-          <span class="font-serif text-lg md:text-xl text-plum">Is There A Free Option To Start?</span>
+          <span class="font-serif text-lg md:text-xl text-plum">Can I Talk To Someone First?</span>
           <span class="faq-icon text-pink text-2xl font-light">+</span>
         </summary>
-        <p class="mt-4 text-muted leading-relaxed">Yes. Join the <a href="/webinar" class="text-plum font-semibold underline decoration-pink decoration-2 underline-offset-2">free live webinar</a> first — it's the best way to experience Dr. Dassani's approach before you enroll in the membership.</p>
+        <p class="mt-4 text-muted leading-relaxed">Yes. <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="text-plum font-semibold underline decoration-pink decoration-2 underline-offset-2">Schedule a call</a> and we'll walk through where your practice is today, where the gaps are, and whether the Institute is the right next step for you.</p>
       </details>
 
       <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
@@ -1125,12 +1064,12 @@
     </h2>
 
     <p class="text-base sm:text-lg md:text-xl text-white/85 leading-relaxed max-w-2xl mx-auto mb-9" data-aos="fade-up">
-      Build the practice your patients need — and become the clinician your community trusts. Enroll now, or start free with the webinar.
+      Build the practice your patients need, and become the clinician your community trusts. Enroll now, or schedule a call to talk it through first.
     </p>
 
     <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 max-w-xl mx-auto" data-aos="fade-up">
       <a href="#enroll" class="cta-primary sm:flex-1">Enroll Now <span aria-hidden="true">→</span></a>
-      <a href="/webinar" class="cta-outline sm:flex-1">Join Free Webinar</a>
+      <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="cta-outline sm:flex-1">Schedule A Call</a>
     </div>
     <p class="text-sm text-white/60 mt-6" data-aos="fade-up">Annual membership · $649/mo or $7,000 paid in full</p>
   </div>
@@ -1150,7 +1089,6 @@
 
     <div class="text-sm space-y-2">
       <div class="text-white font-semibold uppercase tracking-widest text-xs mb-2">The Institute</div>
-      <a href="/webinar" class="block hover:text-pink transition">Free webinar</a>
       <a href="#included" class="block hover:text-pink transition">What's included</a>
       <a href="#framework" class="block hover:text-pink transition">The framework</a>
       <a href="#community" class="block hover:text-pink transition">The community</a>
@@ -1175,7 +1113,7 @@
 <!-- ============ MOBILE STICKY CTA (two paths) ============ -->
 <div id="mobile-cta">
   <div class="flex items-center gap-2.5">
-    <a href="/webinar" class="flex-1 text-center border border-white/45 text-white rounded-full py-2.5 text-sm font-semibold">Free Webinar</a>
+    <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="flex-1 text-center border border-white/45 text-white rounded-full py-2.5 text-sm font-semibold">Schedule A Call</a>
     <a href="#enroll" class="flex-1 text-center bg-pink text-plum rounded-full py-2.5 text-sm font-bold">Enroll Now</a>
   </div>
 </div>
@@ -1185,7 +1123,7 @@
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
   // -----------------------------------------
-  // Form handlers (free webinar + curriculum lead) — attached FIRST so they work
+  // Form handlers (curriculum lead) — attached FIRST so they work
   // even if AOS or another external script fails to load. Post to FormSubmit so no
   // lead is lost while the Kit (ConvertKit) automation is being set up.
   // -----------------------------------------
@@ -1227,38 +1165,6 @@
       }
     });
   });
-
-  // -----------------------------------------
-  // VSL — lazy-load the player on click
-  // -----------------------------------------
-  // TODO: paste the embed URL when the webinar video is ready, e.g.
-  //   Vimeo:   'https://player.vimeo.com/video/123456789'
-  //   YouTube: 'https://www.youtube.com/embed/VIDEO_ID'
-  // Leave empty ('') to show the "Video coming soon" chip instead of a play button.
-  const VSL_EMBED_URL = '';
-
-  const vslFrame = document.getElementById('vsl-frame');
-  if (vslFrame) {
-    const playBtn = vslFrame.querySelector('.vsl-play');
-    const soonChip = vslFrame.querySelector('.vsl-soon');
-
-    if (!VSL_EMBED_URL) {
-      if (playBtn) playBtn.remove();
-      if (soonChip) { soonChip.classList.remove('hidden'); soonChip.classList.add('inline-flex'); }
-    } else if (playBtn) {
-      playBtn.addEventListener('click', () => {
-        const iframe = document.createElement('iframe');
-        iframe.src = VSL_EMBED_URL + (VSL_EMBED_URL.includes('?') ? '&' : '?') + 'autoplay=1';
-        iframe.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
-        iframe.allowFullscreen = true;
-        iframe.title = 'A message from Dr. Meghna Dassani';
-        iframe.className = 'absolute inset-0 w-full h-full';
-        iframe.style.border = '0';
-        vslFrame.innerHTML = '';
-        vslFrame.appendChild(iframe);
-      }, { once: true });
-    }
-  }
 
   // -----------------------------------------
   // Non-critical UI (animations, nav, scroll progress)
