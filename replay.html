@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Webinar Replay + Enrollment Offer | Integrated Airway Practice Institute</title>
+<meta name="description" content="Watch the replay of The Airway Patients Are Already In Your Chair, then enroll in the Integrated Airway Practice Institute before Friday, September 4 at 11:59 PM Central and get a free 30 minute one to one session with Dr. Meghna Dassani." />
+<meta name="robots" content="noindex, follow" />
+
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Integrated Airway Practice Institute" />
+<meta property="og:title" content="Your Webinar Replay + A Closing Offer" />
+<meta property="og:description" content="Rewatch the training, then enroll before Friday at 11:59 PM Central to claim a free 30 minute one to one session with Dr. Dassani." />
+<meta property="og:image" content="https://www.integratedairwaypracticeinstitute.com/images/meghna-hero.jpeg" />
+<meta name="twitter:card" content="summary_large_image" />
+
+<link rel="icon" type="image/png" href="images/favicon.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Allison&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  /* Dr. Meghna Dassani personal brand palette (aligned with Both/And, May 2026)
+     blush bg #F5ECE8 · pink #FEB2D7 (primary accent) · soft pink #FFDCEC
+     plum #52164E (deep) · emerald #105742 · navy #2F3061 · ink #1A1A1A */
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          cream:       '#F5ECE8',
+          'cream-deep':'#EFE2DB',
+          ink:         '#1A1A1A',
+          pink:        '#FEB2D7',
+          'pink-soft': '#FFDCEC',
+          plum:        '#52164E',
+          'plum-deep': '#2E0B29',
+          green:       '#105742',
+          navy:        '#2F3061',
+          muted:       '#6B7280',
+        },
+        fontFamily: {
+          serif:  ['"DM Serif Display"', 'Georgia', 'serif'],
+          sans:   ['"DM Sans"', 'system-ui', 'sans-serif'],
+          script: ['"Allison"', 'cursive'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  html, body {
+    overflow-x: clip;
+    overscroll-behavior-y: none;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'DM Sans', sans-serif;
+    color: #1A1A1A;
+    background: #F5ECE8;
+  }
+
+  /* DM Serif Display ships a single weight, so let its display contrast carry the
+     headings instead of faux-bolding. */
+  .font-serif { font-weight: 400; }
+
+  /* --- Brand backgrounds --- */
+  .bg-hero {
+    background:
+      radial-gradient(circle at 16% 14%, rgba(254,178,215,0.22) 0%, transparent 44%),
+      radial-gradient(circle at 88% 86%, rgba(16,87,66,0.30) 0%, transparent 46%),
+      linear-gradient(135deg, #52164E 0%, #2F3061 100%);
+  }
+  .bg-blush-soft { background: linear-gradient(180deg, #F5ECE8 0%, #FFDCEC 100%); }
+  .bg-green { background: #105742; }
+  .bg-plum  { background: #52164E; }
+  .bg-plum-deep { background: #2E0B29; }
+
+  /* --- Allison signature script, used sparingly for call-out flourishes --- */
+  .accent-script {
+    font-family: 'Allison', cursive;
+    color: #FEB2D7;
+    line-height: 0.7;
+    display: inline-block;
+  }
+
+  /* --- Highlighter-style underline accent (sparingly, on dark) --- */
+  .underline-accent {
+    background-image: linear-gradient(transparent 58%, rgba(254,178,215,0.42) 58%);
+    background-repeat: no-repeat;
+    padding: 0 0.08em;
+  }
+
+  /* --- Primary CTA: brand pink with plum text (for dark sections) --- */
+  .cta-primary {
+    background: #FEB2D7;
+    color: #52164E;
+    font-weight: 700;
+    padding: 1rem 1.75rem;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    box-shadow: 0 10px 28px rgba(254,178,215,0.35), 0 2px 6px rgba(46,11,41,0.25);
+    transition: transform 0.18s ease, box-shadow 0.18s ease, background 0.18s ease;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .cta-primary:hover {
+    transform: translateY(-2px) scale(1.02);
+    background: #FFC7E3;
+    box-shadow: 0 14px 36px rgba(254,178,215,0.5), 0 2px 8px rgba(46,11,41,0.28);
+  }
+
+  /* --- Secondary outline CTA (on dark) --- */
+  .cta-outline {
+    background: rgba(255,255,255,0.06);
+    color: #FFF;
+    border: 2px solid rgba(255,255,255,0.6);
+    font-weight: 600;
+    padding: calc(1rem - 2px) calc(1.75rem - 2px);
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    transition: all 0.18s ease;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .cta-outline:hover {
+    background: rgba(255,255,255,0.14);
+    border-color: #FFF;
+    transform: translateY(-1px);
+  }
+
+  /* --- Plum CTA for light sections --- */
+  .cta-plum {
+    background: #52164E;
+    color: #FFF;
+    font-weight: 700;
+    padding: 1rem 1.75rem;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    box-shadow: 0 10px 28px rgba(82,22,78,0.25);
+    transition: all 0.18s ease;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .cta-plum:hover {
+    background: #2F3061;
+    transform: translateY(-2px) scale(1.02);
+    box-shadow: 0 14px 36px rgba(47,48,97,0.35);
+  }
+
+  /* --- Green outline CTA for light sections (secondary: Schedule A Call) --- */
+  .cta-plum-outline {
+    background: transparent;
+    color: #52164E;
+    border: 2px solid rgba(82,22,78,0.35);
+    font-weight: 700;
+    padding: calc(1rem - 2px) calc(1.75rem - 2px);
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    transition: all 0.18s ease;
+    text-decoration: none;
+    line-height: 1.2;
+  }
+  .cta-plum-outline:hover {
+    background: #52164E;
+    color: #FFF;
+    border-color: #52164E;
+    transform: translateY(-1px);
+  }
+
+  /* --- Event / fact pills (hero) --- */
+  .event-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(255,255,255,0.10);
+    border: 1px solid rgba(255,255,255,0.20);
+    border-radius: 9999px;
+    padding: 0.45rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: rgba(255,255,255,0.92);
+  }
+
+  /* --- Brand divider: thin rules flanking a plum diamond --- */
+  .brand-divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.9rem;
+  }
+  .brand-divider::before,
+  .brand-divider::after {
+    content: '';
+    height: 1px;
+    width: clamp(40px, 12vw, 90px);
+    background: rgba(82,22,78,0.22);
+  }
+  .brand-divider .dia {
+    width: 11px;
+    height: 11px;
+    background: #FEB2D7;
+    border: 1.5px solid #52164E;
+    transform: rotate(45deg);
+    border-radius: 2px;
+  }
+
+  /* --- Small diamond accent (cards) --- */
+  .dia-sm {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    background: #52164E;
+    transform: rotate(45deg);
+    border-radius: 2px;
+  }
+
+  /* --- Photo with soft offset block behind --- */
+  .photo-frame { position: relative; }
+  .photo-frame .offset {
+    position: absolute;
+    inset: -0.85rem;
+    background: rgba(255,220,236,0.55);
+    border-radius: 2rem;
+    transform: rotate(-3deg);
+    z-index: 0;
+  }
+  .photo-frame img { position: relative; z-index: 1; }
+
+  /* --- Cards --- */
+  .offer-card {
+    background: #FFFFFF;
+    border-radius: 24px;
+    padding: 2.5rem;
+    box-shadow: 0 20px 50px rgba(46,11,41,0.10), 0 2px 8px rgba(46,11,41,0.05);
+    border: 1px solid rgba(82,22,78,0.10);
+  }
+  .feature-card {
+    background: #FFFFFF;
+    border-radius: 20px;
+    border: 1px solid rgba(82,22,78,0.10);
+    box-shadow: 0 8px 24px rgba(46,11,41,0.06);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .feature-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 18px 40px rgba(46,11,41,0.12);
+  }
+
+  /* --- Pillar chips (sub-topics inside a curriculum card) --- */
+  .topic-chip {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 500;
+    color: #52164E;
+    background: rgba(254,178,215,0.22);
+    border: 1px solid rgba(82,22,78,0.10);
+    border-radius: 9999px;
+    padding: 0.2rem 0.7rem;
+    margin: 0.2rem 0.2rem 0 0;
+  }
+
+  /* --- Framework step number --- */
+  .step-num {
+    flex-shrink: 0;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 9999px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.35rem;
+    color: #52164E;
+    background: #FFDCEC;
+    border: 1.5px solid rgba(82,22,78,0.25);
+  }
+
+  /* --- Checkmark bullet: pink disc + plum check (no external asset) --- */
+  .check-bullet {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    padding: 0.45rem 0;
+  }
+  .check-bullet::before {
+    content: '';
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    margin-top: 0.15rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23FEB2D7'/%3E%3Cpath d='M7 12.5l3.3 3.3L17 8.4' fill='none' stroke='%2352164E' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+  }
+  /* check bullet on dark backgrounds */
+  .check-bullet.on-dark { color: rgba(255,255,255,0.92); }
+
+  /* --- Sticky nav --- */
+  #sticky-nav {
+    position: fixed;
+    top: -90px;
+    left: 0;
+    right: 0;
+    z-index: 50;
+    background: rgba(245, 236, 232, 0.94);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(82,22,78,0.10);
+    transition: top 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+  #sticky-nav.visible { top: 0; }
+
+  /* --- Mobile sticky bottom CTA ---
+     Hidden via opacity/visibility (not an off-screen transform) to avoid the
+     iOS Safari position:fixed scroll-height leak. */
+  #mobile-cta {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    z-index: 49;
+    background: rgba(46,11,41,0.97);
+    backdrop-filter: blur(8px);
+    padding: 0.7rem 0.9rem;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s linear 0.3s;
+    box-shadow: 0 -10px 30px rgba(46,11,41,0.25);
+  }
+  #mobile-cta.visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0s;
+  }
+  @media (min-width: 768px) { #mobile-cta { display: none !important; } }
+
+  /* --- FAQ accordion --- */
+  .faq-item summary { list-style: none; cursor: pointer; }
+  .faq-item summary::-webkit-details-marker { display: none; }
+  .faq-item summary .faq-icon { transition: transform 0.25s ease; }
+  .faq-item[open] summary .faq-icon { transform: rotate(45deg); }
+
+  /* --- Headline kerning --- */
+  .hero-headline { letter-spacing: -0.01em; line-height: 1.0; }
+  .section-headline { letter-spacing: -0.01em; line-height: 1.06; }
+
+  /* --- Scroll progress bar --- */
+  #scroll-progress {
+    position: fixed;
+    top: 0; left: 0;
+    height: 3px;
+    background: #FEB2D7;
+    z-index: 100;
+    width: 0%;
+    transition: width 0.06s linear;
+  }
+
+  /* --- Hover lift for image frames --- */
+  .frame-lift { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+  .frame-lift:hover { transform: translateY(-6px); box-shadow: 0 25px 60px rgba(46,11,41,0.18); }
+
+  /* --- Form input styling --- */
+  .form-input {
+    width: 100%;
+    padding: 0.95rem 1.1rem;
+    border-radius: 14px;
+    border: 1.5px solid rgba(82,22,78,0.22);
+    background: #FFFFFF;
+    color: #1A1A1A;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem;
+    transition: border 0.18s ease, box-shadow 0.18s ease;
+  }
+  .form-input:focus {
+    outline: none;
+    border-color: #52164E;
+    box-shadow: 0 0 0 4px rgba(82,22,78,0.10);
+  }
+  select.form-input:invalid { color: #9A8FA0; }
+
+  h1, h2, h3 { text-wrap: balance; }
+  p { text-wrap: pretty; }
+
+  /* --- "As featured in" press logos: uniform monochrome, muted, hover to full --- */
+  .featured-logo {
+    max-height: 26px;
+    width: auto;
+    max-width: 112px;
+    object-fit: contain;
+    opacity: 0.66;
+    transition: opacity 0.2s ease;
+  }
+  .featured-logo:hover { opacity: 1; }
+  @media (min-width: 640px) {
+    .featured-logo { max-height: 34px; max-width: 150px; }
+  }
+
+  /* --- Press logo marquee (seamless looping carousel) --- */
+  .logo-marquee {
+    position: relative;
+    overflow: hidden;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+            mask-image: linear-gradient(90deg, transparent 0, #000 7%, #000 93%, transparent 100%);
+  }
+  .logo-track {
+    display: flex;
+    align-items: center;
+    width: max-content;
+    animation: logo-scroll 40s linear infinite;
+  }
+  .logo-track .featured-logo { flex: 0 0 auto; margin: 0 1.35rem; }
+  @media (min-width: 640px) { .logo-track .featured-logo { margin: 0 2.1rem; } }
+  .logo-marquee:hover .logo-track { animation-play-state: paused; }
+  @keyframes logo-scroll {
+    from { transform: translateX(0); }
+    to   { transform: translateX(-50%); }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .logo-track { animation: none; flex-wrap: wrap; justify-content: center; width: auto; }
+    .logo-marquee { -webkit-mask-image: none; mask-image: none; }
+    .logo-track .featured-logo:nth-child(n+10) { display: none; } /* hide duplicate set */
+  }
+
+  /* --- Mobile polish: tighter cards, comfortable tap targets, no cramped padding --- */
+  @media (max-width: 640px) {
+    .offer-card { padding: 1.6rem; border-radius: 20px; }
+    .feature-card { border-radius: 18px; }
+    .hero-headline { line-height: 1.04; }
+    .cta-primary, .cta-plum, .cta-outline, .cta-plum-outline { padding: 0.95rem 1.4rem; }
+    .photo-frame .offset { inset: -0.6rem; border-radius: 1.5rem; }
+    .step-num { width: 2.6rem; height: 2.6rem; font-size: 1.2rem; }
+  }
+</style>
+<style>
+  /* ---------- /replay page specifics ---------- */
+  .bar-wrap { background: #52164E; color:#fff; }
+  .bar-wrap.is-urgent { background: #2E0B29; }
+  .cd-chip {
+    background: rgba(255,255,255,0.10); border: 1px solid rgba(255,255,255,0.22);
+    border-radius: 14px; padding: 0.5rem 0.35rem 0.4rem; min-width: 58px; text-align: center;
+  }
+  .cd-chip .n { font-family:'DM Serif Display',serif; font-size:1.6rem; line-height:1; color:#FEB2D7; }
+  .cd-chip .l { font-size:0.55rem; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.72); margin-top:0.25rem; }
+  .cd-chip-lite { background:#FFFFFF; border:1px solid rgba(82,22,78,0.14); box-shadow:0 6px 18px rgba(46,11,41,0.08); }
+  .cd-chip-lite .n { color:#52164E; }
+  .cd-chip-lite .l { color:#6B7280; }
+  .bonus-card {
+    background: linear-gradient(135deg, #52164E 0%, #2F3061 100%);
+    border-radius: 28px; color:#fff; position:relative; overflow:hidden;
+  }
+  .bonus-card::after{
+    content:''; position:absolute; width:320px; height:320px; right:-90px; top:-90px; border-radius:9999px;
+    background: radial-gradient(circle, rgba(254,178,215,0.30) 0%, transparent 70%);
+  }
+  .sys-card { background:#fff; border-radius:20px; border:1px solid rgba(82,22,78,0.10); box-shadow:0 8px 24px rgba(46,11,41,0.06); transition:transform .3s ease, box-shadow .3s ease; }
+  .sys-card:hover { transform:translateY(-4px); box-shadow:0 18px 40px rgba(46,11,41,0.12); }
+  .sys-num { font-family:'DM Serif Display',serif; font-size:1.5rem; color:#FEB2D7; }
+  .price-badge { position:absolute; top:-0.85rem; left:50%; transform:translateX(-50%); white-space:nowrap; }
+  .replay-shell { box-shadow:0 30px 70px rgba(46,11,41,0.45); border:1px solid rgba(255,255,255,0.10); }
+  #replay-sticky { position:fixed; bottom:0; left:0; right:0; z-index:49; background:rgba(46,11,41,0.97); backdrop-filter:blur(8px); padding:0.7rem 0.9rem; opacity:0; visibility:hidden; transform:translateY(8px); transition:opacity .3s, transform .3s, visibility 0s linear .3s; box-shadow:0 -10px 30px rgba(46,11,41,0.25); }
+  #replay-sticky.visible { opacity:1; visibility:visible; transform:translateY(0); transition:opacity .3s, transform .3s, visibility 0s; }
+  @media (min-width:768px){ #replay-sticky{ display:none !important; } }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- ============ URGENCY BANNER ============ -->
+<div id="deadline-bar" class="bar-wrap sticky top-0 z-50">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-center">
+    <span class="text-[0.7rem] sm:text-sm font-semibold tracking-wide">
+      <span class="hidden sm:inline">Enrollment bonus closes</span>
+      <span class="sm:hidden">Bonus closes</span>
+      <strong class="text-pink">Friday, September 4 at 11:59 PM CT</strong>
+    </span>
+    <span id="bar-countdown" class="font-mono text-[0.7rem] sm:text-sm bg-white/12 border border-white/20 rounded-full px-3 py-1"></span>
+    <a href="#enroll" class="text-[0.7rem] sm:text-sm bg-pink text-plum font-bold rounded-full px-3.5 py-1 hover:bg-white transition">Enroll Now</a>
+  </div>
+</div>
+
+<!-- ============ HERO + REPLAY ============ -->
+<header class="bg-hero text-white relative overflow-hidden">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 pt-6 flex items-center justify-between text-sm relative z-10">
+    <div class="flex items-center gap-3">
+      <img src="images/iapi-logo.webp" alt="" class="h-8 sm:h-9 w-auto" style="filter: brightness(0) invert(1);" />
+      <span class="font-serif text-lg sm:text-xl tracking-wide hidden sm:inline">Integrated Airway Practice&reg;</span>
+    </div>
+    <span class="text-white/70 text-xs sm:text-sm font-semibold uppercase tracking-[0.14em]">Replay</span>
+  </div>
+
+  <div class="max-w-5xl mx-auto px-5 sm:px-6 pt-10 sm:pt-14 pb-14 sm:pb-20 relative z-10 text-center">
+    <div data-aos="fade-up" class="inline-flex items-center gap-2 bg-white/12 border border-white/25 px-4 py-1.5 rounded-full text-[0.7rem] sm:text-xs tracking-[0.18em] uppercase font-semibold mb-6">
+      <span class="dia-sm" style="background:#FEB2D7;"></span>
+      Webinar Replay &middot; For Dentists
+    </div>
+
+    <h1 data-aos="fade-up" data-aos-delay="100" class="hero-headline font-serif text-[2.5rem] sm:text-5xl lg:text-6xl mb-4">
+      The Airway Patients Are<br class="hidden sm:block" /> Already In Your Chair.
+    </h1>
+    <p data-aos="fade-up" data-aos-delay="180" class="text-base sm:text-lg text-white/85 max-w-2xl mx-auto mb-8">
+      Watch the full training again, any time you like. Then read on, because what you unlock this week only stays open until Friday.
+    </p>
+
+    <!-- Replay player -->
+    <div data-aos="fade-up" data-aos-delay="240" class="relative">
+      <div id="replay-frame" class="replay-shell relative aspect-video rounded-[24px] overflow-hidden bg-plum-deep max-w-4xl mx-auto">
+        <img src="images/meghna-hero.jpeg" alt="Dr. Meghna Dassani" class="absolute inset-0 w-full h-full object-cover" />
+        <div class="absolute inset-0 bg-gradient-to-t from-plum-deep/85 via-plum/25 to-transparent" aria-hidden="true"></div>
+        <div class="absolute left-5 right-5 bottom-5 sm:left-7 sm:bottom-7 text-left pointer-events-none">
+          <div class="text-pink uppercase tracking-[0.2em] text-[0.6rem] sm:text-xs font-semibold mb-1.5">The Full Training</div>
+          <p class="font-serif italic text-white text-lg sm:text-2xl leading-snug max-w-md">"Learn To See Them."</p>
+        </div>
+        <button type="button" id="replay-play" class="absolute inset-0 w-full h-full flex items-center justify-center group cursor-pointer" aria-label="Play the webinar replay">
+          <span class="w-[4.5rem] h-[4.5rem] sm:w-24 sm:h-24 rounded-full bg-pink flex items-center justify-center transition-transform duration-200 group-hover:scale-110"
+                style="box-shadow:0 10px 28px rgba(254,178,215,0.5), 0 2px 6px rgba(46,11,41,0.25);">
+            <svg viewBox="0 0 24 24" fill="#52164E" class="w-9 h-9 sm:w-11 sm:h-11 ml-1" aria-hidden="true"><path d="M8 5.14v13.72L19 12 8 5.14z"/></svg>
+          </span>
+        </button>
+      </div>
+      <p class="text-xs text-white/55 mt-3">
+        Trouble with the player? <a href="https://youtu.be/_oKlclFMD54" target="_blank" rel="noopener" class="text-pink underline underline-offset-2">Watch it on YouTube</a>.
+      </p>
+    </div>
+  </div>
+</header>
+
+
+<!-- ============ THE BRIDGE ============ -->
+<section class="bg-cream py-14 sm:py-20">
+  <div class="max-w-3xl mx-auto px-5 sm:px-6 text-center">
+    <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4" data-aos="fade-up">What Happens Now</div>
+    <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5" data-aos="fade-up">
+      Knowing It Is One Thing.<br /><span class="italic text-green">Building It Is Another.</span>
+    </h2>
+    <p class="text-base sm:text-lg text-muted leading-relaxed mb-4" data-aos="fade-up">
+      In that hour you saw the five systems that turn airway from a topic you understand into a practice that actually runs it: clinical, operational, team, referral, and business.
+    </p>
+    <p class="text-base sm:text-lg text-muted leading-relaxed" data-aos="fade-up">
+      You probably already know which one is your weakest. That is not a knowledge gap. That is an implementation gap, and it is exactly what the Institute was built to close.
+    </p>
+    <div class="brand-divider mt-10" data-aos="fade-up"><span class="dia"></span></div>
+  </div>
+</section>
+
+
+<!-- ============ THE BONUS ============ -->
+<section class="bg-blush-soft py-14 sm:py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6">
+    <div class="bonus-card p-7 sm:p-12 md:p-14" data-aos="fade-up">
+      <div class="grid md:grid-cols-12 gap-8 md:gap-12 items-center relative z-10">
+        <div class="md:col-span-7">
+          <div class="inline-flex items-center gap-2 bg-pink text-plum px-3.5 py-1 rounded-full text-[0.65rem] sm:text-xs font-bold tracking-[0.14em] uppercase mb-5">
+            Enroll This Week &middot; Bonus Included
+          </div>
+          <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl mb-5">
+            A Free 30 Minute Session,<br /><span class="text-pink italic">One To One With Dr. Dassani.</span>
+          </h2>
+          <p class="text-white/85 text-base sm:text-lg leading-relaxed mb-6">
+            Enroll before <strong class="text-pink">Friday, September 4 at 11:59 PM Central</strong> and you get Dr. Dassani to yourself for half an hour. Not a sales call. A working session.
+          </p>
+          <ul class="space-y-3 mb-8">
+            <li class="check-bullet on-dark"><span>You bring your lowest scoring system, and leave knowing exactly what to build first.</span></li>
+            <li class="check-bullet on-dark"><span>Bring the patient you cannot figure out, or the team member who is stuck.</span></li>
+            <li class="check-bullet on-dark"><span>Walk away with a clearer next 90 days than most people get in a year.</span></li>
+          </ul>
+          <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 max-w-lg">
+            <a href="#enroll" class="cta-primary sm:flex-1">Claim My Session <span aria-hidden="true">&rarr;</span></a>
+          </div>
+          <p class="text-white/55 text-xs mt-4">After Friday at 11:59 PM Central the Institute stays open. The one to one does not.</p>
+        </div>
+        <div class="md:col-span-5 flex justify-center">
+          <div class="photo-frame w-full max-w-[16rem] sm:max-w-xs">
+            <div class="offset"></div>
+            <img src="images/meghna-portrait.jpg" alt="Dr. Meghna Dassani" class="w-full rounded-3xl object-cover aspect-[4/5]" style="box-shadow:0 25px 55px rgba(0,0,0,0.35);" />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- countdown -->
+    <div class="text-center mt-10 sm:mt-12" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.2em] text-xs mb-4">Time Left To Claim It</div>
+      <div id="countdown-main" class="flex items-center justify-center gap-2.5 sm:gap-3"></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ THE 5 SYSTEMS ============ -->
+<section class="bg-cream py-14 sm:py-20 md:py-24">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6">
+    <div class="text-center mb-10 md:mb-14" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Inside The Institute</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-4">The Five Systems You Build</h2>
+      <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto">Not another course to watch. A practice to build, one system at a time, with the protocols and coaching to actually install them.</p>
+    </div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="sys-card p-6 sm:p-7" data-aos="fade-up"><div class="sys-num mb-2">01</div><h3 class="font-serif text-xl text-plum mb-2">Clinical</h3><p class="text-muted text-sm leading-relaxed">Screening, diagnostics, records, treatment planning, follow-up, and outcome measurement, so the right patient is identified every time.</p></div>
+      <div class="sys-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="60"><div class="sys-num mb-2">02</div><h3 class="font-serif text-xl text-plum mb-2">Operational</h3><p class="text-muted text-sm leading-relaxed">Scheduling, appointment flow, documentation, medical billing, and the financial conversation. A diagnosis without a workflow is a dead end.</p></div>
+      <div class="sys-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="120"><div class="sys-num mb-2">03</div><h3 class="font-serif text-xl text-plum mb-2">Team</h3><p class="text-muted text-sm leading-relaxed">What your team sees, says, and does, and who owns the next step. You cannot build an airway practice by yourself.</p></div>
+      <div class="sys-card p-6 sm:p-7" data-aos="fade-up"><div class="sys-num mb-2">04</div><h3 class="font-serif text-xl text-plum mb-2">Referral</h3><p class="text-muted text-sm leading-relaxed">Physicians, ENTs, pediatricians, sleep docs, and myofunctional therapists. Become a trusted part of the patient's healthcare team.</p></div>
+      <div class="sys-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="60"><div class="sys-num mb-2">05</div><h3 class="font-serif text-xl text-plum mb-2">Business</h3><p class="text-muted text-sm leading-relaxed">Track what matters, from patients screened to case acceptance to profitability. What gets measured gets improved.</p></div>
+      <div class="sys-card p-6 sm:p-7 flex flex-col justify-center bg-plum text-white" data-aos="fade-up" data-aos-delay="120" style="border:none;">
+        <p class="font-serif text-xl mb-2">Plus everything around them</p>
+        <p class="text-white/80 text-sm leading-relaxed">Monthly live case reviews, done with you protocols and scripts, and a private community of dentists building the same practice you are.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ PRICING ============ -->
+<section class="bg-hero text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="enroll">
+  <div class="max-w-5xl mx-auto px-5 sm:px-6 relative z-10">
+    <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
+      <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mb-4">Enroll Before Friday</div>
+      <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl mb-4">Start Building It This Week</h2>
+      <p class="text-white/80 text-base sm:text-lg max-w-2xl mx-auto">Annual membership. Both options include the free 30 minute one to one session when you enroll before Friday, September 4 at 11:59 PM Central.</p>
+    </div>
+
+    <div class="grid sm:grid-cols-2 gap-5 sm:gap-6 max-w-3xl mx-auto">
+      <div class="offer-card text-ink flex flex-col relative">
+        <span class="price-badge bg-green text-white text-[0.6rem] font-bold tracking-[0.12em] uppercase px-3 py-1 rounded-full shadow">1:1 Session Included</span>
+        <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-3 mt-2">Monthly Plan</div>
+        <div class="flex items-end gap-1 mb-1"><span class="font-serif text-5xl text-plum">$649</span><span class="text-muted font-semibold mb-1">/month</span></div>
+        <p class="text-muted text-sm mb-6">12 monthly payments &middot; renews annually</p>
+        <a href="https://buy.stripe.com/28obJX9za8xNc7K8xH" target="_blank" rel="noopener" class="cta-plum w-full mt-auto">Enroll &middot; Monthly <span aria-hidden="true">&rarr;</span></a>
+      </div>
+      <div class="offer-card text-ink flex flex-col relative" style="border:2px solid #FEB2D7;">
+        <span class="price-badge bg-pink text-plum text-[0.6rem] font-bold tracking-[0.12em] uppercase px-3 py-1 rounded-full shadow">Best Value &middot; 1:1 Included</span>
+        <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-3 mt-2">Paid In Full</div>
+        <div class="flex items-end gap-1 mb-1"><span class="font-serif text-5xl text-plum">$7,000</span><span class="text-muted font-semibold mb-1">/year</span></div>
+        <p class="text-green font-semibold text-sm mb-6">Save $788 vs. monthly &middot; renews annually</p>
+        <a href="https://buy.stripe.com/6oU8wQ90XeCj5T40IM5gc1V" target="_blank" rel="noopener" class="cta-primary w-full mt-auto" style="background:#52164E; color:#fff; box-shadow:0 10px 28px rgba(82,22,78,0.35);">Enroll &middot; Pay In Full <span aria-hidden="true">&rarr;</span></a>
+      </div>
+    </div>
+
+    <div class="text-center mt-10" data-aos="fade-up">
+      <div id="countdown-enroll" class="flex items-center justify-center gap-2.5 sm:gap-3 mb-5"></div>
+      <p class="text-sm text-white/65">Questions before you commit? <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="text-pink font-semibold underline underline-offset-2">Schedule a quick call</a>.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FAQ ============ -->
+<section class="bg-cream py-14 sm:py-20 md:py-24">
+  <div class="max-w-3xl mx-auto px-5 sm:px-6">
+    <div class="text-center mb-10" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Before You Decide</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl">Honest Answers.</h2>
+    </div>
+    <div class="space-y-4">
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4"><span class="font-serif text-lg md:text-xl text-plum">Is This Just Another Course I Will Not Finish?</span><span class="faq-icon text-pink text-2xl font-light">+</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">No, and that is the entire reason it exists. Most courses hand you information and wish you luck. The Institute is built around implementation: live case reviews using your actual patients, done with you protocols your team can run on Monday, and a community to lean on when you hit a wall.</p>
+      </details>
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4"><span class="font-serif text-lg md:text-xl text-plum">What Exactly Is The Free 30 Minute Session?</span><span class="faq-icon text-pink text-2xl font-light">+</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">A private working call with Dr. Dassani, scheduled after you enroll. You bring your weakest system, a difficult case, or whatever is genuinely in your way, and you leave with a specific plan for what to build first. It is only included for enrollments completed before Friday, September 4 at 11:59 PM Central.</p>
+      </details>
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4"><span class="font-serif text-lg md:text-xl text-plum">I Am Not An Airway Expert Yet. Is It Too Soon?</span><span class="faq-icon text-pink text-2xl font-light">+</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">Good. It is built to take you from wherever you are, one system at a time. Dentists join at every level, from those who have never screened for airway to those already treating and wanting the operational and referral side to hold up.</p>
+      </details>
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4"><span class="font-serif text-lg md:text-xl text-plum">What Happens After Friday?</span><span class="faq-icon text-pink text-2xl font-light">+</span></summary>
+        <p class="mt-4 text-muted leading-relaxed">The Institute stays open and you can still enroll. The free one to one session is what closes. It is offered to the people who showed up for the training and moved on it this week.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ FINAL CTA ============ -->
+<section class="bg-plum-deep text-white py-16 sm:py-24 relative overflow-hidden">
+  <div class="max-w-3xl mx-auto px-5 sm:px-6 text-center relative z-10">
+    <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl mb-5" data-aos="fade-up">
+      Stop Collecting Airway Knowledge.<br /><span class="underline-accent italic text-pink">Start Building Your Airway Practice.</span>
+    </h2>
+    <p class="text-white/80 text-base sm:text-lg mb-8 max-w-xl mx-auto" data-aos="fade-up">
+      You already know which system is your weakest. The only question left is whether you build it this year or next.
+    </p>
+    <div id="countdown-final" class="flex items-center justify-center gap-2.5 sm:gap-3 mb-8" data-aos="fade-up"></div>
+    <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 justify-center max-w-lg mx-auto" data-aos="fade-up">
+      <a href="#enroll" class="cta-primary sm:flex-1">Enroll Now <span aria-hidden="true">&rarr;</span></a>
+      <a href="/" class="cta-outline sm:flex-1">Explore The Institute</a>
+    </div>
+    <p class="text-sm text-white/55 mt-6">Free 30 minute one to one session included through Friday, September 4 at 11:59 PM Central.</p>
+  </div>
+</section>
+
+
+<!-- ============ FOOTER ============ -->
+<footer class="bg-plum-deep text-white/70 py-10 pb-24 md:pb-10 border-t border-white/10">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 flex flex-col sm:flex-row gap-4 sm:items-center sm:justify-between">
+    <div class="flex items-center gap-3">
+      <img src="images/iapi-logo.webp" alt="" class="h-8 w-auto" style="filter: brightness(0) invert(1); opacity:.9;" />
+      <span class="font-serif text-lg text-white">Integrated Airway Practice&reg;</span>
+    </div>
+    <div class="text-sm sm:text-right space-y-1">
+      <a href="/" class="block hover:text-pink transition">The Institute</a>
+      <a href="mailto:meghna@meghnadassani.com" class="block hover:text-pink transition">meghna@meghnadassani.com</a>
+    </div>
+  </div>
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 mt-6 pt-5 border-t border-white/10 text-xs text-white/45">
+    &copy; <span id="year"></span> Sleep. Breathe. Dream LLC. All rights reserved.
+  </div>
+</footer>
+
+<div id="replay-sticky">
+  <a href="#enroll" class="block text-center bg-pink text-plum rounded-full py-3 text-sm font-bold">Enroll Now &middot; 1:1 Session Included</a>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+  // ---------------------------------------------
+  // Replay player: swap the poster for the real embed on click
+  // ---------------------------------------------
+  var REPLAY_EMBED = 'https://www.youtube.com/embed/_oKlclFMD54';
+  var rFrame = document.getElementById('replay-frame');
+  var rPlay  = document.getElementById('replay-play');
+  if (rFrame && rPlay) {
+    rPlay.addEventListener('click', function () {
+      var f = document.createElement('iframe');
+      f.src = REPLAY_EMBED + '?autoplay=1&rel=0&modestbranding=1';
+      f.allow = 'autoplay; fullscreen; picture-in-picture; encrypted-media';
+      f.allowFullscreen = true;
+      f.title = 'The Airway Patients Are Already In Your Chair';
+      f.className = 'absolute inset-0 w-full h-full';
+      f.style.border = '0';
+      rFrame.innerHTML = '';
+      rFrame.appendChild(f);
+    }, { once: true });
+  }
+
+  // ---------------------------------------------
+  // Countdown to the enrollment bonus deadline
+  // Single source of truth. Change this one line to move the deadline.
+  // ---------------------------------------------
+  var DEADLINE = new Date('2026-09-04T23:59:00-05:00'); // Friday, Sept 4, 11:59 PM Central (CDT)
+
+  var targets = ['countdown-main', 'countdown-enroll', 'countdown-final'];
+  var barEl   = document.getElementById('bar-countdown');
+  var barWrap = document.getElementById('deadline-bar');
+
+  function pad(n) { return String(n).padStart(2, '0'); }
+
+  function chip(n, l, lite) {
+    return '<div class="cd-chip' + (lite ? ' cd-chip-lite' : '') + '"><div class="n">' + pad(n) + '</div><div class="l">' + l + '</div></div>';
+  }
+
+  function expired() {
+    targets.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (el) el.innerHTML = '<p class="font-serif text-xl sm:text-2xl">The bonus window has closed. The Institute is still open.</p>';
+    });
+    if (barEl) barEl.textContent = 'Bonus window closed';
+    if (barWrap) barWrap.classList.add('is-urgent');
+  }
+
+  function tick() {
+    var diff = DEADLINE - new Date();
+    if (diff <= 0) { expired(); clearInterval(timer); return; }
+
+    var d = Math.floor(diff / 86400000);
+    var h = Math.floor((diff % 86400000) / 3600000);
+    var m = Math.floor((diff % 3600000) / 60000);
+    var s = Math.floor((diff % 60000) / 1000);
+
+    targets.forEach(function (id) {
+      var el = document.getElementById(id);
+      if (!el) return;
+      var lite = (id === 'countdown-main'); // light section needs light chips
+      el.innerHTML = chip(d, 'Days', lite) + chip(h, 'Hrs', lite) + chip(m, 'Min', lite) + chip(s, 'Sec', lite);
+    });
+
+    if (barEl) barEl.textContent = d + 'd ' + pad(h) + 'h ' + pad(m) + 'm ' + pad(s) + 's left';
+    if (barWrap && diff < 86400000) barWrap.classList.add('is-urgent'); // final 24h
+  }
+  var timer = setInterval(tick, 1000);
+  tick();
+
+  // ---------------------------------------------
+  // Non-critical UI
+  // ---------------------------------------------
+  try {
+    if (typeof AOS !== 'undefined') AOS.init({ once: true, duration: 750, easing: 'ease-out-cubic', offset: 60 });
+    var y = document.getElementById('year'); if (y) y.textContent = new Date().getFullYear();
+    var sticky = document.getElementById('replay-sticky');
+    window.addEventListener('scroll', function () {
+      if (!sticky) return;
+      if (window.scrollY > 700) sticky.classList.add('visible'); else sticky.classList.remove('visible');
+    }, { passive: true });
+  } catch (e) { console.error('non-critical UI error', e); }
+</script>
+
+</body>
+</html>
