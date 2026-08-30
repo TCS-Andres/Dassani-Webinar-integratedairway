@@ -11,7 +11,7 @@
 <meta property="og:site_name" content="Integrated Airway Practice Institute" />
 <meta property="og:title" content="Your Webinar Replay + A Closing Offer" />
 <meta property="og:description" content="Rewatch the training, then enroll before Friday at 11:59 PM Central to claim a free 30 minute one to one session with Dr. Dassani." />
-<meta property="og:image" content="https://www.integratedairwaypracticeinstitute.com/images/meghna-hero.jpeg" />
+<meta property="og:image" content="https://www.integratedairwaypracticeinstitute.com/images/replay-thumb.jpg" />
 <meta name="twitter:card" content="summary_large_image" />
 
 <link rel="icon" type="image/png" href="images/favicon.png" />
@@ -477,6 +477,8 @@
   .sys-num { font-family:'DM Serif Display',serif; font-size:1.5rem; color:#FEB2D7; }
   .price-badge { position:absolute; top:-0.85rem; left:50%; transform:translateX(-50%); white-space:nowrap; }
   .replay-shell { box-shadow:0 30px 70px rgba(46,11,41,0.45); border:1px solid rgba(255,255,255,0.10); }
+  .replay-scrim { background: rgba(46,11,41,0.20); transition: background .25s ease; }
+  #replay-frame:hover .replay-scrim { background: rgba(46,11,41,0.08); }
   #replay-sticky { position:fixed; bottom:0; left:0; right:0; z-index:49; background:rgba(46,11,41,0.97); backdrop-filter:blur(8px); padding:0.7rem 0.9rem; opacity:0; visibility:hidden; transform:translateY(8px); transition:opacity .3s, transform .3s, visibility 0s linear .3s; box-shadow:0 -10px 30px rgba(46,11,41,0.25); }
   #replay-sticky.visible { opacity:1; visibility:visible; transform:translateY(0); transition:opacity .3s, transform .3s, visibility 0s; }
   @media (min-width:768px){ #replay-sticky{ display:none !important; } }
@@ -523,12 +525,8 @@
     <!-- Replay player -->
     <div data-aos="fade-up" data-aos-delay="240" class="relative">
       <div id="replay-frame" class="replay-shell relative aspect-video rounded-[24px] overflow-hidden bg-plum-deep max-w-4xl mx-auto">
-        <img src="images/meghna-hero.jpeg" alt="Dr. Meghna Dassani" class="absolute inset-0 w-full h-full object-cover" />
-        <div class="absolute inset-0 bg-gradient-to-t from-plum-deep/85 via-plum/25 to-transparent" aria-hidden="true"></div>
-        <div class="absolute left-5 right-5 bottom-5 sm:left-7 sm:bottom-7 text-left pointer-events-none">
-          <div class="text-pink uppercase tracking-[0.2em] text-[0.6rem] sm:text-xs font-semibold mb-1.5">The Full Training</div>
-          <p class="font-serif italic text-white text-lg sm:text-2xl leading-snug max-w-md">"Learn To See Them."</p>
-        </div>
+        <img src="images/replay-thumb.jpg" alt="Airway Care Is Not a Procedure. It's a Practice System. A live training for dentists with Dr. Meghna Dassani." class="absolute inset-0 w-full h-full object-cover" />
+        <div class="replay-scrim absolute inset-0" aria-hidden="true"></div>
         <button type="button" id="replay-play" class="absolute inset-0 w-full h-full flex items-center justify-center group cursor-pointer" aria-label="Play the webinar replay">
           <span class="w-[4.5rem] h-[4.5rem] sm:w-24 sm:h-24 rounded-full bg-pink flex items-center justify-center transition-transform duration-200 group-hover:scale-110"
                 style="box-shadow:0 10px 28px rgba(254,178,215,0.5), 0 2px 6px rgba(46,11,41,0.25);">
