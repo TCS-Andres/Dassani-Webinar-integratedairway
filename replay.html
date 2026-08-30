@@ -464,6 +464,41 @@
   .cd-chip-lite { background:#FFFFFF; border:1px solid rgba(82,22,78,0.14); box-shadow:0 6px 18px rgba(46,11,41,0.08); }
   .cd-chip-lite .n { color:#52164E; }
   .cd-chip-lite .l { color:#6B7280; }
+
+  /* --- Offer interrupt band: must be impossible to scroll past --- */
+  .offer-interrupt { background:#FEB2D7; position:relative; overflow:hidden; }
+  .offer-interrupt::before {
+    content:''; position:absolute; inset:0; opacity:0.16; pointer-events:none;
+    background-image: repeating-linear-gradient(-45deg, #52164E 0 2px, transparent 2px 16px);
+  }
+  .oi-seal {
+    width:132px; height:132px; border-radius:9999px; background:#52164E; color:#fff;
+    display:flex; flex-direction:column; align-items:center; justify-content:center;
+    text-align:center; transform:rotate(-8deg); position:relative; flex:0 0 auto;
+    box-shadow:0 14px 34px rgba(46,11,41,0.35);
+  }
+  .oi-seal::after {
+    content:''; position:absolute; inset:-10px; border-radius:9999px;
+    border:2px solid rgba(82,22,78,0.55); animation: oi-pulse 2.2s ease-out infinite;
+  }
+  @keyframes oi-pulse {
+    0%   { transform:scale(0.94); opacity:0.9; }
+    70%  { transform:scale(1.14); opacity:0; }
+    100% { transform:scale(1.14); opacity:0; }
+  }
+  .oi-seal .free { font-family:'DM Serif Display',serif; font-size:2.1rem; line-height:0.95; color:#FEB2D7; }
+  .oi-seal .sub  { font-size:0.58rem; letter-spacing:0.18em; text-transform:uppercase; margin-top:0.3rem; color:rgba(255,255,255,0.92); }
+  .oi-kicker { font-size:0.68rem; letter-spacing:0.22em; text-transform:uppercase; font-weight:700; color:#52164E; opacity:0.75; }
+  .oi-head { font-family:'DM Serif Display',serif; color:#52164E; line-height:1.03; letter-spacing:-0.01em; }
+  .oi-cta {
+    display:inline-flex; align-items:center; justify-content:center; gap:0.5rem; width:100%;
+    background:#52164E; color:#fff; font-weight:700; padding:1rem 1.5rem; border-radius:9999px;
+    text-decoration:none; box-shadow:0 12px 30px rgba(46,11,41,0.35);
+    transition:transform .18s ease, background .18s ease;
+  }
+  .oi-cta:hover { background:#2E0B29; transform:translateY(-2px); }
+  @media (prefers-reduced-motion: reduce) { .oi-seal::after { animation:none; } }
+  @media (max-width: 767px) { .oi-seal { width:108px; height:108px; } .oi-seal .free { font-size:1.7rem; } }
   .bonus-card {
     background: linear-gradient(135deg, #52164E 0%, #2F3061 100%);
     border-radius: 28px; color:#fff; position:relative; overflow:hidden;
@@ -540,6 +575,38 @@
     </div>
   </div>
 </header>
+
+
+<!-- ============ OFFER INTERRUPT (catches the skimmer) ============ -->
+<section class="offer-interrupt">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 py-9 sm:py-12 relative z-10">
+    <div class="grid md:grid-cols-12 gap-7 md:gap-8 items-center">
+
+      <div class="md:col-span-3 flex justify-center md:justify-start">
+        <div class="oi-seal">
+          <span class="free">FREE</span>
+          <span class="sub">30 Min<br />1&nbsp;:&nbsp;1</span>
+        </div>
+      </div>
+
+      <div class="md:col-span-6 text-center md:text-left">
+        <div class="oi-kicker mb-2.5">Because You Watched The Training</div>
+        <h2 class="oi-head text-[1.9rem] sm:text-4xl md:text-[2.6rem] mb-3">
+          You Just Unlocked 30 Minutes<br class="hidden sm:block" /> Alone With Dr. Dassani.
+        </h2>
+        <p class="text-plum/85 text-sm sm:text-base font-semibold leading-relaxed">
+          Enroll before <span class="underline decoration-plum/40 decoration-2 underline-offset-2">Friday, September 4 at 11:59 PM Central</span> and a private working session is included at no cost.
+        </p>
+      </div>
+
+      <div class="md:col-span-3">
+        <a href="#enroll" class="oi-cta">Claim My Session <span aria-hidden="true">&rarr;</span></a>
+        <div id="countdown-interrupt" class="flex items-center justify-center gap-2 mt-4"></div>
+      </div>
+
+    </div>
+  </div>
+</section>
 
 
 <!-- ============ THE BRIDGE ============ -->
@@ -757,7 +824,7 @@
   // ---------------------------------------------
   var DEADLINE = new Date('2026-09-04T23:59:00-05:00'); // Friday, Sept 4, 11:59 PM Central (CDT)
 
-  var targets = ['countdown-main', 'countdown-enroll', 'countdown-final'];
+  var targets = ['countdown-interrupt', 'countdown-main', 'countdown-enroll', 'countdown-final'];
   var barEl   = document.getElementById('bar-countdown');
   var barWrap = document.getElementById('deadline-bar');
 
@@ -788,7 +855,7 @@
     targets.forEach(function (id) {
       var el = document.getElementById(id);
       if (!el) return;
-      var lite = (id === 'countdown-main'); // light section needs light chips
+      var lite = (id === 'countdown-main' || id === 'countdown-interrupt'); // light sections need light chips
       el.innerHTML = chip(d, 'Days', lite) + chip(h, 'Hrs', lite) + chip(m, 'Min', lite) + chip(s, 'Sec', lite);
     });
 
