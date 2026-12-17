@@ -7,12 +7,14 @@
 <meta name="description" content="The Airway Club is Dr. Meghna Dassani's private one-year membership for dentists and physicians treating adult and pediatric airway. Two live calls a month, three tracks, self-study modules, Dr. D AI, and doctors who get it. $500 a month." />
 
 <!-- Open Graph (iMessage, Facebook, LinkedIn, Slack, etc.) -->
+<link rel="canonical" href="https://www.theairwayclub.com/" />
 <meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.theairwayclub.com/" />
 <meta property="og:site_name" content="The Airway Club" />
 <meta property="og:title" content="The Airway Club, With Dr. Meghna Dassani" />
 <meta property="og:description" content="For dentists and physicians treating airway who don't want to do it alone. Case support. Business guidance. People who get it." />
-<meta property="og:image" content="https://www.integratedairwaypracticeinstitute.com/images/brand/tac-og-1200x630.png" />
-<meta property="og:image:secure_url" content="https://www.integratedairwaypracticeinstitute.com/images/brand/tac-og-1200x630.png" />
+<meta property="og:image" content="https://www.theairwayclub.com/images/brand/tac-og-1200x630.png" />
+<meta property="og:image:secure_url" content="https://www.theairwayclub.com/images/brand/tac-og-1200x630.png" />
 <meta property="og:image:type" content="image/png" />
 <meta property="og:image:width" content="1200" />
 <meta property="og:image:height" content="630" />
@@ -22,7 +24,7 @@
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="The Airway Club, With Dr. Meghna Dassani" />
 <meta name="twitter:description" content="A private one-year membership for doctors treating adult and pediatric airway. You bring the cases. We figure them out together." />
-<meta name="twitter:image" content="https://www.integratedairwaypracticeinstitute.com/images/brand/tac-og-1200x630.png" />
+<meta name="twitter:image" content="https://www.theairwayclub.com/images/brand/tac-og-1200x630.png" />
 <meta name="twitter:image:alt" content="The Airway Club, led by Dr. Meghna Dassani. Case support. Business guidance. People who get it." />
 
 <!-- The Airway Club mark (Brand Kit/01_Logos/favicon) -->
@@ -571,6 +573,20 @@
   }
   @media (max-width: 640px) { .member-seal { width: 68px; height: 68px; top: -2.6rem; right: -0.25rem; } }
   .footer-logo { width: 10.5rem; height: auto; }
+  /* --- Contact form (Web3Forms) --- */
+  .form-input {
+    width: 100%; padding: 0.95rem 1.1rem; border-radius: 14px;
+    border: 1.5px solid rgba(82,22,78,0.22); background: #FFFFFF; color: #1A1A1A;
+    font-family: 'DM Sans', sans-serif; font-size: 1rem; transition: border 0.18s ease, box-shadow 0.18s ease;
+  }
+  .form-input::placeholder { color: #8A8191; }
+  .form-input:focus { outline: none; border-color: #52164E; box-shadow: 0 0 0 4px rgba(82,22,78,0.10); }
+  select.form-input:invalid { color: #8A8191; }
+  textarea.form-input { min-height: 9rem; resize: vertical; line-height: 1.5; }
+  .form-label { display: block; font-size: 0.8rem; font-weight: 600; color: #52164E; margin-bottom: 0.35rem; letter-spacing: 0.02em; }
+  .contact-success { display: none; }
+  .contact-card.is-sent form { display: none; }
+  .contact-card.is-sent .contact-success { display: block; }
 </style>
 </head>
 
@@ -595,6 +611,7 @@
       <a href="#inside" class="hover:text-pink transition">What's Inside</a>
       <a href="#for-you" class="hover:text-pink transition">Who It's For</a>
       <a href="#questions" class="hover:text-pink transition">Questions</a>
+      <a href="#contact" class="hover:text-pink transition">Contact</a>
       <a href="#join" class="hover:text-pink transition font-semibold">Join</a>
     </div>
   </div>
@@ -900,7 +917,7 @@
          class="cta-plum w-full">Join The Club <span aria-hidden="true">→</span></a>
     </div>
 
-    <p class="text-center text-sm text-white/70 mt-6">Questions before you join? Email <a href="mailto:meghna@meghnadassani.com" class="text-pink font-semibold underline underline-offset-2">meghna@meghnadassani.com</a></p>
+    <p class="text-center text-sm text-white/70 mt-6">Questions before you join? <a href="#contact" class="text-pink font-semibold underline underline-offset-2">Send me a note</a> or email <a href="mailto:meghna@meghnadassani.com" class="text-pink font-semibold underline underline-offset-2">meghna@meghnadassani.com</a></p>
   </div>
   <div class="wave-edge" aria-hidden="true"><img src="images/brand/tac-wave-edge-cream.svg" alt="" /></div>
 </section>
@@ -994,7 +1011,7 @@
 
 
 <!-- ============ 10. QUESTIONS ============ -->
-<section class="bg-cream py-14 pb-24 sm:py-20 sm:pb-28 md:py-28 md:pb-36 relative" id="questions">
+<section class="bg-cream py-14 sm:py-20 md:py-28" id="questions">
   <div class="max-w-3xl mx-auto px-5 sm:px-6">
     <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
       <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Questions</div>
@@ -1059,6 +1076,73 @@
       </details>
     </div>
   </div>
+</section>
+
+
+<!-- ============ CONTACT (Web3Forms: "The Airway Club - Contact Form", emails meghna@meghnadassani.com) ============ -->
+<section class="bg-blush-soft py-14 pb-24 sm:py-20 sm:pb-28 md:py-28 md:pb-36 relative" id="contact">
+  <div class="max-w-5xl mx-auto px-5 sm:px-6 grid md:grid-cols-12 gap-8 md:gap-12 items-start">
+    <div class="md:col-span-5 text-center md:text-left" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Contact</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">Still have a question?</h2>
+      <p class="text-lg text-ink/80 leading-relaxed mb-6">Send it here. It comes straight to me.</p>
+      <span class="breath-sm text-pink" style="width:64px;height:20px;"></span>
+      <p class="text-sm text-muted mt-6">Prefer email? <a href="mailto:meghna@meghnadassani.com" class="text-plum font-semibold underline underline-offset-2">meghna@meghnadassani.com</a></p>
+    </div>
+
+    <div class="md:col-span-7 contact-card offer-card relative" data-aos="fade-up" data-aos-delay="100">
+      <form action="https://api.web3forms.com/submit" method="POST" class="space-y-4" id="contact-form" novalidate>
+        <input type="hidden" name="access_key" value="a0d89793-1ea6-4c12-a222-ea9f792d374a" />
+        <input type="hidden" name="subject" value="New message from The Airway Club website" />
+        <input type="hidden" name="from_name" value="The Airway Club" />
+        <!-- Honeypot: must stay unchecked. Bots that tick it are rejected. -->
+        <input type="checkbox" name="botcheck" class="hidden" style="display:none;" tabindex="-1" autocomplete="off" />
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="c-first" class="form-label">First name</label>
+            <input id="c-first" type="text" name="first_name" required class="form-input" autocomplete="given-name" />
+          </div>
+          <div>
+            <label for="c-last" class="form-label">Last name</label>
+            <input id="c-last" type="text" name="last_name" required class="form-input" autocomplete="family-name" />
+          </div>
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label for="c-email" class="form-label">Email</label>
+            <input id="c-email" type="email" name="email" required class="form-input" autocomplete="email" />
+          </div>
+          <div>
+            <label for="c-phone" class="form-label">Phone <span class="font-normal text-muted">(optional)</span></label>
+            <input id="c-phone" type="tel" name="phone" class="form-input" autocomplete="tel" />
+          </div>
+        </div>
+        <div>
+          <label for="c-role" class="form-label">I am a</label>
+          <select id="c-role" name="role" required class="form-input">
+            <option value="" disabled selected>Choose one</option>
+            <option>Dentist</option>
+            <option>Physician</option>
+            <option>Team member at a practice</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-message" class="form-label">Your question</label>
+          <textarea id="c-message" name="message" required class="form-input" placeholder="Ask me anything about The Club."></textarea>
+        </div>
+        <button type="submit" class="cta-plum w-full">Send to Dr. Dassani <span aria-hidden="true">→</span></button>
+        <p class="form-feedback text-sm text-center min-h-[1.25rem]" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-success text-center py-6" role="status" aria-live="polite">
+        <span class="breath-sm text-pink mx-auto mb-5" style="width:72px;height:22px;display:block;"></span>
+        <h3 class="font-serif text-3xl text-plum mb-3">Got it. Thank you.</h3>
+        <p class="text-muted leading-relaxed max-w-sm mx-auto">Your message is on its way to Dr. Dassani. Watch your inbox for her reply.</p>
+      </div>
+    </div>
+  </div>
   <div class="wave-edge" aria-hidden="true"><img src="images/brand/tac-wave-edge-plum.svg" alt="" /></div>
 </section>
 
@@ -1094,6 +1178,7 @@
       <a href="#for-you" class="block hover:text-pink transition">Who it's for</a>
       <a href="#join" class="block hover:text-pink transition">Join</a>
       <a href="#questions" class="block hover:text-pink transition">Questions</a>
+      <a href="#contact" class="block hover:text-pink transition">Contact</a>
     </div>
 
     <div class="text-sm space-y-2">
@@ -1150,6 +1235,47 @@
   } catch (err) {
     console.error('Non-critical UI script error:', err);
   }
+
+  // Contact form: posts to Web3Forms ("The Airway Club - Contact Form"), which emails
+  // meghna@meghnadassani.com. Shows a thank-you in place of the form on success.
+  (function () {
+    const form = document.getElementById('contact-form');
+    if (!form) return;
+    const card = form.closest('.contact-card');
+    const feedback = form.querySelector('.form-feedback');
+    const btn = form.querySelector('button[type="submit"]');
+    const btnHtml = btn.innerHTML;
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      feedback.textContent = '';
+      feedback.style.color = '';
+      if (!form.checkValidity()) {
+        form.reportValidity();
+        return;
+      }
+      const bot = form.querySelector('input[name="botcheck"]');
+      if (bot && bot.checked) return;
+
+      btn.disabled = true;
+      btn.innerHTML = 'Sending…';
+      try {
+        const fd = new FormData(form);
+        fd.set('name', `${fd.get('first_name') || ''} ${fd.get('last_name') || ''}`.trim());
+        const res = await fetch(form.action, { method: 'POST', body: fd, headers: { 'Accept': 'application/json' } });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok || !data.success) throw new Error(data.message || 'Request failed');
+        form.reset();
+        card.classList.add('is-sent');
+      } catch (err) {
+        feedback.style.color = '#B5208E';
+        feedback.textContent = 'Something went wrong. Please email meghna@meghnadassani.com.';
+      } finally {
+        btn.disabled = false;
+        btn.innerHTML = btnHtml;
+      }
+    });
+  })();
 </script>
 
 </body>
