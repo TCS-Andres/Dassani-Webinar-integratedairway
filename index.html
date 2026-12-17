@@ -3,30 +3,30 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Integrated Airway Practice Institute — Build The Airway-Centered Practice Your Patients Need | Dr. Meghna Dassani</title>
-<meta name="description" content="Airway dentistry is no longer a niche. It's becoming the standard of care. The Integrated Airway Practice Institute is Dr. Meghna Dassani's complete system to help dentists diagnose, treat, and build a thriving airway-centered practice. Enroll now or schedule a call." />
+<title>The Airway Club | Case Support, Business Guidance, People Who Get It | Dr. Meghna Dassani</title>
+<meta name="description" content="The Airway Club is Dr. Meghna Dassani's private one-year membership for dentists and physicians treating adult and pediatric airway. Two live calls a month, three tracks, self-study modules, Dr. D AI, and doctors who get it. $500 a month." />
 
 <!-- Open Graph (iMessage, Facebook, LinkedIn, Slack, etc.) -->
-<!-- TODO: swap og:image for a program-specific OG graphic once designed (1200x630 recommended). Using a repo-hosted photo of Dr. Dassani as placeholder. -->
+<!-- TODO: swap og:image for a Club graphic once the logo is chosen (1200x630 recommended). -->
 <meta property="og:type" content="website" />
-<meta property="og:site_name" content="Integrated Airway Practice Institute" />
-<meta property="og:title" content="Integrated Airway Practice Institute — With Dr. Meghna Dassani" />
-<meta property="og:description" content="Not another CE course — a complete practice transformation. Build the airway-centered practice your patients need and become the clinician your community trusts." />
+<meta property="og:site_name" content="The Airway Club" />
+<meta property="og:title" content="The Airway Club, With Dr. Meghna Dassani" />
+<meta property="og:description" content="For dentists and physicians treating airway who don't want to do it alone. Case support. Business guidance. People who get it." />
 <meta property="og:image" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
 <meta property="og:image:secure_url" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
 <meta property="og:image:type" content="image/jpeg" />
 <meta property="og:image:width" content="1280" />
 <meta property="og:image:height" content="720" />
-<meta property="og:image:alt" content="Dr. Meghna Dassani — founder of the Integrated Airway Practice Institute." />
+<meta property="og:image:alt" content="Dr. Meghna Dassani, founder of The Airway Club." />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Integrated Airway Practice Institute — With Dr. Meghna Dassani" />
-<meta name="twitter:description" content="Airway dentistry is becoming the standard of care. Build the practice your patients need. A complete practice-transformation membership for dentists." />
+<meta name="twitter:title" content="The Airway Club, With Dr. Meghna Dassani" />
+<meta name="twitter:description" content="A private one-year membership for doctors treating adult and pediatric airway. You bring the cases. We figure them out together." />
 <meta name="twitter:image" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
-<meta name="twitter:image:alt" content="Dr. Meghna Dassani — founder of the Integrated Airway Practice Institute." />
+<meta name="twitter:image:alt" content="Dr. Meghna Dassani, founder of The Airway Club." />
 
-<!-- favicon: Integrated Airway Practice logomark -->
+<!-- favicon: still the IAP mark until a Club logo is chosen -->
 <link rel="icon" type="image/png" href="images/favicon.png" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -37,7 +37,7 @@
 
 <script src="https://cdn.tailwindcss.com"></script>
 <script>
-  /* Dr. Meghna Dassani — personal brand palette (aligned with Both/And, May 2026)
+  /* Dr. Meghna Dassani: personal brand palette (aligned with Both/And, May 2026)
      blush bg #F5ECE8 · pink #FEB2D7 (primary accent) · soft pink #FFDCEC
      plum #52164E (deep) · emerald #105742 · navy #2F3061 · ink #1A1A1A */
   tailwind.config = {
@@ -77,7 +77,7 @@
     background: #F5ECE8;
   }
 
-  /* DM Serif Display ships a single weight — let its display contrast carry the
+  /* DM Serif Display ships a single weight: let its display contrast carry the
      headings instead of faux-bolding. */
   .font-serif { font-weight: 400; }
 
@@ -93,7 +93,7 @@
   .bg-plum  { background: #52164E; }
   .bg-plum-deep { background: #2E0B29; }
 
-  /* --- Allison signature script — used sparingly for call-out flourishes --- */
+  /* --- Allison signature script: used sparingly for call-out flourishes --- */
   .accent-script {
     font-family: 'Allison', cursive;
     color: #FEB2D7;
@@ -464,6 +464,65 @@
     .photo-frame .offset { inset: -0.6rem; border-radius: 1.5rem; }
     .step-num { width: 2.6rem; height: 2.6rem; font-size: 1.2rem; }
   }
+
+  /* ===== The Airway Club additions ===== */
+  .script-line { font-family: 'Allison', cursive; line-height: 1; display: block; font-weight: 400; }
+  .not-pill {
+    display: inline-block;
+    border: 1px solid rgba(255,255,255,0.35);
+    background: rgba(255,255,255,0.08);
+    border-radius: 9999px;
+    padding: 0.55rem 1.25rem;
+    font-weight: 600;
+    color: #FFF;
+  }
+  .inside-num {
+    font-family: 'DM Serif Display', serif;
+    font-size: 0.95rem;
+    color: #105742;
+    letter-spacing: 0.1em;
+    margin-bottom: 0.6rem;
+  }
+  .x-bullet {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.85rem;
+    padding: 0.45rem 0;
+    color: #4B4B55;
+  }
+  .x-bullet::before {
+    content: '';
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    margin-top: 0.15rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='12' fill='%23EFE2DB'/%3E%3Cpath d='M8.2 8.2l7.6 7.6M15.8 8.2l-7.6 7.6' fill='none' stroke='%2352164E' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: contain;
+  }
+  .chat-card {
+    background: #FFFFFF;
+    border-radius: 24px;
+    padding: 1.5rem;
+    box-shadow: 0 30px 70px rgba(0,0,0,0.30);
+    color: #1A1A1A;
+  }
+  .bubble-me {
+    background: #52164E;
+    color: #FFF;
+    padding: 0.75rem 1rem;
+    border-radius: 18px 18px 4px 18px;
+    max-width: 85%;
+    font-size: 0.95rem;
+    line-height: 1.4;
+  }
+  .bubble-ai { background: #FFDCEC; padding: 0.9rem 1.1rem; border-radius: 18px 18px 18px 4px; }
+  .typing { display: inline-flex; gap: 5px; }
+  .typing i { width: 8px; height: 8px; border-radius: 50%; background: #52164E; opacity: 0.3; animation: typing 1.2s infinite ease-in-out; }
+  .typing i:nth-child(2) { animation-delay: 0.15s; }
+  .typing i:nth-child(3) { animation-delay: 0.3s; }
+  @keyframes typing { 0%, 60%, 100% { opacity: 0.25; transform: translateY(0); } 30% { opacity: 0.9; transform: translateY(-3px); } }
+  @media (prefers-reduced-motion: reduce) { .typing i { animation: none; } }
 </style>
 </head>
 
@@ -472,80 +531,70 @@
 <div id="scroll-progress"></div>
 
 <!-- ============ STICKY NAV ============ -->
+<!-- Text wordmark until Dr. Dassani picks a logo concept (see The Airway Club Branding/). -->
 <nav id="sticky-nav">
   <div class="max-w-7xl mx-auto px-5 sm:px-6 py-3 flex items-center justify-between gap-3">
-    <a href="#top" class="flex items-center gap-2.5 min-w-0">
-      <img src="images/iapi-logo.webp" alt="Integrated Airway Practice" class="h-8 sm:h-9 w-auto" />
-      <span class="font-serif text-base sm:text-lg text-plum truncate">Integrated Airway Practice&reg;</span>
-    </a>
-    <a href="#enroll" class="cta-plum text-sm whitespace-nowrap" style="padding: 0.55rem 1.1rem;">Enroll Now</a>
+    <a href="#top" class="font-serif text-lg sm:text-xl text-plum truncate">The Airway Club</a>
+    <a href="https://buy.stripe.com/7sY5kEdhd3XF6X8gHK5gc20" target="_blank" rel="noopener" class="cta-plum text-sm whitespace-nowrap" style="padding: 0.55rem 1.1rem;">Join The Club</a>
   </div>
 </nav>
 
-<!-- ============ HERO ============ -->
+<!-- ============ 1. HERO ============ -->
 <header id="top" class="bg-hero text-white relative overflow-hidden">
 
-  <!-- Top utility bar -->
   <div class="max-w-7xl mx-auto px-5 sm:px-6 pt-6 flex items-center justify-between text-sm relative z-10">
-    <div class="flex items-center gap-3">
-      <img src="images/iapi-logo.webp" alt="" class="h-8 sm:h-9 w-auto" style="filter: brightness(0) invert(1);" />
-      <span class="font-serif text-lg sm:text-xl tracking-wide hidden sm:inline">Integrated Airway Practice&reg;</span>
-    </div>
+    <a href="#top" class="font-serif text-xl sm:text-2xl tracking-wide text-white">The Airway Club</a>
     <div class="hidden md:flex items-center gap-6 text-white/85">
-      <a href="#included" class="hover:text-pink transition">What's Included</a>
-      <a href="#framework" class="hover:text-pink transition">The Framework</a>
-      <a href="#enroll" class="hover:text-pink transition font-semibold">Enroll</a>
+      <a href="#inside" class="hover:text-pink transition">What's Inside</a>
+      <a href="#for-you" class="hover:text-pink transition">Who It's For</a>
+      <a href="#questions" class="hover:text-pink transition">Questions</a>
+      <a href="#join" class="hover:text-pink transition font-semibold">Join</a>
     </div>
   </div>
 
   <div class="max-w-7xl mx-auto px-5 sm:px-6 py-12 sm:py-16 md:py-24 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
 
-    <!-- LEFT: Copy -->
     <div class="lg:col-span-7 relative">
       <div data-aos="fade-up" class="inline-flex items-center gap-2 bg-white/12 border border-white/25 px-4 py-1.5 rounded-full text-[0.7rem] sm:text-xs tracking-[0.18em] sm:tracking-[0.22em] uppercase font-semibold mb-6">
         <span class="dia-sm" style="background:#FEB2D7;"></span>
-        For Dentists · Led By Dr. Meghna Dassani
+        Led By Dr. Meghna Dassani
       </div>
 
-      <h1 data-aos="fade-up" data-aos-delay="100" class="hero-headline font-serif text-[2.9rem] sm:text-6xl lg:text-7xl mb-4">
-        Airway Dentistry Is<br />
-        No Longer A Niche.<br />
-        <span class="accent-script text-pink text-[3.4rem] sm:text-[5rem] lg:text-[6.5rem]">It's The Standard Of Care.</span>
+      <h1 data-aos="fade-up" data-aos-delay="100" class="hero-headline font-serif text-[3.3rem] sm:text-7xl lg:text-8xl mb-6">
+        The Airway Club
       </h1>
 
-      <p data-aos="fade-up" data-aos-delay="200" class="text-base sm:text-lg md:text-xl text-white/90 leading-relaxed max-w-2xl mb-7 mt-6">
-        Not another CE course — a complete practice transformation. The <strong>Integrated Airway Practice&reg; Institute</strong> is <strong>Dr.&nbsp;Meghna&nbsp;Dassani's</strong> full system for building a thriving, airway-centered practice: clinical mastery, implementation, collaboration, billing, and leadership, in one place.
+      <p data-aos="fade-up" data-aos-delay="180" class="font-serif text-[1.65rem] sm:text-3xl lg:text-[2.35rem] leading-tight mb-7">
+        For dentists and physicians treating airway.<br />
+        <span class="italic text-pink">Who don't want to do it alone.</span>
       </p>
 
-      <!-- Program facts -->
-      <div data-aos="fade-up" data-aos-delay="300" class="flex flex-wrap gap-2.5 mb-8">
-        <span class="event-pill">📚 Annual Membership</span>
-        <span class="event-pill">🎥 Monthly Live Case Reviews</span>
-        <span class="event-pill">🤝 Private Community</span>
+      <div data-aos="fade-up" data-aos-delay="260" class="flex flex-wrap gap-2.5 mb-7">
+        <span class="event-pill">Case support</span>
+        <span class="event-pill">Business guidance</span>
+        <span class="event-pill">People who get it</span>
       </div>
 
-      <!-- Primary CTAs -->
+      <p data-aos="fade-up" data-aos-delay="320" class="script-line text-pink text-[3rem] sm:text-[3.8rem] lg:text-[4.4rem] mb-9">
+        One year. Me in your corner.
+      </p>
+
       <div data-aos="fade-up" data-aos-delay="380" class="flex flex-col sm:flex-row gap-3 sm:gap-4 max-w-xl">
-        <a href="#enroll" class="cta-primary sm:flex-1">
-          Enroll Now
-          <span aria-hidden="true">→</span>
+        <a href="https://buy.stripe.com/7sY5kEdhd3XF6X8gHK5gc20" target="_blank" rel="noopener" class="cta-primary sm:flex-1">
+          Join The Club <span aria-hidden="true">→</span>
         </a>
-        <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="cta-outline sm:flex-1">
-          Schedule A Call
-        </a>
+        <a href="#inside" class="cta-outline sm:flex-1">What's Inside</a>
       </div>
     </div>
 
-    <!-- RIGHT: Instructor photo -->
     <div class="lg:col-span-5 relative flex justify-center lg:justify-end order-first lg:order-last" data-aos="fade-left" data-aos-delay="200">
       <div class="photo-frame">
         <div class="offset"></div>
-        <img src="images/meghna-speaker.jpg" alt="Dr. Meghna Dassani speaking on airway dentistry"
+        <img src="images/meghna-speaker.jpg" alt="Dr. Meghna Dassani speaking on airway"
              class="w-full max-w-[15rem] sm:max-w-sm lg:max-w-md rounded-3xl object-cover aspect-[4/5] object-[center_25%]"
              style="box-shadow: 0 30px 70px rgba(46,11,41,0.45);" />
-        <!-- credential badge -->
         <div class="absolute -top-3 -right-2 sm:-top-4 sm:-right-3 bg-pink text-plum font-bold text-[0.65rem] sm:text-xs tracking-[0.14em] uppercase px-3 sm:px-4 py-1.5 sm:py-2 rounded-full shadow-lg z-10" style="transform: rotate(4deg);">
-          20+ Years Clinical
+          30+ Years In Dentistry
         </div>
       </div>
     </div>
@@ -553,276 +602,263 @@
 </header>
 
 
-<!-- ============ THE PROBLEM ============ -->
-<section class="bg-cream py-14 sm:py-20 md:py-28" id="problem">
-  <div class="max-w-6xl mx-auto px-5 sm:px-6 grid md:grid-cols-12 gap-10 md:gap-12 items-center">
+<!-- ============ 2. THE GAP ============ -->
+<section class="bg-cream py-14 sm:py-20 md:py-28" id="gap">
+  <div class="max-w-3xl mx-auto px-5 sm:px-6 text-center" data-aos="fade-up">
+    <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-5">The Gap</div>
+    <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">
+      You finished the course.<br />
+      You went back to the office on Monday.
+    </h2>
+    <p class="text-lg sm:text-xl text-muted mb-10 md:mb-12">And then the real patients walked in.</p>
+  </div>
 
-    <div class="md:col-span-5 flex justify-center" data-aos="fade-right">
-      <div class="photo-frame frame-lift w-full max-w-sm">
-        <div class="offset"></div>
-        <img src="images/meghna-confident.jpg" alt="Dr. Meghna Dassani"
-             class="w-full rounded-3xl object-cover aspect-[4/5] object-[center_20%]"
-             style="box-shadow: 0 25px 55px rgba(46,11,41,0.18);" />
-      </div>
+  <div class="max-w-5xl mx-auto px-5 sm:px-6 grid md:grid-cols-3 gap-4 sm:gap-5">
+    <div class="feature-card p-6 sm:p-7" data-aos="fade-up">
+      <span class="dia-sm mb-4"></span>
+      <p class="font-serif text-xl sm:text-2xl text-plum leading-snug">The one whose appliance isn't working.</p>
     </div>
-
-    <div class="md:col-span-7 text-center md:text-left" data-aos="fade-left">
-      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">There Is Hope</div>
-      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">
-        You're Already Seeing These Patients. <span class="italic text-green">Every Day.</span>
-      </h2>
-      <p class="text-base sm:text-lg text-muted leading-relaxed mb-5">
-        Snoring. Sleep apnea. Bruxism. Crowding. TMJ. Mouth breathing. Chronic fatigue. Most practices treat each one in isolation.
-      </p>
-
-      <ul class="space-y-0 text-ink text-left max-w-xl mx-auto md:mx-0 mb-6">
-        <li class="check-bullet"><span>The <strong>child</strong> labeled restless who simply can't breathe well at night.</span></li>
-        <li class="check-bullet"><span>The <strong>worn, cracked teeth</strong> you keep rebuilding — without asking why.</span></li>
-        <li class="check-bullet"><span>The <strong>exhausted adult</strong> whose sleep never feels like rest.</span></li>
-      </ul>
-
-      <p class="text-base sm:text-lg text-muted leading-relaxed">
-        These aren't separate problems — they're connected by the airway. <strong class="text-plum">Dental school never taught you to see what connects them, or how to build a practice around it.</strong>
-      </p>
+    <div class="feature-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="100">
+      <span class="dia-sm mb-4"></span>
+      <p class="font-serif text-xl sm:text-2xl text-plum leading-snug">The child whose mom wants answers you don't have yet.</p>
     </div>
+    <div class="feature-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="200">
+      <span class="dia-sm mb-4"></span>
+      <p class="font-serif text-xl sm:text-2xl text-plum leading-snug">The sleep physician who hasn't called you back.</p>
+    </div>
+  </div>
+
+  <div class="max-w-3xl mx-auto px-5 sm:px-6 text-center mt-12 md:mt-16" data-aos="fade-up">
+    <div class="brand-divider mb-8"><span class="dia"></span></div>
+    <p class="section-headline font-serif text-plum text-4xl sm:text-5xl md:text-6xl">
+      Training ends.<br />
+      <span class="italic text-green">The questions don't.</span>
+    </p>
   </div>
 </section>
 
-<!-- brand divider -->
-<div class="bg-cream pb-6"><div class="brand-divider"><span class="dia"></span></div></div>
 
-<!-- ============ THE BIG IDEA / STANDARD OF CARE ============ -->
-<section class="bg-green text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="idea">
-  <div class="max-w-5xl mx-auto px-5 sm:px-6 text-center relative z-10">
-    <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mb-5" data-aos="fade-up">The Shift</div>
-
-    <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-6xl mb-6" data-aos="fade-up">
-      The Future Of Dentistry Isn't Doing More.
-      <span class="underline-accent italic text-pink">It's Seeing More.</span>
+<!-- ============ 3. WHAT THE CLUB IS ============ -->
+<section class="bg-green text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="club">
+  <div class="max-w-4xl mx-auto px-5 sm:px-6 text-center relative z-10">
+    <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mb-5" data-aos="fade-up">What The Club Is</div>
+    <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-8" data-aos="fade-up">
+      A private membership for doctors treating adult and pediatric airway.
     </h2>
 
-    <p class="text-lg sm:text-xl text-white/85 leading-relaxed max-w-3xl mx-auto mb-8" data-aos="fade-up">
-      Learn to see the airway and the scattered symptoms start to line up. That's not a niche add-on — it's where the standard of care is heading, and the practices that move now will lead their communities.
+    <div class="flex flex-col sm:flex-row justify-center gap-3 mb-8" data-aos="fade-up">
+      <span class="not-pill">Not a course.</span>
+      <span class="not-pill">Not a cohort that ends in eight weeks.</span>
+    </div>
+
+    <p class="text-lg sm:text-xl md:text-2xl text-white/90 mb-10" data-aos="fade-up">
+      A year of support, while you do the actual work.
     </p>
 
-    <blockquote class="font-serif italic text-2xl md:text-3xl text-pink max-w-3xl mx-auto leading-snug" data-aos="fade-up">
-      "Airway Dentistry Is No Longer A Niche. It's Becoming The Standard Of Care."
-    </blockquote>
-    <p class="mt-3 text-sm tracking-widest uppercase text-white/60" data-aos="fade-up">— Dr. Meghna Dassani</p>
+    <p class="font-serif text-3xl sm:text-4xl md:text-5xl leading-tight" data-aos="fade-up">
+      You bring the cases.<br />
+      <span class="italic text-pink">We figure them out together.</span>
+    </p>
   </div>
 </section>
 
 
-<!-- ============ WHAT'S INCLUDED / 5 PILLARS ============ -->
-<section class="bg-cream py-14 sm:py-20 md:py-28" id="included">
+<!-- ============ 4. WHAT'S INSIDE ============ -->
+<section class="bg-blush-soft py-14 sm:py-20 md:py-28" id="inside">
   <div class="max-w-6xl mx-auto px-5 sm:px-6">
-    <div class="text-center mb-10 md:mb-16" data-aos="fade-up">
-      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">What's Included</div>
-      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-4">
-        Everything You Need. <span class="italic text-green">One Integrated System.</span>
-      </h2>
-      <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto">
-        Five connected pillars — from clinical confidence to a sustainable, fully integrated airway practice.
-      </p>
+    <div class="text-center mb-10 md:mb-14" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">The Membership</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl">What's Inside</h2>
     </div>
 
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5">
 
-      <!-- Pillar 1 -->
-      <div class="feature-card p-6 sm:p-7" data-aos="fade-up">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="dia-sm"></span>
-          <span class="text-plum font-semibold uppercase tracking-[0.14em] text-xs">01 · Clinical Excellence</span>
-        </div>
-        <h3 class="font-serif text-xl sm:text-2xl text-plum mb-2">Diagnose And Treat With Confidence</h3>
-        <p class="text-muted text-sm leading-relaxed mb-4">Diagnose, plan, and deliver comprehensive airway care.</p>
-        <div>
-          <span class="topic-chip">Airway Foundations</span><span class="topic-chip">Treatment Planning</span><span class="topic-chip">Adult Sleep</span><span class="topic-chip">Pediatric Airway</span><span class="topic-chip">Tethered Tissues</span><span class="topic-chip">Aligners</span><span class="topic-chip">Growth Guidance</span>
+      <!-- Two live calls (wide) -->
+      <div class="feature-card p-6 sm:p-8 md:col-span-2" data-aos="fade-up">
+        <div class="inside-num">01</div>
+        <h3 class="font-serif text-2xl sm:text-3xl text-plum mb-5">Two live calls a month</h3>
+        <div class="grid sm:grid-cols-2 gap-4">
+          <div class="rounded-2xl p-5" style="background:#F5ECE8;">
+            <div class="text-green font-semibold italic mb-1">Learning call.</div>
+            <p class="text-muted leading-relaxed">One module, taught live. Ask as we go.</p>
+          </div>
+          <div class="rounded-2xl p-5" style="background:#FFDCEC;">
+            <div class="text-plum font-semibold italic mb-1">Case call.</div>
+            <p class="text-muted leading-relaxed">Bring your hardest case. The one you've been sitting on. We work through it, out loud, together.</p>
+          </div>
         </div>
       </div>
 
-      <!-- Pillar 2 -->
-      <div class="feature-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="60">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="dia-sm"></span>
-          <span class="text-plum font-semibold uppercase tracking-[0.14em] text-xs">02 · Practice Implementation</span>
+      <!-- Three tracks -->
+      <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="inside-num">02</div>
+        <h3 class="font-serif text-2xl text-plum mb-4">Three tracks</h3>
+        <div class="mb-4">
+          <span class="topic-chip">Adult</span>
+          <span class="topic-chip">Pediatric</span>
+          <span class="topic-chip">Midlife airway</span>
         </div>
-        <h3 class="font-serif text-xl sm:text-2xl text-plum mb-2">Integrate Airway Into Everyday Practice</h3>
-        <p class="text-muted text-sm leading-relaxed mb-4">The systems that build airway into how your practice already runs.</p>
-        <div>
-          <span class="topic-chip">Team Training</span><span class="topic-chip">Patient Workflows</span><span class="topic-chip">Scheduling</span><span class="topic-chip">Protocols</span><span class="topic-chip">Documentation</span><span class="topic-chip">SOPs</span>
-        </div>
+        <p class="text-muted leading-relaxed">All three are included in your membership.</p>
       </div>
 
-      <!-- Pillar 3 -->
-      <div class="feature-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="120">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="dia-sm"></span>
-          <span class="text-plum font-semibold uppercase tracking-[0.14em] text-xs">03 · Medical Collaboration</span>
-        </div>
-        <h3 class="font-serif text-xl sm:text-2xl text-plum mb-2">Become The Dentist Physicians Trust</h3>
-        <p class="text-muted text-sm leading-relaxed mb-4">Build meaningful, two-way referral relationships across medicine.</p>
-        <div>
-          <span class="topic-chip">Sleep Physicians</span><span class="topic-chip">ENTs</span><span class="topic-chip">Pediatricians</span><span class="topic-chip">Lactation Consultants</span><span class="topic-chip">Myofunctional Therapy</span><span class="topic-chip">Functional Medicine</span>
-        </div>
+      <div class="feature-card p-6 sm:p-8" data-aos="fade-up">
+        <div class="inside-num">03</div>
+        <h3 class="font-serif text-2xl text-plum mb-3">Self-study course modules</h3>
+        <p class="text-muted leading-relaxed">Every recorded airway module I teach. Go at your own pace. Bring what comes up to the calls.</p>
       </div>
 
-      <!-- Pillar 4 -->
-      <div class="feature-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="60">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="dia-sm"></span>
-          <span class="text-plum font-semibold uppercase tracking-[0.14em] text-xs">04 · Insurance &amp; Billing</span>
-        </div>
-        <h3 class="font-serif text-xl sm:text-2xl text-plum mb-2">Build A Financially Sustainable Practice</h3>
-        <p class="text-muted text-sm leading-relaxed mb-4">Navigate medical billing so airway care lasts as part of your business.</p>
-        <div>
-          <span class="topic-chip">Medical Billing</span><span class="topic-chip">Medicare</span><span class="topic-chip">DME</span><span class="topic-chip">Coding</span><span class="topic-chip">Appeals</span><span class="topic-chip">Compliance</span>
-        </div>
+      <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="inside-num">04</div>
+        <h3 class="font-serif text-2xl text-plum mb-3">Business growth: the essentials</h3>
+        <p class="text-muted leading-relaxed mb-3">Referrals. Talking to MDs. Getting your sleep practice seen. Enough to move you forward.</p>
+        <p class="text-sm italic text-plum/80">(Want to go deeper? That's the Sleep Success Mastermind.)</p>
       </div>
 
-      <!-- Pillar 5 -->
-      <div class="feature-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="120">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="dia-sm"></span>
-          <span class="text-plum font-semibold uppercase tracking-[0.14em] text-xs">05 · Leadership &amp; Growth</span>
-        </div>
-        <h3 class="font-serif text-xl sm:text-2xl text-plum mb-2">Lead, And Build The Practice</h3>
-        <p class="text-muted text-sm leading-relaxed mb-4">Clinical skills build confidence. Leadership builds practices.</p>
-        <div>
-          <span class="topic-chip">Lead Your Team</span><span class="topic-chip">Create Culture</span><span class="topic-chip">Accountability</span><span class="topic-chip">Track KPIs</span><span class="topic-chip">Scale Sustainably</span>
-        </div>
+      <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="200">
+        <div class="inside-num">05</div>
+        <h3 class="font-serif text-2xl text-plum mb-3">Guest speakers</h3>
+        <p class="text-muted leading-relaxed">People I collaborate with and learn from. Now you do too.</p>
       </div>
 
-      <!-- Membership perks card -->
-      <div class="feature-card p-6 sm:p-7 text-white" style="background:#52164E;" data-aos="fade-up" data-aos-delay="180">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="dia-sm" style="background:#FEB2D7;"></span>
-          <span class="text-pink font-semibold uppercase tracking-[0.14em] text-xs">Also Included</span>
+      <div class="feature-card p-6 sm:p-8" data-aos="fade-up">
+        <div class="inside-num">06</div>
+        <h3 class="font-serif text-2xl text-plum mb-3">Resource library</h3>
+        <p class="text-muted leading-relaxed">Forms, scripts, protocols. The things I'd hand you if you shadowed me.</p>
+      </div>
+
+      <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="100">
+        <div class="inside-num">07</div>
+        <h3 class="font-serif text-2xl text-plum mb-3">The community</h3>
+        <p class="text-muted leading-relaxed">A private space in Circle. Member chats in WhatsApp. Doctors who are doing this too.</p>
+      </div>
+
+      <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="200">
+        <div class="inside-num">08</div>
+        <h3 class="font-serif text-2xl text-plum mb-3">In-person event</h3>
+        <p class="text-muted leading-relaxed">Members get priority admission and priority seating.</p>
+      </div>
+    </div>
+
+    <!-- Real photos from Dr. Dassani's live events -->
+    <div class="grid sm:grid-cols-2 gap-5 sm:gap-6 mt-10 md:mt-14 max-w-5xl mx-auto" data-aos="fade-up">
+      <img src="images/iapi-community-cohort.jpeg" alt="Doctors together at one of Dr. Dassani's live airway events"
+           class="w-full rounded-3xl object-cover aspect-[16/10] frame-lift" style="box-shadow: 0 20px 45px rgba(46,11,41,0.14);" />
+      <img src="images/iapi-dentists-group.jpeg" alt="Airway doctors from Dr. Dassani's community"
+           class="w-full rounded-3xl object-cover aspect-[16/10] frame-lift" style="box-shadow: 0 20px 45px rgba(46,11,41,0.14);" />
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ 5. DR. D AI ============ -->
+<section class="bg-plum text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="ai">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 grid md:grid-cols-12 gap-10 md:gap-14 items-center relative z-10">
+
+    <div class="md:col-span-6 text-center md:text-left" data-aos="fade-right">
+      <span class="inline-block bg-pink text-plum text-xs font-bold tracking-[0.14em] uppercase px-3 py-1 rounded-full mb-5">Included</span>
+      <h2 class="section-headline font-serif text-4xl sm:text-5xl md:text-6xl mb-6">Dr. D AI</h2>
+      <p class="font-serif text-2xl sm:text-3xl leading-snug mb-6">
+        My AI airway brain. <span aria-hidden="true">🧠</span><br />
+        <span class="italic text-pink">In your back pocket.</span>
+      </p>
+      <p class="text-lg sm:text-xl text-white/90 mb-3">Ask it the question you'd text me at 9pm.</p>
+      <p class="text-white/70">Included as a bonus for as long as you're in The Club.</p>
+    </div>
+
+    <!-- Decorative chat window (no real conversation shown) -->
+    <div class="md:col-span-6 flex justify-center" data-aos="fade-left" aria-hidden="true">
+      <div class="chat-card w-full max-w-sm">
+        <div class="flex items-center gap-3 pb-4 mb-5 border-b border-plum/10">
+          <div class="w-10 h-10 rounded-full bg-pink flex items-center justify-center font-serif text-plum text-lg">D</div>
+          <div>
+            <div class="font-semibold text-plum leading-tight">Dr. D AI</div>
+            <div class="text-xs text-green font-semibold flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-green inline-block"></span>Here at 9pm</div>
+          </div>
         </div>
-        <h3 class="font-serif text-xl sm:text-2xl text-white mb-4">Ongoing Live Support, All Year</h3>
-        <ul class="space-y-0 text-sm">
-          <li class="check-bullet on-dark" style="padding:0.3rem 0;"><span>Monthly live case reviews</span></li>
-          <li class="check-bullet on-dark" style="padding:0.3rem 0;"><span>Office hours &amp; coaching</span></li>
-          <li class="check-bullet on-dark" style="padding:0.3rem 0;"><span>Research updates &amp; journal clubs</span></li>
-          <li class="check-bullet on-dark" style="padding:0.3rem 0;"><span>Guest faculty &amp; troubleshooting</span></li>
-          <li class="check-bullet on-dark" style="padding:0.3rem 0;"><span>A private airway community</span></li>
+        <div class="flex justify-end mb-3">
+          <div class="bubble-me">My patient's appliance isn't working. What should I check next?</div>
+        </div>
+        <div class="flex justify-start">
+          <div class="bubble-ai"><span class="typing"><i></i><i></i><i></i></span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============ 6. WHO IT'S FOR ============ -->
+<section class="bg-cream py-14 sm:py-20 md:py-28" id="for-you">
+  <div class="max-w-5xl mx-auto px-5 sm:px-6">
+    <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Who It's For</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl">Is The Club For You?</h2>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-5 sm:gap-6">
+      <div class="offer-card" data-aos="fade-up">
+        <h3 class="font-serif text-2xl text-plum mb-4">This is for you if:</h3>
+        <ul>
+          <li class="check-bullet"><span>You treat airway, or you're ready to start</span></li>
+          <li class="check-bullet"><span>You've done the training, and still feel alone with the hard cases</span></li>
+          <li class="check-bullet"><span>You want a sleep practice that grows by referral, not by chasing</span></li>
+          <li class="check-bullet"><span>You'd rather ask than guess</span></li>
         </ul>
       </div>
-
-    </div>
-
-    <div class="text-center mt-12" data-aos="fade-up">
-      <a href="#enroll" class="cta-plum">Enroll Now <span aria-hidden="true">→</span></a>
+      <div class="offer-card" style="background:#FBF6F3;" data-aos="fade-up" data-aos-delay="100">
+        <h3 class="font-serif text-2xl text-plum mb-4">This isn't for you if:</h3>
+        <ul>
+          <li class="x-bullet"><span>You want a quick certificate and done</span></li>
+          <li class="x-bullet"><span>You want someone to build your business for you</span></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
 
 
-<!-- ============ THE FRAMEWORK + LEVELS ============ -->
-<section class="bg-blush-soft py-14 sm:py-20 md:py-28" id="framework">
-  <div class="max-w-6xl mx-auto px-5 sm:px-6">
-    <div class="text-center mb-10 md:mb-16" data-aos="fade-up">
-      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">The Method</div>
-      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-4">
-        The Integrated Airway Practice&reg; <span class="italic text-green">Framework</span>
-      </h2>
-      <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto">
-        A six-step progression — from the science, to the systems, to a practice that transforms lives.
+<!-- ============ 7. ONE WAY IN (pricing) ============ -->
+<section class="bg-hero text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="join">
+  <div class="max-w-6xl mx-auto px-5 sm:px-6 relative z-10">
+
+    <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
+      <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mb-4">One Way In</div>
+      <h2 class="section-headline font-serif text-4xl sm:text-5xl md:text-6xl mb-4">Everyone is welcome.</h2>
+      <p class="text-base sm:text-lg md:text-xl text-white/85 max-w-2xl mx-auto">
+        Trained with me or new to my work, you get the same Club.
       </p>
     </div>
 
-    <!-- 6 steps -->
-    <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-5 mb-14 md:mb-16">
-      <div class="offer-card flex items-start gap-4" style="padding:1.4rem;" data-aos="fade-up">
-        <span class="step-num">1</span>
-        <div><h3 class="font-serif text-lg sm:text-xl text-plum mb-1">Foundation</h3><p class="text-muted text-sm leading-relaxed">Learn the science.</p></div>
+    <div class="offer-card text-ink max-w-xl mx-auto" style="border:2px solid #FEB2D7;" data-aos="fade-up">
+      <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-3 text-center">The Airway Club Membership</div>
+      <div class="flex items-end justify-center gap-1 mb-1">
+        <span class="font-serif text-6xl text-plum">$500</span>
+        <span class="text-muted font-semibold mb-2">a month</span>
       </div>
-      <div class="offer-card flex items-start gap-4" style="padding:1.4rem;" data-aos="fade-up" data-aos-delay="50">
-        <span class="step-num">2</span>
-        <div><h3 class="font-serif text-lg sm:text-xl text-plum mb-1">Diagnose</h3><p class="text-muted text-sm leading-relaxed">Recognize what others miss.</p></div>
-      </div>
-      <div class="offer-card flex items-start gap-4" style="padding:1.4rem;" data-aos="fade-up" data-aos-delay="100">
-        <span class="step-num">3</span>
-        <div><h3 class="font-serif text-lg sm:text-xl text-plum mb-1">Treat</h3><p class="text-muted text-sm leading-relaxed">Deliver comprehensive airway care.</p></div>
-      </div>
-      <div class="offer-card flex items-start gap-4" style="padding:1.4rem;" data-aos="fade-up">
-        <span class="step-num">4</span>
-        <div><h3 class="font-serif text-lg sm:text-xl text-plum mb-1">Integrate</h3><p class="text-muted text-sm leading-relaxed">Build systems that last.</p></div>
-      </div>
-      <div class="offer-card flex items-start gap-4" style="padding:1.4rem;" data-aos="fade-up" data-aos-delay="50">
-        <span class="step-num">5</span>
-        <div><h3 class="font-serif text-lg sm:text-xl text-plum mb-1">Collaborate</h3><p class="text-muted text-sm leading-relaxed">Join an interdisciplinary team.</p></div>
-      </div>
-      <div class="offer-card flex items-start gap-4" style="padding:1.4rem;" data-aos="fade-up" data-aos-delay="100">
-        <span class="step-num">6</span>
-        <div><h3 class="font-serif text-lg sm:text-xl text-plum mb-1">Lead</h3><p class="text-muted text-sm leading-relaxed">Build a practice that transforms lives.</p></div>
-      </div>
+      <p class="text-green font-semibold text-sm mb-6 text-center">One-year commitment</p>
+
+      <ul class="mb-8">
+        <li class="check-bullet"><span>All the tracks</span></li>
+        <li class="check-bullet"><span>Every self-study module</span></li>
+        <li class="check-bullet"><span>A learning call and a case call every month</span></li>
+        <li class="check-bullet"><span>Dr. D AI</span></li>
+        <li class="check-bullet"><span>Priority at the in-person event</span></li>
+      </ul>
+
+      <!-- Live Stripe checkout: The Airway Club, $500/mo -->
+      <a href="https://buy.stripe.com/7sY5kEdhd3XF6X8gHK5gc20" target="_blank" rel="noopener"
+         class="cta-plum w-full">Join The Club <span aria-hidden="true">→</span></a>
     </div>
 
-    <!-- 4 levels -->
-    <div class="text-center mb-8" data-aos="fade-up">
-      <div class="brand-divider mb-7"><span class="dia"></span></div>
-      <h3 class="font-serif text-2xl sm:text-3xl text-plum">Your Path — Four Levels Of Mastery</h3>
-    </div>
-    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
-      <div class="feature-card p-5 sm:p-6" data-aos="fade-up">
-        <div class="text-pink font-semibold uppercase tracking-[0.14em] text-xs mb-2">Level One</div>
-        <h4 class="font-serif text-lg sm:text-xl text-plum mb-2">Foundations</h4>
-        <p class="text-muted text-sm leading-relaxed">The science and clinical fundamentals.</p>
-      </div>
-      <div class="feature-card p-5 sm:p-6" data-aos="fade-up" data-aos-delay="50">
-        <div class="text-pink font-semibold uppercase tracking-[0.14em] text-xs mb-2">Level Two</div>
-        <h4 class="font-serif text-lg sm:text-xl text-plum mb-2">Clinical Integration</h4>
-        <p class="text-muted text-sm leading-relaxed">Treatment planning and comprehensive care.</p>
-      </div>
-      <div class="feature-card p-5 sm:p-6" data-aos="fade-up" data-aos-delay="100">
-        <div class="text-pink font-semibold uppercase tracking-[0.14em] text-xs mb-2">Level Three</div>
-        <h4 class="font-serif text-lg sm:text-xl text-plum mb-2">Practice Integration</h4>
-        <p class="text-muted text-sm leading-relaxed">Systems, billing, referrals, and team.</p>
-      </div>
-      <div class="feature-card p-5 sm:p-6" data-aos="fade-up" data-aos-delay="150">
-        <div class="text-pink font-semibold uppercase tracking-[0.14em] text-xs mb-2">Level Four</div>
-        <h4 class="font-serif text-lg sm:text-xl text-plum mb-2">Mastery</h4>
-        <p class="text-muted text-sm leading-relaxed">Leadership, teaching, and mentorship.</p>
-      </div>
-    </div>
+    <p class="text-center text-sm text-white/70 mt-6">Questions before you join? Email <a href="mailto:meghna@meghnadassani.com" class="text-pink font-semibold underline underline-offset-2">meghna@meghnadassani.com</a></p>
   </div>
 </section>
 
 
-<!-- ============ IMAGINE ONE YEAR FROM NOW ============ -->
-<section class="bg-plum text-white py-14 sm:py-20 md:py-28 relative overflow-hidden">
-  <div class="max-w-5xl mx-auto px-5 sm:px-6 relative z-10">
-    <div class="text-center mb-10" data-aos="fade-up">
-      <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mb-5">Imagine</div>
-      <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl">
-        One Year From Now.
-      </h2>
-    </div>
-
-    <div class="grid md:grid-cols-2 gap-x-12 gap-y-1 max-w-4xl mx-auto mb-10" data-aos="fade-up">
-      <ul class="space-y-0">
-        <li class="check-bullet on-dark"><span>Your team confidently screens <strong>every</strong> patient.</span></li>
-        <li class="check-bullet on-dark"><span>Physicians refer because they trust your expertise.</span></li>
-        <li class="check-bullet on-dark"><span>Parents finally understand their child's sleep.</span></li>
-      </ul>
-      <ul class="space-y-0">
-        <li class="check-bullet on-dark"><span>Adults get life-changing treatment they didn't know existed.</span></li>
-        <li class="check-bullet on-dark"><span>Your practice is known for taking airway seriously.</span></li>
-      </ul>
-    </div>
-
-    <p class="font-serif italic text-xl sm:text-2xl md:text-3xl text-pink text-center max-w-3xl mx-auto leading-snug" data-aos="fade-up">
-      Not Because You Added Another Procedure. Because You Changed The Way You Practice Dentistry.
-    </p>
-  </div>
-</section>
-
-
-<!-- ============ YOUR INSTRUCTOR ============ -->
-<section class="bg-cream py-14 sm:py-20 md:py-28" id="host">
+<!-- ============ 8. WHY I BUILT THIS ============ -->
+<section class="bg-cream py-14 sm:py-20 md:py-28" id="why">
   <div class="max-w-6xl mx-auto px-5 sm:px-6">
-    <div class="grid md:grid-cols-12 gap-10 md:gap-12 items-center">
+    <div class="grid md:grid-cols-12 gap-10 md:gap-14 items-center">
 
       <div class="md:col-span-5 flex justify-center" data-aos="fade-right">
         <div class="photo-frame frame-lift w-full max-w-sm">
@@ -832,25 +868,34 @@
       </div>
 
       <div class="md:col-span-7 text-center md:text-left" data-aos="fade-left">
-        <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Your Instructor</div>
-        <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-5">
-          I'm <span class="italic text-green">Meghna Dassani.</span>
-        </h2>
-        <p class="text-base sm:text-lg text-muted leading-relaxed mb-4">
-          For more than two decades, I've helped patients breathe better, sleep better, and live healthier lives — and helped dentists move beyond isolated procedures to build integrated airway practices.
+        <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-5">Why I Built This</div>
+        <p class="text-lg sm:text-xl text-ink/80 leading-relaxed mb-5">
+          I've been a dentist for over 30 years.<br />
+          I've trained more than 100 doctors in airway.<br />
+          And I kept seeing the same thing.
         </p>
-        <p class="text-base sm:text-lg text-muted leading-relaxed">
-          <strong class="text-plum">Integrated Airway Practice&reg;</strong> brings together everything I've learned in clinical practice, education, collaboration, and leadership into one system. I'm a practicing dentist, author of <em>Airway Is Life</em>, and host of <em>The Making Of Her</em>. <strong class="text-plum">This is the system I wish I'd had.</strong>
+        <p class="font-serif text-2xl sm:text-3xl text-plum leading-snug mb-5">
+          They learned it.<br />
+          Then they went home.<br />
+          <span class="italic text-green">And they were on their own.</span>
         </p>
+        <p class="text-lg sm:text-xl text-ink/80 leading-relaxed mb-6">
+          The ones who did best weren't the smartest.<br />
+          They were the ones who kept asking.
+        </p>
+        <p class="section-headline font-serif text-3xl sm:text-4xl text-plum mb-6">So I made a place to keep asking.</p>
+        <div class="signature">
+          <span class="script-line text-plum text-[3.2rem] sm:text-[3.6rem]">Meghna</span>
+          <div class="text-sm uppercase tracking-[0.18em] font-semibold text-plum/80 mt-1">Dr. Meghna Dassani, The Sleep Dentist&trade;</div>
+        </div>
       </div>
     </div>
 
-    <!-- As Featured In — looping logo carousel -->
+    <!-- As Featured In: looping logo carousel -->
     <div class="mt-14 md:mt-16 pt-10 border-t border-plum/10" data-aos="fade-up">
       <p class="text-center text-xs uppercase tracking-[0.24em] text-muted font-semibold mb-8">As Featured In</p>
       <div class="logo-marquee max-w-5xl mx-auto">
         <div class="logo-track">
-          <!-- Set A -->
           <img src="images/featured-forbes.png" alt="Forbes Business Council" class="featured-logo" />
           <img src="images/featured-tedx.png" alt="TEDx" class="featured-logo" />
           <img src="images/featured-medium.png" alt="Medium" class="featured-logo" />
@@ -860,7 +905,6 @@
           <img src="images/featured-swaay.png" alt="SWAAY" class="featured-logo" />
           <img src="images/featured-oxford.png" alt="Oxford Talks" class="featured-logo" />
           <img src="images/featured-brainz.png" alt="Brainz Magazine" class="featured-logo" />
-          <!-- Set B — duplicate for seamless loop (decorative) -->
           <img src="images/featured-forbes.png" alt="" aria-hidden="true" class="featured-logo" />
           <img src="images/featured-tedx.png" alt="" aria-hidden="true" class="featured-logo" />
           <img src="images/featured-medium.png" alt="" aria-hidden="true" class="featured-logo" />
@@ -877,201 +921,108 @@
 </section>
 
 
-<!-- ============ COMMUNITY (real member photos) ============ -->
+<!-- ============ 9. FROM MEMBERS (HIDDEN until real quotes arrive) ============ -->
 <!--
-  TESTIMONIAL SLOT — add REAL member/dentist quotes in the pull-quote block below when available.
-  NOTE: the source site (integratedairwaypracticeinstitute.com) shows placeholder testimonials
-  that reference an unrelated "Financial Freedom Bootcamp" (Martin Marino, Bill Bayaud,
-  Susan Smith). Those are template filler and were intentionally NOT copied.
+  Her copy asks for three REAL graduate quotes, used with permission. None have been
+  supplied yet, so this section ships hidden. To turn it on: paste each quote and name
+  into the three cards below and delete the `hidden` attribute on the <section>.
 -->
-<section class="bg-blush-soft py-14 sm:py-20 md:py-28" id="community">
+<section class="bg-blush-soft py-14 sm:py-20 md:py-28" id="members" hidden>
   <div class="max-w-6xl mx-auto px-5 sm:px-6">
     <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
-      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">The Community</div>
-      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl mb-4">
-        You Won't Build This <span class="italic text-green">Alone.</span>
-      </h2>
-      <p class="text-base sm:text-lg text-muted max-w-2xl mx-auto">
-        Every member joins a private community of airway-focused dentists — live case reviews, office hours, and a room full of colleagues who chose the same path.
-      </p>
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">From Members</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl">In Their Words</h2>
     </div>
-
-    <!-- Full-width cohort photo -->
-    <div class="photo-frame frame-lift max-w-5xl mx-auto mb-10 md:mb-12" data-aos="fade-up">
-      <div class="offset"></div>
-      <img src="images/iapi-community-cohort.jpeg" alt="Integrated Airway Practice members together at a live gathering"
-           class="w-full rounded-3xl object-cover aspect-[16/10] sm:aspect-[16/9]" style="box-shadow: 0 25px 55px rgba(46,11,41,0.18);" />
-    </div>
-
-    <!-- Group photo + pull quote -->
-    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center max-w-5xl mx-auto" data-aos="fade-up">
-      <div class="photo-frame">
-        <div class="offset"></div>
-        <img src="images/iapi-dentists-group.jpeg" alt="Dentists in the Integrated Airway Practice community"
-             class="w-full rounded-3xl object-cover aspect-[3/2]" style="box-shadow: 0 20px 45px rgba(46,11,41,0.16);" />
-      </div>
-      <div class="text-center md:text-left">
-        <blockquote class="font-serif italic text-2xl md:text-3xl text-plum leading-snug mb-5">
-          "Once You Learn To See The Airway, <span class="text-green">You Can't Unsee It."</span>
-        </blockquote>
-        <p class="text-muted leading-relaxed">
-          Member stories are being collected as our first cohorts build their airway practices. Want to be one of the first? <a href="#enroll" class="text-plum font-semibold underline decoration-pink decoration-2 underline-offset-2 hover:text-green">Enroll today</a> and share yours a year from now.
-        </p>
-      </div>
+    <div class="grid md:grid-cols-3 gap-5">
+      <figure class="feature-card p-7"><blockquote class="font-serif text-xl text-plum leading-snug mb-4">QUOTE 1</blockquote><figcaption class="text-sm text-muted font-semibold">NAME, CREDENTIALS</figcaption></figure>
+      <figure class="feature-card p-7"><blockquote class="font-serif text-xl text-plum leading-snug mb-4">QUOTE 2</blockquote><figcaption class="text-sm text-muted font-semibold">NAME, CREDENTIALS</figcaption></figure>
+      <figure class="feature-card p-7"><blockquote class="font-serif text-xl text-plum leading-snug mb-4">QUOTE 3</blockquote><figcaption class="text-sm text-muted font-semibold">NAME, CREDENTIALS</figcaption></figure>
     </div>
   </div>
 </section>
 
 
-<!-- ============ ENROLLMENT / PRICING ============ -->
-<section class="bg-hero text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="enroll">
-  <div class="max-w-6xl mx-auto px-5 sm:px-6 relative z-10">
-
-    <div class="text-center mb-10 md:mb-14" data-aos="fade-up">
-      <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mb-4">Enroll Today</div>
-      <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-4">
-        Two Ways To <span class="italic text-pink">Join.</span>
-      </h2>
-      <p class="text-base sm:text-lg md:text-xl text-white/85 max-w-2xl mx-auto">
-        One annual membership. The full curriculum, monthly live coaching, and the private community — for as long as you keep renewing.
-      </p>
-    </div>
-
-    <!-- Pricing cards -->
-    <div class="grid md:grid-cols-2 gap-5 sm:gap-6 max-w-4xl mx-auto mb-8 md:mb-10" data-aos="fade-up">
-
-      <!-- Monthly -->
-      <div class="offer-card text-ink flex flex-col">
-        <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-3">Monthly Plan</div>
-        <div class="flex items-end gap-1 mb-1">
-          <span class="font-serif text-5xl text-plum">$649</span>
-          <span class="text-muted font-semibold mb-1">/month</span>
-        </div>
-        <p class="text-muted text-sm mb-6">12 monthly payments · renews annually</p>
-        <!-- Live Stripe checkout for the Monthly plan ($649/mo) -->
-        <a href="https://buy.stripe.com/28obJX9za8xNc7K8xH" target="_blank" rel="noopener"
-           class="cta-plum w-full mt-auto">Enroll · Monthly <span aria-hidden="true">→</span></a>
-      </div>
-
-      <!-- Pay in full -->
-      <div class="offer-card text-ink flex flex-col relative" style="border:2px solid #FEB2D7;">
-        <span class="absolute -top-3 right-6 bg-pink text-plum text-xs font-bold tracking-[0.12em] uppercase px-3 py-1 rounded-full shadow">Best Value</span>
-        <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-3">Paid In Full</div>
-        <div class="flex items-end gap-1 mb-1">
-          <span class="font-serif text-5xl text-plum">$7,000</span>
-          <span class="text-muted font-semibold mb-1">/year</span>
-        </div>
-        <p class="text-green font-semibold text-sm mb-6">Save $788 vs. monthly · renews annually</p>
-        <!-- Live Stripe checkout for the Pay In Full plan ($7,000/yr) -->
-        <a href="https://buy.stripe.com/6oU8wQ90XeCj5T40IM5gc1V" target="_blank" rel="noopener"
-           class="cta-primary w-full mt-auto" style="background:#52164E; color:#fff; box-shadow:0 10px 28px rgba(82,22,78,0.35);">Enroll · Pay In Full <span aria-hidden="true">→</span></a>
-      </div>
-    </div>
-
-    <!-- What's included recap -->
-    <div class="offer-card text-ink max-w-4xl mx-auto" data-aos="fade-up">
-      <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-4 text-center">Every Membership Includes</div>
-      <div class="grid sm:grid-cols-2 gap-x-10">
-        <ul>
-          <li class="check-bullet"><span>The full <strong>five-pillar curriculum</strong></span></li>
-          <li class="check-bullet"><span><strong>Monthly live case reviews</strong> &amp; office hours</span></li>
-          <li class="check-bullet"><span><strong>Implementation coaching</strong> &amp; troubleshooting</span></li>
-        </ul>
-        <ul>
-          <li class="check-bullet"><span><strong>Research updates</strong> &amp; guest faculty</span></li>
-          <li class="check-bullet"><span>A <strong>private community</strong> of airway dentists</span></li>
-          <li class="check-bullet"><span>All <strong>four levels</strong>, Foundations to Mastery</span></li>
-        </ul>
-      </div>
-    </div>
-
-    <p class="text-center text-sm text-white/70 mt-6">Questions, or interested in 1:1 coaching? Email <a href="mailto:meghna@meghnadassani.com" class="text-pink font-semibold underline underline-offset-2">meghna@meghnadassani.com</a></p>
-  </div>
-</section>
-
-
-<!-- ============ FAQ ============ -->
-<section class="bg-cream py-14 sm:py-20 md:py-28" id="faq">
+<!-- ============ 10. QUESTIONS ============ -->
+<section class="bg-cream py-14 sm:py-20 md:py-28" id="questions">
   <div class="max-w-3xl mx-auto px-5 sm:px-6">
     <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
-      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Frequently Asked</div>
-      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl">
-        Before You Enroll.
-      </h2>
+      <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Questions</div>
+      <h2 class="section-headline font-serif text-plum text-3xl sm:text-4xl md:text-5xl">Before You Join</h2>
     </div>
 
     <div class="space-y-4">
-
       <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
         <summary class="flex items-center justify-between gap-4">
-          <span class="font-serif text-lg md:text-xl text-plum">Is This A CE Course?</span>
+          <span class="font-serif text-lg md:text-xl text-plum">How long is the membership?</span>
           <span class="faq-icon text-pink text-2xl font-light">+</span>
         </summary>
-        <p class="mt-4 text-muted leading-relaxed">It's more than that. Not another CE course — a complete practice transformation: the clinical knowledge, systems, collaboration, billing, and leadership needed to build a thriving airway-centered practice, with ongoing live support all year.</p>
+        <p class="mt-4 text-muted leading-relaxed">One year. This is built for the long work, not a quick start.</p>
       </details>
 
       <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
         <summary class="flex items-center justify-between gap-4">
-          <span class="font-serif text-lg md:text-xl text-plum">Is This Right For Me?</span>
+          <span class="font-serif text-lg md:text-xl text-plum">Is there a trial or refund window?</span>
           <span class="faq-icon text-pink text-2xl font-light">+</span>
         </summary>
-        <p class="mt-4 text-muted leading-relaxed">It's built for dentists who want to diagnose and treat airway disorders, integrate sleep and airway into everyday practice, work from systems rather than scattered information, build real physician collaboration, and grow a sustainable, purpose-driven practice.</p>
+        <p class="mt-4 text-muted leading-relaxed">No. It's a one-year commitment, and we'll go over the agreement before you join.</p>
       </details>
 
       <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
         <summary class="flex items-center justify-between gap-4">
-          <span class="font-serif text-lg md:text-xl text-plum">How Long Is My Membership And Access?</span>
+          <span class="font-serif text-lg md:text-xl text-plum">Can my team join with my login?</span>
           <span class="faq-icon text-pink text-2xl font-light">+</span>
         </summary>
-        <p class="mt-4 text-muted leading-relaxed">This is an annual membership. You'll keep the same price for as long as you continue to renew.</p>
+        <p class="mt-4 text-muted leading-relaxed">No. One membership, one doctor. (Team option coming soon.)</p>
       </details>
 
       <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
         <summary class="flex items-center justify-between gap-4">
-          <span class="font-serif text-lg md:text-xl text-plum">Can I Talk To Someone First?</span>
+          <span class="font-serif text-lg md:text-xl text-plum">I haven't trained with you. Can I still join?</span>
           <span class="faq-icon text-pink text-2xl font-light">+</span>
         </summary>
-        <p class="mt-4 text-muted leading-relaxed">Yes. <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="text-plum font-semibold underline decoration-pink decoration-2 underline-offset-2">Schedule a call</a> and we'll walk through where your practice is today, where the gaps are, and whether the Institute is the right next step for you.</p>
+        <p class="mt-4 text-muted leading-relaxed">Yes. Everyone is welcome, and every member gets my self-study modules.</p>
       </details>
 
       <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
         <summary class="flex items-center justify-between gap-4">
-          <span class="font-serif text-lg md:text-xl text-plum">Are My Results Guaranteed?</span>
+          <span class="font-serif text-lg md:text-xl text-plum">How much business coaching is in it?</span>
           <span class="faq-icon text-pink text-2xl font-light">+</span>
         </summary>
-        <p class="mt-4 text-muted leading-relaxed">Like anything in life, you'll get out of this what you put into it. While we do everything we can to support your growth, the results you get are up to you. Commit to the process and put in the work, and you will see results.</p>
+        <p class="mt-4 text-muted leading-relaxed">The essentials. If you want weekly, hands-on business work, that's the Sleep Success Mastermind.</p>
       </details>
 
       <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
         <summary class="flex items-center justify-between gap-4">
-          <span class="font-serif text-lg md:text-xl text-plum">I Want More — Do You Offer 1:1 Coaching?</span>
+          <span class="font-serif text-lg md:text-xl text-plum">Which track do I pick?</span>
           <span class="faq-icon text-pink text-2xl font-light">+</span>
         </summary>
-        <p class="mt-4 text-muted leading-relaxed">Yes. For information on 1:1 coaching and other programs, send a message to <a href="mailto:meghna@meghnadassani.com" class="text-plum font-semibold underline decoration-pink decoration-2 underline-offset-2">meghna@meghnadassani.com</a>.</p>
+        <p class="mt-4 text-muted leading-relaxed">You don't have to. Adult, pediatric and midlife airway are all included.</p>
       </details>
 
+      <details class="faq-item bg-white rounded-2xl p-5 sm:p-7 shadow-sm border border-plum/10" data-aos="fade-up">
+        <summary class="flex items-center justify-between gap-4">
+          <span class="font-serif text-lg md:text-xl text-plum">Where does it all happen?</span>
+          <span class="faq-icon text-pink text-2xl font-light">+</span>
+        </summary>
+        <p class="mt-4 text-muted leading-relaxed">Circle for the community and library. WhatsApp for member chats. Zoom for live calls.</p>
+      </details>
     </div>
   </div>
 </section>
 
 
-<!-- ============ FINAL CTA ============ -->
+<!-- ============ 11. CLOSE ============ -->
 <section class="bg-plum text-white py-16 sm:py-24 md:py-32 relative overflow-hidden">
   <div class="max-w-4xl mx-auto px-5 sm:px-6 text-center relative z-10">
-    <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-6xl mb-6" data-aos="fade-up">
-      Airway Dentistry Is Becoming The Standard Of Care.<br />
-      <span class="underline-accent italic text-pink">Will Your Practice Lead It?</span>
+    <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-6xl mb-10" data-aos="fade-up">
+      You don't need another course.<br />
+      <span class="underline-accent italic text-pink">You need somewhere to bring Monday's patient.</span>
     </h2>
 
-    <p class="text-base sm:text-lg md:text-xl text-white/85 leading-relaxed max-w-2xl mx-auto mb-9" data-aos="fade-up">
-      Build the practice your patients need, and become the clinician your community trusts. Enroll now, or schedule a call to talk it through first.
-    </p>
-
-    <div class="flex flex-col sm:flex-row justify-center gap-3 sm:gap-4 max-w-xl mx-auto" data-aos="fade-up">
-      <a href="#enroll" class="cta-primary sm:flex-1">Enroll Now <span aria-hidden="true">→</span></a>
-      <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="cta-outline sm:flex-1">Schedule A Call</a>
+    <div class="flex justify-center" data-aos="fade-up">
+      <a href="https://buy.stripe.com/7sY5kEdhd3XF6X8gHK5gc20" target="_blank" rel="noopener" class="cta-primary w-full sm:w-auto sm:min-w-[18rem]">Join The Club <span aria-hidden="true">→</span></a>
     </div>
-    <p class="text-sm text-white/60 mt-6" data-aos="fade-up">Annual membership · $649/mo or $7,000 paid in full</p>
+    <p class="text-sm text-white/60 mt-6" data-aos="fade-up">$500 a month · one-year commitment</p>
   </div>
 </section>
 
@@ -1080,24 +1031,20 @@
 <footer class="bg-plum-deep text-white/70 py-12 pb-24 md:pb-12">
   <div class="max-w-6xl mx-auto px-5 sm:px-6 grid sm:grid-cols-3 gap-8 items-start">
     <div>
-      <div class="flex items-center gap-3 mb-4">
-        <img src="images/iapi-logo.webp" alt="" class="h-9 w-auto" style="filter: brightness(0) invert(1); opacity: 0.9;" />
-        <span class="font-serif text-xl text-white">Integrated Airway Practice&reg;</span>
-      </div>
-      <p class="text-sm leading-relaxed">The Integrated Airway Practice&reg; Institute — led by Dr. Meghna Dassani, dentist, educator, and author of <em>Airway Is Life</em>.</p>
+      <div class="font-serif text-2xl text-white mb-3">The Airway Club</div>
+      <p class="text-sm leading-relaxed">A private membership for doctors treating adult and pediatric airway, led by Dr. Meghna Dassani, The Sleep Dentist&trade;.</p>
     </div>
 
     <div class="text-sm space-y-2">
-      <div class="text-white font-semibold uppercase tracking-widest text-xs mb-2">The Institute</div>
-      <a href="#included" class="block hover:text-pink transition">What's included</a>
-      <a href="#framework" class="block hover:text-pink transition">The framework</a>
-      <a href="#community" class="block hover:text-pink transition">The community</a>
-      <a href="#enroll" class="block hover:text-pink transition">Enroll</a>
+      <div class="text-white font-semibold uppercase tracking-widest text-xs mb-2">The Club</div>
+      <a href="#inside" class="block hover:text-pink transition">What's inside</a>
+      <a href="#for-you" class="block hover:text-pink transition">Who it's for</a>
+      <a href="#join" class="block hover:text-pink transition">Join</a>
+      <a href="#questions" class="block hover:text-pink transition">Questions</a>
     </div>
 
     <div class="text-sm space-y-2">
       <div class="text-white font-semibold uppercase tracking-widest text-xs mb-2">Connect</div>
-      <a href="https://www.integratedairwaypracticeinstitute.com" class="block hover:text-pink transition" target="_blank" rel="noopener">integratedairwaypracticeinstitute.com →</a>
       <a href="https://meghnadassani.com" class="block hover:text-pink transition" target="_blank" rel="noopener">MeghnaDassani.com →</a>
       <a href="mailto:meghna@meghnadassani.com" class="block hover:text-pink transition">meghna@meghnadassani.com</a>
     </div>
@@ -1105,70 +1052,20 @@
 
   <div class="max-w-6xl mx-auto px-5 sm:px-6 mt-10 pt-6 border-t border-white/10 text-xs flex flex-col sm:flex-row justify-between gap-2 text-white/50">
     <div>© <span id="year"></span> Sleep. Breathe. Dream LLC. All rights reserved.</div>
-    <div>Integrated Airway Practice&reg; Institute — build the airway-centered practice your patients need.</div>
+    <div>The Airway Club. One year. Me in your corner.</div>
   </div>
 </footer>
 
 
-<!-- ============ MOBILE STICKY CTA (two paths) ============ -->
+<!-- ============ MOBILE STICKY CTA ============ -->
 <div id="mobile-cta">
-  <div class="flex items-center gap-2.5">
-    <a href="https://calendly.com/drdassani/discovery" target="_blank" rel="noopener" class="flex-1 text-center border border-white/45 text-white rounded-full py-2.5 text-sm font-semibold">Schedule A Call</a>
-    <a href="#enroll" class="flex-1 text-center bg-pink text-plum rounded-full py-2.5 text-sm font-bold">Enroll Now</a>
-  </div>
+  <a href="https://buy.stripe.com/7sY5kEdhd3XF6X8gHK5gc20" target="_blank" rel="noopener" class="block text-center bg-pink text-plum rounded-full py-3 text-sm font-bold">Join The Club · $500/mo</a>
 </div>
 
 
 <!-- ============ SCRIPTS ============ -->
 <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
 <script>
-  // -----------------------------------------
-  // Form handlers (curriculum lead) — attached FIRST so they work
-  // even if AOS or another external script fails to load. Post to FormSubmit so no
-  // lead is lost while the Kit (ConvertKit) automation is being set up.
-  // -----------------------------------------
-  document.querySelectorAll('form[data-form-type]').forEach((form) => {
-    const feedback = form.querySelector('.form-feedback');
-    const submitBtn = form.querySelector('button[type="submit"]');
-    const originalBtnHtml = submitBtn.innerHTML;
-
-    form.addEventListener('submit', async (e) => {
-      e.preventDefault();
-      feedback.textContent = '';
-      feedback.style.color = '';
-
-      // honeypot
-      if (form.querySelector('input[name="_honey"]').value) return;
-
-      submitBtn.disabled = true;
-      submitBtn.innerHTML = 'Sending…';
-
-      try {
-        const fd = new FormData(form);
-        const res = await fetch(form.action, {
-          method: 'POST',
-          body: fd,
-          headers: { 'Accept': 'application/json' },
-        });
-
-        if (!res.ok) throw new Error('Request failed');
-
-        feedback.style.color = '#105742';
-        feedback.textContent = "You're in! Check your inbox — the details are on the way.";
-        form.reset();
-      } catch (err) {
-        feedback.style.color = '#B5208E';
-        feedback.textContent = 'Something went wrong. Please email meghna@meghnadassani.com.';
-      } finally {
-        submitBtn.disabled = false;
-        submitBtn.innerHTML = originalBtnHtml;
-      }
-    });
-  });
-
-  // -----------------------------------------
-  // Non-critical UI (animations, nav, scroll progress)
-  // -----------------------------------------
   try {
     if (typeof AOS !== 'undefined') {
       AOS.init({ once: true, duration: 800, easing: 'ease-out-cubic', offset: 60 });
