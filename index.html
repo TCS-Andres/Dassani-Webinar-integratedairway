@@ -7,27 +7,29 @@
 <meta name="description" content="The Airway Club is Dr. Meghna Dassani's private one-year membership for dentists and physicians treating adult and pediatric airway. Two live calls a month, three tracks, self-study modules, Dr. D AI, and doctors who get it. $500 a month." />
 
 <!-- Open Graph (iMessage, Facebook, LinkedIn, Slack, etc.) -->
-<!-- TODO: swap og:image for a Club graphic once the logo is chosen (1200x630 recommended). -->
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="The Airway Club" />
 <meta property="og:title" content="The Airway Club, With Dr. Meghna Dassani" />
 <meta property="og:description" content="For dentists and physicians treating airway who don't want to do it alone. Case support. Business guidance. People who get it." />
-<meta property="og:image" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
-<meta property="og:image:secure_url" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
-<meta property="og:image:type" content="image/jpeg" />
-<meta property="og:image:width" content="1280" />
-<meta property="og:image:height" content="720" />
-<meta property="og:image:alt" content="Dr. Meghna Dassani, founder of The Airway Club." />
+<meta property="og:image" content="https://www.integratedairwaypracticeinstitute.com/images/brand/tac-og-1200x630.png" />
+<meta property="og:image:secure_url" content="https://www.integratedairwaypracticeinstitute.com/images/brand/tac-og-1200x630.png" />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="The Airway Club, led by Dr. Meghna Dassani. Case support. Business guidance. People who get it." />
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="The Airway Club, With Dr. Meghna Dassani" />
 <meta name="twitter:description" content="A private one-year membership for doctors treating adult and pediatric airway. You bring the cases. We figure them out together." />
-<meta name="twitter:image" content="https://raw.githubusercontent.com/TCS-Andres/Dassani-Webinar-integratedairway/main/images/meghna-hero.jpeg" />
-<meta name="twitter:image:alt" content="Dr. Meghna Dassani, founder of The Airway Club." />
+<meta name="twitter:image" content="https://www.integratedairwaypracticeinstitute.com/images/brand/tac-og-1200x630.png" />
+<meta name="twitter:image:alt" content="The Airway Club, led by Dr. Meghna Dassani. Case support. Business guidance. People who get it." />
 
-<!-- favicon: still the IAP mark until a Club logo is chosen -->
-<link rel="icon" type="image/png" href="images/favicon.png" />
+<!-- The Airway Club mark (Brand Kit/01_Logos/favicon) -->
+<link rel="icon" href="images/brand/favicon.ico" sizes="any" />
+<link rel="icon" type="image/svg+xml" href="images/brand/favicon.svg" />
+<link rel="apple-touch-icon" href="images/brand/apple-touch-icon-180.png" />
+<meta name="theme-color" content="#52164E" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -523,6 +525,52 @@
   .typing i:nth-child(3) { animation-delay: 0.3s; }
   @keyframes typing { 0%, 60%, 100% { opacity: 0.25; transform: translateY(0); } 30% { opacity: 0.9; transform: translateY(-3px); } }
   @media (prefers-reduced-motion: reduce) { .typing i { animation: none; } }
+
+  /* ================= THE AIRWAY CLUB BRAND LAYER =================
+     Concept 06, The Breath Bar. Assets live in images/brand/ and come from
+     The Airway Club Branding/Brand Kit. The breath line is the signature device. */
+  .hero-logo { display: block; width: min(100%, 25rem); height: auto; }
+  @media (min-width: 1024px) { .hero-logo { width: 29rem; } }
+  .breath-sm {
+    display: inline-block; flex-shrink: 0; width: 30px; height: 10px; background: currentColor;
+    -webkit-mask: url(images/brand/tac-breath-line.svg) center / contain no-repeat;
+            mask: url(images/brand/tac-breath-line.svg) center / contain no-repeat;
+  }
+  .feature-card .breath-sm { width: 44px; height: 14px; color: #FEB2D7; display: block; }
+  .brand-divider .breath {
+    width: 76px; height: 20px; background: #FEB2D7;
+    -webkit-mask: url(images/brand/tac-breath-line.svg) center / contain no-repeat;
+            mask: url(images/brand/tac-breath-line.svg) center / contain no-repeat;
+  }
+  .card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
+  .card-head .inside-num { margin: 0; font-size: 1.05rem; color: rgba(82,22,78,0.45); }
+  .icon-tile {
+    width: 54px; height: 54px; border-radius: 16px; background: #52164E; color: #F5ECE8;
+    display: inline-flex; align-items: center; justify-content: center;
+    box-shadow: 0 10px 22px rgba(82,22,78,0.22);
+    transition: transform 0.3s ease;
+  }
+  .feature-card:hover .icon-tile { transform: rotate(-4deg) scale(1.04); }
+  .icon-inline { width: 22px; height: 22px; flex-shrink: 0; }
+  .pattern-dark::before, .pattern-light::before {
+    content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+    background-repeat: repeat; background-size: 320px 160px;
+  }
+  .pattern-dark::before  { background-image: url(images/brand/tac-pattern-overlay-on-dark.svg); }
+  .pattern-light::before { background-image: url(images/brand/tac-pattern-overlay-on-light.svg); opacity: 0.7; }
+  .wave-edge { position: absolute; left: 0; right: 0; bottom: -1px; height: clamp(34px, 5.5vw, 84px); pointer-events: none; z-index: 2; }
+  .wave-edge img { display: block; width: 100%; height: 100%; }
+  .breath-underline {
+    background-image: url(images/brand/tac-breath-underline.svg);
+    background-repeat: no-repeat; background-position: 0 100%; background-size: 100% 0.3em;
+    padding-bottom: 0.2em; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+  }
+  .member-seal {
+    position: absolute; top: -2.4rem; right: -1.4rem; width: 108px; height: 108px; z-index: 3;
+    transform: rotate(10deg); filter: drop-shadow(0 10px 18px rgba(46,11,41,0.28));
+  }
+  @media (max-width: 640px) { .member-seal { width: 68px; height: 68px; top: -2.6rem; right: -0.25rem; } }
+  .footer-logo { width: 10.5rem; height: auto; }
 </style>
 </head>
 
@@ -531,19 +579,18 @@
 <div id="scroll-progress"></div>
 
 <!-- ============ STICKY NAV ============ -->
-<!-- Text wordmark until Dr. Dassani picks a logo concept (see The Airway Club Branding/). -->
 <nav id="sticky-nav">
   <div class="max-w-7xl mx-auto px-5 sm:px-6 py-3 flex items-center justify-between gap-3">
-    <a href="#top" class="font-serif text-lg sm:text-xl text-plum truncate">The Airway Club</a>
+    <a href="#top" aria-label="The Airway Club, back to top"><img src="images/brand/tac-logo-horizontal-color.svg" alt="The Airway Club" class="h-9 sm:h-10 w-auto" /></a>
     <a href="https://buy.stripe.com/7sY5kEdhd3XF6X8gHK5gc20" target="_blank" rel="noopener" class="cta-plum text-sm whitespace-nowrap" style="padding: 0.55rem 1.1rem;">Join The Club</a>
   </div>
 </nav>
 
 <!-- ============ 1. HERO ============ -->
-<header id="top" class="bg-hero text-white relative overflow-hidden">
+<header id="top" class="bg-hero pattern-dark text-white relative overflow-hidden">
 
   <div class="max-w-7xl mx-auto px-5 sm:px-6 pt-6 flex items-center justify-between text-sm relative z-10">
-    <a href="#top" class="font-serif text-xl sm:text-2xl tracking-wide text-white">The Airway Club</a>
+    <a href="#top" aria-label="The Airway Club" class="-ml-1"><img src="images/brand/tac-mark-reverse.svg" alt="" class="h-12 w-12 sm:h-14 sm:w-14" /></a>
     <div class="hidden md:flex items-center gap-6 text-white/85">
       <a href="#inside" class="hover:text-pink transition">What's Inside</a>
       <a href="#for-you" class="hover:text-pink transition">Who It's For</a>
@@ -552,16 +599,16 @@
     </div>
   </div>
 
-  <div class="max-w-7xl mx-auto px-5 sm:px-6 py-12 sm:py-16 md:py-24 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
+  <div class="max-w-7xl mx-auto px-5 sm:px-6 pt-10 pb-20 sm:pt-14 sm:pb-24 md:pt-20 md:pb-32 grid lg:grid-cols-12 gap-10 lg:gap-12 items-center relative z-10">
 
     <div class="lg:col-span-7 relative">
       <div data-aos="fade-up" class="inline-flex items-center gap-2 bg-white/12 border border-white/25 px-4 py-1.5 rounded-full text-[0.7rem] sm:text-xs tracking-[0.18em] sm:tracking-[0.22em] uppercase font-semibold mb-6">
-        <span class="dia-sm" style="background:#FEB2D7;"></span>
+        <span class="breath-sm text-pink"></span>
         Led By Dr. Meghna Dassani
       </div>
 
-      <h1 data-aos="fade-up" data-aos-delay="100" class="hero-headline font-serif text-[3.3rem] sm:text-7xl lg:text-8xl mb-6">
-        The Airway Club
+      <h1 data-aos="fade-up" data-aos-delay="100" class="mb-7 -ml-2 sm:-ml-3">
+        <img src="images/brand/tac-logo-stacked-reverse.svg" alt="The Airway Club" class="hero-logo" width="464" height="300" />
       </h1>
 
       <p data-aos="fade-up" data-aos-delay="180" class="font-serif text-[1.65rem] sm:text-3xl lg:text-[2.35rem] leading-tight mb-7">
@@ -599,6 +646,7 @@
       </div>
     </div>
   </div>
+  <div class="wave-edge" aria-hidden="true"><img src="images/brand/tac-wave-edge-cream.svg" alt="" /></div>
 </header>
 
 
@@ -615,21 +663,21 @@
 
   <div class="max-w-5xl mx-auto px-5 sm:px-6 grid md:grid-cols-3 gap-4 sm:gap-5">
     <div class="feature-card p-6 sm:p-7" data-aos="fade-up">
-      <span class="dia-sm mb-4"></span>
+      <span class="breath-sm mb-4"></span>
       <p class="font-serif text-xl sm:text-2xl text-plum leading-snug">The one whose appliance isn't working.</p>
     </div>
     <div class="feature-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="100">
-      <span class="dia-sm mb-4"></span>
+      <span class="breath-sm mb-4"></span>
       <p class="font-serif text-xl sm:text-2xl text-plum leading-snug">The child whose mom wants answers you don't have yet.</p>
     </div>
     <div class="feature-card p-6 sm:p-7" data-aos="fade-up" data-aos-delay="200">
-      <span class="dia-sm mb-4"></span>
+      <span class="breath-sm mb-4"></span>
       <p class="font-serif text-xl sm:text-2xl text-plum leading-snug">The sleep physician who hasn't called you back.</p>
     </div>
   </div>
 
   <div class="max-w-3xl mx-auto px-5 sm:px-6 text-center mt-12 md:mt-16" data-aos="fade-up">
-    <div class="brand-divider mb-8"><span class="dia"></span></div>
+    <div class="brand-divider mb-8"><span class="breath"></span></div>
     <p class="section-headline font-serif text-plum text-4xl sm:text-5xl md:text-6xl">
       Training ends.<br />
       <span class="italic text-green">The questions don't.</span>
@@ -639,7 +687,7 @@
 
 
 <!-- ============ 3. WHAT THE CLUB IS ============ -->
-<section class="bg-green text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="club">
+<section class="bg-green pattern-dark text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="club">
   <div class="max-w-4xl mx-auto px-5 sm:px-6 text-center relative z-10">
     <div class="text-pink font-semibold uppercase tracking-[0.22em] text-xs mb-5" data-aos="fade-up">What The Club Is</div>
     <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-5xl lg:text-6xl mb-8" data-aos="fade-up">
@@ -664,7 +712,7 @@
 
 
 <!-- ============ 4. WHAT'S INSIDE ============ -->
-<section class="bg-blush-soft py-14 sm:py-20 md:py-28" id="inside">
+<section class="bg-blush-soft py-14 pb-24 sm:py-20 sm:pb-28 md:py-28 md:pb-36 relative" id="inside">
   <div class="max-w-6xl mx-auto px-5 sm:px-6">
     <div class="text-center mb-10 md:mb-14" data-aos="fade-up">
       <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">The Membership</div>
@@ -675,15 +723,15 @@
 
       <!-- Two live calls (wide) -->
       <div class="feature-card p-6 sm:p-8 md:col-span-2" data-aos="fade-up">
-        <div class="inside-num">01</div>
+        <div class="card-head"><span class="icon-tile"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><rect x="2.5" y="6" width="13" height="12" rx="2.75"/><path d="M15.5 10.25 21 7.25v9.5l-5.5-3"/></g><g stroke="#FEB2D7"><path d="M5.5 12 c1.19 -1.4 2.31 -1.4 3.50 0 s2.31 1.4 3.50 0"/></g></svg></span><span class="inside-num">01</span></div>
         <h3 class="font-serif text-2xl sm:text-3xl text-plum mb-5">Two live calls a month</h3>
         <div class="grid sm:grid-cols-2 gap-4">
           <div class="rounded-2xl p-5" style="background:#F5ECE8;">
-            <div class="text-green font-semibold italic mb-1">Learning call.</div>
+            <div class="text-green font-semibold italic mb-1 flex items-center gap-2"><svg class="icon-inline" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><path d="M12 6.75C10 5.2 7 4.6 3 5v13c4-.4 7 .2 9 1.75 2-1.55 5-2.15 9-1.75V5c-4-.4-7 .2-9 1.75Z"/><path d="M12 6.75v13"/></g><g stroke="#FEB2D7"><path d="M14.5 11 c0.77 -1.1 1.49 -1.1 2.25 0 s1.49 1.1 2.25 0"/></g></svg>Learning call.</div>
             <p class="text-muted leading-relaxed">One module, taught live. Ask as we go.</p>
           </div>
           <div class="rounded-2xl p-5" style="background:#FFDCEC;">
-            <div class="text-plum font-semibold italic mb-1">Case call.</div>
+            <div class="text-plum font-semibold italic mb-1 flex items-center gap-2"><svg class="icon-inline" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><rect x="4.75" y="4.5" width="14.5" height="17" rx="2.5"/><rect x="8.75" y="2.75" width="6.5" height="3.5" rx="1.25"/><path d="M8.25 10.5h7.5M8.25 14h4.5"/></g><g stroke="#FEB2D7"><path d="M8.25 17.5 c1.28 -1.2 2.48 -1.2 3.75 0 s2.48 1.2 3.75 0"/></g></svg>Case call.</div>
             <p class="text-muted leading-relaxed">Bring your hardest case. The one you've been sitting on. We work through it, out loud, together.</p>
           </div>
         </div>
@@ -691,7 +739,7 @@
 
       <!-- Three tracks -->
       <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="100">
-        <div class="inside-num">02</div>
+        <div class="card-head"><span class="icon-tile"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><path d="M12 21v-6.5"/><path d="M12 14.5C12 11 6 11.25 6 5"/><path d="M12 14.5C12 11 18 11.25 18 5"/><path d="M4 7l2-2.25L8 7M16 7l2-2.25L20 7"/></g><g stroke="#FEB2D7"><path d="M12 14.5c-1.1-1.3 1.1-2.6 0-3.9s1.1-2.6 0-3.9-.1-1.9 0-2.7"/></g></svg></span><span class="inside-num">02</span></div>
         <h3 class="font-serif text-2xl text-plum mb-4">Three tracks</h3>
         <div class="mb-4">
           <span class="topic-chip">Adult</span>
@@ -702,38 +750,38 @@
       </div>
 
       <div class="feature-card p-6 sm:p-8" data-aos="fade-up">
-        <div class="inside-num">03</div>
+        <div class="card-head"><span class="icon-tile"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><rect x="4" y="4.5" width="16" height="11.5" rx="1.75"/><path d="M2.5 19.25h19"/></g><g stroke="#FEB2D7"><path d="M10.5 7.75 14.75 10.25 10.5 12.75Z"/></g></svg></span><span class="inside-num">03</span></div>
         <h3 class="font-serif text-2xl text-plum mb-3">Self-study course modules</h3>
         <p class="text-muted leading-relaxed">Every recorded airway module I teach. Go at your own pace. Bring what comes up to the calls.</p>
       </div>
 
       <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="100">
-        <div class="inside-num">04</div>
+        <div class="card-head"><span class="icon-tile"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><path d="M3.75 3.75V20.25H20.25"/></g><g stroke="#FEB2D7"><path d="M7 16.25c2 0 2.5-4.25 5-4.25s3 .9 7-4.25M15.25 7.75h3.75v3.75"/></g></svg></span><span class="inside-num">04</span></div>
         <h3 class="font-serif text-2xl text-plum mb-3">Business growth: the essentials</h3>
         <p class="text-muted leading-relaxed mb-3">Referrals. Talking to MDs. Getting your sleep practice seen. Enough to move you forward.</p>
         <p class="text-sm italic text-plum/80">(Want to go deeper? That's the Sleep Success Mastermind.)</p>
       </div>
 
       <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="200">
-        <div class="inside-num">05</div>
+        <div class="card-head"><span class="icon-tile"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><rect x="8.75" y="2.75" width="6.5" height="11.5" rx="3.25"/><path d="M5.75 11a6.25 6.25 0 0 0 12.5 0M12 17.25v3.5M8.75 20.75h6.5"/></g><g stroke="#FEB2D7"><path d="M9.75 8.5 c0.77 -1.0 1.49 -1.0 2.25 0 s1.49 1.0 2.25 0"/></g></svg></span><span class="inside-num">05</span></div>
         <h3 class="font-serif text-2xl text-plum mb-3">Guest speakers</h3>
         <p class="text-muted leading-relaxed">People I collaborate with and learn from. Now you do too.</p>
       </div>
 
       <div class="feature-card p-6 sm:p-8" data-aos="fade-up">
-        <div class="inside-num">06</div>
+        <div class="card-head"><span class="icon-tile"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><path d="M3 7v11a1.75 1.75 0 0 0 1.75 1.75h14.5A1.75 1.75 0 0 0 21 18V9.75A1.75 1.75 0 0 0 19.25 8H12l-2-2.5H4.75A1.75 1.75 0 0 0 3 7Z"/></g><g stroke="#FEB2D7"><path d="M7.5 13.75 c1.53 -1.4 2.97 -1.4 4.50 0 s2.97 1.4 4.50 0"/></g></svg></span><span class="inside-num">06</span></div>
         <h3 class="font-serif text-2xl text-plum mb-3">Resource library</h3>
         <p class="text-muted leading-relaxed">Forms, scripts, protocols. The things I'd hand you if you shadowed me.</p>
       </div>
 
       <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="100">
-        <div class="inside-num">07</div>
+        <div class="card-head"><span class="icon-tile"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><path d="M7.25 19.5a4.75 4.75 0 0 1 9.5 0"/><circle cx="5.5" cy="10.25" r="1.9"/><circle cx="18.5" cy="10.25" r="1.9"/><path d="M2.25 18.25a3.4 3.4 0 0 1 4.6-3.2M21.75 18.25a3.4 3.4 0 0 0-4.6-3.2"/></g><g stroke="#FEB2D7"><circle cx="12" cy="8.5" r="2.75"/></g></svg></span><span class="inside-num">07</span></div>
         <h3 class="font-serif text-2xl text-plum mb-3">The community</h3>
         <p class="text-muted leading-relaxed">A private space in Circle. Member chats in WhatsApp. Doctors who are doing this too.</p>
       </div>
 
       <div class="feature-card p-6 sm:p-8" data-aos="fade-up" data-aos-delay="200">
-        <div class="inside-num">08</div>
+        <div class="card-head"><span class="icon-tile"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><path d="M4 6h16a1 1 0 0 1 1 1v3a2 2 0 0 0 0 4v3a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a2 2 0 0 0 0-4V7a1 1 0 0 1 1-1Z"/><path d="M15.5 7.5v1.5M15.5 11.25v1.5M15.5 15v1.5"/></g><g stroke="#FEB2D7"><path d="M6 12 c1.10 -1.3 2.15 -1.3 3.25 0 s2.15 1.3 3.25 0"/></g></svg></span><span class="inside-num">08</span></div>
         <h3 class="font-serif text-2xl text-plum mb-3">In-person event</h3>
         <p class="text-muted leading-relaxed">Members get priority admission and priority seating.</p>
       </div>
@@ -747,11 +795,12 @@
            class="w-full rounded-3xl object-cover aspect-[16/10] frame-lift" style="box-shadow: 0 20px 45px rgba(46,11,41,0.14);" />
     </div>
   </div>
+  <div class="wave-edge" aria-hidden="true"><img src="images/brand/tac-wave-edge-plum.svg" alt="" /></div>
 </section>
 
 
 <!-- ============ 5. DR. D AI ============ -->
-<section class="bg-plum text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="ai">
+<section class="bg-plum pattern-dark text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="ai">
   <div class="max-w-6xl mx-auto px-5 sm:px-6 grid md:grid-cols-12 gap-10 md:gap-14 items-center relative z-10">
 
     <div class="md:col-span-6 text-center md:text-left" data-aos="fade-right">
@@ -769,7 +818,7 @@
     <div class="md:col-span-6 flex justify-center" data-aos="fade-left" aria-hidden="true">
       <div class="chat-card w-full max-w-sm">
         <div class="flex items-center gap-3 pb-4 mb-5 border-b border-plum/10">
-          <div class="w-10 h-10 rounded-full bg-pink flex items-center justify-center font-serif text-plum text-lg">D</div>
+          <div class="w-10 h-10 rounded-full bg-plum text-cream flex items-center justify-center"><svg class="" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g stroke="currentColor"><path d="M4.25 4.75h15.5a1.75 1.75 0 0 1 1.75 1.75v8.25a1.75 1.75 0 0 1-1.75 1.75H10.5L6.25 20v-3.5h-2A1.75 1.75 0 0 1 2.5 14.75V6.5a1.75 1.75 0 0 1 1.75-1.75Z"/></g><g stroke="#FEB2D7"><path d="M12 6.75c.45 2.6 1.15 3.3 3.75 3.75-2.6.45-3.3 1.15-3.75 3.75-.45-2.6-1.15-3.3-3.75-3.75 2.6-.45 3.3-1.15 3.75-3.75Z"/></g></svg></div>
           <div>
             <div class="font-semibold text-plum leading-tight">Dr. D AI</div>
             <div class="text-xs text-green font-semibold flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-green inline-block"></span>Here at 9pm</div>
@@ -818,7 +867,7 @@
 
 
 <!-- ============ 7. ONE WAY IN (pricing) ============ -->
-<section class="bg-hero text-white py-14 sm:py-20 md:py-28 relative overflow-hidden" id="join">
+<section class="bg-hero pattern-dark text-white py-14 pb-24 sm:py-20 sm:pb-28 md:py-28 md:pb-36 relative overflow-hidden" id="join">
   <div class="max-w-6xl mx-auto px-5 sm:px-6 relative z-10">
 
     <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
@@ -829,7 +878,8 @@
       </p>
     </div>
 
-    <div class="offer-card text-ink max-w-xl mx-auto" style="border:2px solid #FEB2D7;" data-aos="fade-up">
+    <div class="offer-card text-ink max-w-xl mx-auto relative" style="border:2px solid #FEB2D7;" data-aos="fade-up">
+      <img src="images/brand/tac-member-seal-blush.svg" alt="" aria-hidden="true" class="member-seal" />
       <div class="text-xs tracking-[0.22em] uppercase font-semibold text-plum mb-3 text-center">The Airway Club Membership</div>
       <div class="flex items-end justify-center gap-1 mb-1">
         <span class="font-serif text-6xl text-plum">$500</span>
@@ -852,6 +902,7 @@
 
     <p class="text-center text-sm text-white/70 mt-6">Questions before you join? Email <a href="mailto:meghna@meghnadassani.com" class="text-pink font-semibold underline underline-offset-2">meghna@meghnadassani.com</a></p>
   </div>
+  <div class="wave-edge" aria-hidden="true"><img src="images/brand/tac-wave-edge-cream.svg" alt="" /></div>
 </section>
 
 
@@ -943,7 +994,7 @@
 
 
 <!-- ============ 10. QUESTIONS ============ -->
-<section class="bg-cream py-14 sm:py-20 md:py-28" id="questions">
+<section class="bg-cream py-14 pb-24 sm:py-20 sm:pb-28 md:py-28 md:pb-36 relative" id="questions">
   <div class="max-w-3xl mx-auto px-5 sm:px-6">
     <div class="text-center mb-10 md:mb-12" data-aos="fade-up">
       <div class="text-plum font-semibold uppercase tracking-[0.22em] text-xs mb-4">Questions</div>
@@ -1008,15 +1059,16 @@
       </details>
     </div>
   </div>
+  <div class="wave-edge" aria-hidden="true"><img src="images/brand/tac-wave-edge-plum.svg" alt="" /></div>
 </section>
 
 
 <!-- ============ 11. CLOSE ============ -->
-<section class="bg-plum text-white py-16 sm:py-24 md:py-32 relative overflow-hidden">
+<section class="bg-plum pattern-dark text-white py-16 pb-28 sm:py-24 sm:pb-32 md:py-32 md:pb-40 relative overflow-hidden">
   <div class="max-w-4xl mx-auto px-5 sm:px-6 text-center relative z-10">
     <h2 class="section-headline font-serif text-3xl sm:text-4xl md:text-6xl mb-10" data-aos="fade-up">
       You don't need another course.<br />
-      <span class="underline-accent italic text-pink">You need somewhere to bring Monday's patient.</span>
+      <span class="breath-underline italic text-pink">You need somewhere to bring Monday's patient.</span>
     </h2>
 
     <div class="flex justify-center" data-aos="fade-up">
@@ -1024,6 +1076,7 @@
     </div>
     <p class="text-sm text-white/60 mt-6" data-aos="fade-up">$500 a month · one-year commitment</p>
   </div>
+  <div class="wave-edge" aria-hidden="true"><img src="images/brand/tac-wave-edge-night.svg" alt="" /></div>
 </section>
 
 
@@ -1031,7 +1084,7 @@
 <footer class="bg-plum-deep text-white/70 py-12 pb-24 md:pb-12">
   <div class="max-w-6xl mx-auto px-5 sm:px-6 grid sm:grid-cols-3 gap-8 items-start">
     <div>
-      <div class="font-serif text-2xl text-white mb-3">The Airway Club</div>
+      <img src="images/brand/tac-logo-stacked-reverse.svg" alt="The Airway Club" class="footer-logo mb-5" width="168" height="109" />
       <p class="text-sm leading-relaxed">A private membership for doctors treating adult and pediatric airway, led by Dr. Meghna Dassani, The Sleep Dentist&trade;.</p>
     </div>
 
